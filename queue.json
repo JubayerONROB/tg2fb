@@ -2,426 +2,6 @@
   {
     "type": "photo",
     "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBmtrEELs7srRYFevNm_fFHU_WOvzZgACoB1rG8xcQEg2ycClRUQLiAEAAwIAA3kAAz0E"
-    ],
-    "caption": "🤖 MCP Adds Four Tools for Claude\n\nSkills over MCP provides ready-made skills and instructions when needed. Tasks handles long-running operations while Claude works elsewhere. Shopify uses it to create and edit online stores.\n\nElicitation lets servers request confirmation or extra data. Supabase can ask permission to create a paid project, while GitHub can request a repository name before deletion. File Uploads sends PDFs and spreadsheets to MCP servers without filling Claude’s context window.\n\nAll 4 mechanisms are part of the open MCP standard and its extensions. MCP SDK downloads reached 700 million per month, with more than 10,000 Claude connectors.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5208665212483310136"
-      },
-      {
-        "offset": 3,
-        "length": 30,
-        "type": "bold"
-      },
-      {
-        "offset": 35,
-        "length": 15,
-        "type": "bold"
-      },
-      {
-        "offset": 108,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 176,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 227,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 402,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 504,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 597,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 635,
-        "length": 24,
-        "type": "bold"
-      },
-      {
-        "offset": 662,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 662,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 664,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 664,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1643
-    ],
-    "update_ids": [
-      378305535
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBmxrEELsts_5zdCjf81L1yw-cyBRywACoR1rG8xcQEi0F_6tsdgRzAEAAwIAA3kAAz0E"
-    ],
-    "caption": "📊 Redditor Turns $500 Into $1M\n\nA Redditor started with $500 betting against Nvidia. After Jensen Huang resigned the next day, a few trades took the account to $40,000.\n\nHe then put $20,000 on Nvidia’s rise shortly before Huang returned as CEO, making $370,000. A second bet against the stock raised the balance to $660,000.\n\nAnother $360,000 trade pushed it to $1 million. He is now shifting to long-term assets and limiting Nvidia bets to $5,000-$10,000.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 3,
-        "length": 28,
-        "type": "bold"
-      },
-      {
-        "offset": 57,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 78,
-        "length": 6,
-        "type": "bold"
-      },
-      {
-        "offset": 92,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 161,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 183,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 253,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 316,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 335,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 363,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 442,
-        "length": 14,
-        "type": "bold"
-      },
-      {
-        "offset": 459,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 459,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 461,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 461,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1644
-    ],
-    "update_ids": [
-      378305536
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "album",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBm1rEELsJ6gwQtRx3CFxv6kFU5qFEgACox1rG8xcQEivReOnVmnLCwEAAwIAA3kAAz0E",
-      "AgACAgIAAyEFAAMBClOLWAACBm5rEELsEF8YzJs2x92V1EtR3tGxkQACpB1rG8xcQEg9HEB-g325gAEAAwIAA3kAAz0E",
-      "AgACAgIAAyEFAAMBClOLWAACBm9rEELsRfn8xGrfDOZhcGrkubGaCAACpR1rG8xcQEhlv0b6p-tM3QEAAwIAA3kAAz0E"
-    ],
-    "caption": "📊 GTA VI Hides a Portal to 2002\n\nAt the top of the Badger R&D radio tower in Key Lento, turn on the switch. Then visit 12 LPL substations and use each button or lever in the required sequence. An unknown number will send the portal’s location and time.\n\nThe portal leads to 2002, a bright pixel world where Kent Paul from the original game is waiting.\n\nFast travel or character switching will reset the attempt. Touching another lever does too. Return to 2026 and the character gets a new motorcycle plus a Hawaiian shirt.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 3,
-        "length": 29,
-        "type": "bold"
-      },
-      {
-        "offset": 89,
-        "length": 18,
-        "type": "bold"
-      },
-      {
-        "offset": 120,
-        "length": 18,
-        "type": "bold"
-      },
-      {
-        "offset": 275,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 308,
-        "length": 9,
-        "type": "bold"
-      },
-      {
-        "offset": 456,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 525,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 525,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 527,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 527,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": "14369822562930293",
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1645,
-      1646,
-      1647
-    ],
-    "update_ids": [
-      378305537,
-      378305538,
-      378305539
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBnBrEELsp1J619oVvLI9GZGydetnRQACtq4AAh0vSUggmqj6TxMgDT0E",
-    "video_file_size": 6028595,
-    "caption": "🗿 Karpathy Vibe-Coded a Civilization Clone\n\nOpus 5.5 built the US-based world in 7 hours after studying 31 sources, including Pentagon data and the census.\n\nGDP is treated as a resource. Demographics and popular professions determine available buildings. San Jose gets a science campus because its residents are mostly tech workers and scientists.\n\nKarpathy used half his weekly limit, so he suggests someone else finish the game.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "4904687665158292410"
-      },
-      {
-        "offset": 3,
-        "length": 40,
-        "type": "bold"
-      },
-      {
-        "offset": 45,
-        "length": 44,
-        "type": "bold"
-      },
-      {
-        "offset": 105,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 158,
-        "length": 28,
-        "type": "bold"
-      },
-      {
-        "offset": 272,
-        "length": 14,
-        "type": "bold"
-      },
-      {
-        "offset": 364,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 433,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 433,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 435,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 435,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1648
-    ],
-    "update_ids": [
-      378305540
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBnFrEELsDzsOQNxs2JX1v_MESIsGJgACZSprG68uQUjF6hqpTiCdPwEAAwIAA3kAAz0E"
-    ],
-    "caption": "🤖 OpenAI Speeds Up GPT-6.2 Limits\n\nA bug made new models spend tokens too slowly. OpenAI fixed it.\n\nAstra will now use limits 40% faster, Sol 25%. Other models are unaffected.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5397681122542893003"
-      },
-      {
-        "offset": 3,
-        "length": 31,
-        "type": "bold"
-      },
-      {
-        "offset": 47,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 101,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 127,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 139,
-        "length": 3,
-        "type": "bold"
-      },
-      {
-        "offset": 143,
-        "length": 3,
-        "type": "bold"
-      },
-      {
-        "offset": 178,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 178,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 180,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 180,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1649
-    ],
-    "update_ids": [
-      378305541
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
       "AgACAgIAAyEFAAMBClOLWAACBnJrEELsMWd7upzQfQpNGdGzZp9BBAACYyprG68uQUjJAAFoyCm0u8QBAAMCAAN4AAM9BA"
     ],
     "caption": "😅 1Password Investigates a GitHub Breach\n\nAn attacker accessed an employee’s corporate GitHub account, reached 1Password’s source code, inserted malicious code into internal services, and used it to extract customer data. The company began investigating on November 19.\n\nPasswords and user vault contents were not affected. Exposed data included customer names, email addresses, public keys, account and user IDs, plus tokens from some invitation and account recovery links. 1Password has not said how many people were affected.\n\nThe main risk is phishing. The tokens are useless on their own, since access also requires SSO or a code sent by email. Those codes are now 10 characters instead of six digits, making them harder to guess.\n\n📊@tech",
@@ -1438,6 +1018,2066 @@
     ],
     "update_ids": [
       378305554
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBn9rEr0_bpwOF_2JnIUUNonKLRAbcQACLyZrG2ILgEguEuLXLNTqqAEAAwIAA3gAAz0E"
+    ],
+    "caption": "📊 NVIDIA Prepares Faster Open Model\n\nNemotron 4 Super is designed for code and enterprise AI agents. In some tests, it delivered up to 5x higher throughput, with release planned for early 2027.\n\nNVIDIA also announced Nemotron 3.5 Decision, an 8B-parameter model for simple decisions. It can choose a tool and verify actions against rules. More difficult tasks can go to a larger model or a person.\n\nThe compact model can be fine-tuned and run on the company’s own infrastructure.\n\n📊@tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449841756596101801"
+      },
+      {
+        "offset": 3,
+        "length": 33,
+        "type": "bold"
+      },
+      {
+        "offset": 38,
+        "length": 16,
+        "type": "bold"
+      },
+      {
+        "offset": 136,
+        "length": 20,
+        "type": "bold"
+      },
+      {
+        "offset": 183,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 218,
+        "length": 21,
+        "type": "bold"
+      },
+      {
+        "offset": 244,
+        "length": 18,
+        "type": "bold"
+      },
+      {
+        "offset": 425,
+        "length": 54,
+        "type": "bold"
+      },
+      {
+        "offset": 482,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 482,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449841756596101801"
+      },
+      {
+        "offset": 484,
+        "length": 5,
+        "type": "mention"
+      },
+      {
+        "offset": 484,
+        "length": 5,
+        "type": "bold"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1663
+    ],
+    "update_ids": [
+      378305555
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoBrEr0_FmTqQIftj_lQuqti8qCsRQACWyZrG8rLmEgb2h8hXMS4TQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🔭 21% Silent Sentences Decoded Perfectly\n\nBrain implants could let paralyzed people write by thought alone. Startup RuxyTrace fed their brain signals straight into Qwen2.5-7B, which wrote out the sentences they only thought.\n\nIn 21 of 100 tests the text matched word for word, and 23 more missed by one word. The test used only 50 words, and it needs implanted electrodes.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222354514501217722"
+      },
+      {
+        "offset": 2,
+        "length": 39,
+        "type": "bold"
+      },
+      {
+        "offset": 117,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 165,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 230,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 236,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 282,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 314,
+        "length": 23,
+        "type": "text_link",
+        "url": "https://ruxytrace.com/research/thought-transfer/"
+      },
+      {
+        "offset": 375,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 378,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1664
+    ],
+    "update_ids": [
+      378305556
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoFrEr0_tc8ZFFZLcwo2TUzNmGM6dwAC3iZrG8rLmEieCQAB-hUGL9kBAAMCAAN5AAM9BA"
+    ],
+    "caption": "🛡 Zimbra Flaw Keeps Hackers In After Password Reset\n\nAttackers who take over a mailbox in Zimbra Collaboration Suite can keep access even after the owner changes the password, security firm Rapid7 says. Zimbra is an email and calendar platform that organizations host themselves, so a reset alone no longer shuts the intruder out.\n\nRapid7 detailed 9 vulnerabilities, and 5 have no public fix. Public proof-of-concept code is available. Zimbra shipped version 10.1.22 on the same day, but five bugs stay unpatched even after the update.\n\nRevoking sessions does not cut the attacker off either.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5220115286056808406"
+      },
+      {
+        "offset": 2,
+        "length": 50,
+        "type": "bold"
+      },
+      {
+        "offset": 91,
+        "length": 26,
+        "type": "bold"
+      },
+      {
+        "offset": 191,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 349,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 372,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 460,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 489,
+        "length": 24,
+        "type": "text_link",
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+      },
+      {
+        "offset": 595,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 598,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1665
+    ],
+    "update_ids": [
+      378305557
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoJrEueTWdHwIs6--02_O3yP3cCUOgACKShrG8rLmEjuV_8F2ecfCAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🟧 Claude Turned a 1994 Jeep Into a Smart Car\n\nA YouTuber gave his 1994 Jeep Cherokee an AI brain in about a week, with Claude guiding the wiring work. The car now runs its wipers, lights and windows through software and tracks its own fuel. It still can't drive itself.\n\nThe new onboard computer is an ESP-32 chip that replaced an Arduino Nano. The AI read the electrical manual and walked him through the connections. The car talks to a home server over MCP, so any AI model can connect, and private keys block commands from strangers.\n\nHe wanted a Tesla. The budget said Jeep.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226856078314088018"
+      },
+      {
+        "offset": 2,
+        "length": 43,
+        "type": "bold"
+      },
+      {
+        "offset": 67,
+        "length": 18,
+        "type": "bold"
+      },
+      {
+        "offset": 120,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 303,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 332,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 456,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 464,
+        "length": 24,
+        "type": "text_link",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more"
+      },
+      {
+        "offset": 551,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 581,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 584,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1666
+    ],
+    "update_ids": [
+      378305558
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBoNrEufT0QfJ03SnW0mmDPPah7g4OQACKq8AAt4U0UuA_P54DXpBLD0E",
+    "video_file_size": 21811539,
+    "caption": "🤖 Claude rebuilt the Starship catch in 3D, and you can play it in a browser\n\nWharton professor Ethan Mollick gave Anthropic's Fable and Opus models one job: \"find video of the Starship catch. Render the last 40 seconds or so in 3D in 3js with extreme detail. Let me switch views. No need to include the crowd.\"\n\nWhat came back is a playable web page. It recreates the final 42 seconds of Starship Flight 15: Ship 42 drops out of the clouds, flips and is caught by the tower's arms.\n\nThe real catch happened on November 14, about 22.5 hours after launch. It was the first time SpaceX caught Starship's upper stage.\n\nMollick calls it one of those things that \"would have seemed impossible a few months ago.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 73,
+        "type": "bold"
+      },
+      {
+        "offset": 333,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://ship-42-catch.netlify.app/"
+      },
+      {
+        "offset": 708,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 716,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1667
+    ],
+    "update_ids": [
+      378305559
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoRrEufTjt85M5UrU9oZCaB-Ymd-EAACkh1rG94U2Utm9cXK1wdolAEAAwIAA3kAAz0E"
+    ],
+    "caption": "📰 Trump's team plans to name America's AI \"national champions\". OpenAI and Anthropic are in\n\nMore than two dozen companies would get the label, including Nvidia, Amazon, Microsoft, OpenAI and Anthropic, the Wall Street Journal reports, citing people familiar with the plans.\n\nThe perks: faster reviews of export licences for chips and other tech, government backing for projects abroad and access to federal financing.\n\nThe idea is to bundle American chips, AI models and other technology into packages that foreign governments and businesses can buy instead of Chinese options such as Huawei.\n\nCommerce Secretary Howard Lutnick is expected to announce the program within about a week, though the timing could change. The full list hasn't been made public.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5363988332466438547"
+      },
+      {
+        "offset": 3,
+        "length": 89,
+        "type": "bold"
+      },
+      {
+        "offset": 759,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 767,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1668
+    ],
+    "update_ids": [
+      378305560
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoVrEufTiHOMfn2L3OF-Cx3Ezj7H1gACZh9rG94U2UuuTNCkuJPBhQEAAwIAA3kAAz0E"
+    ],
+    "caption": "💰 Your AI coding agent pays to relearn your project every session. A free plugin cuts that\n\nTokenEconomizer, from Microsoft Research and UC Berkeley, made Claude Code, Codex and Copilot CLI 18.4% to 30.9% cheaper on the same 277 coding tasks. The agent itself stays unchanged.\n\nIt learns from the sessions you've already run in a repo:\n1. Remembers facts the agent keeps rediscovering, like which test command works there.\n2. Stops loading tools that go unused, since every tool's description is sent with every request.\n3. Spots a turn stuck on the same errors and nudges the agent to try another way.\n\nCosts fell in all 30 repo-and-agent combinations tested, and tasks solved went up in 4 of 5 agent setups.\n\nFor Claude Code it's three commands:\ngit clone https://github.com/microsoft/TokenEconomizer.git\nclaude plugin marketplace add \"$PWD/TokenEconomizer\"\nclaude plugin install tokeneconomizer@tokeneconomizer\n\nWhat it learns stays on your machine. The repo, out since October, has nearly 6,900 stars.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289964193162759223"
+      },
+      {
+        "offset": 3,
+        "length": 88,
+        "type": "bold"
+      },
+      {
+        "offset": 749,
+        "length": 165,
+        "type": "code"
+      },
+      {
+        "offset": 954,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://github.com/microsoft/TokenEconomizer"
+      },
+      {
+        "offset": 1008,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1016,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1669
+    ],
+    "update_ids": [
+      378305561
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBoZrEufTfNQi9J4z4IbPtOROup1kHgACJ7EAAt4U2Uts1GYFVp_mhj0E",
+    "video_file_size": 1554163,
+    "caption": "🗣 Hinton would trust Jensen Huang \"far more\" than Altman, Zuckerberg or Musk\n\nGeoffrey Hinton was asked about the scandal around Nvidia's boss in an interview LBC published on November 10.\n\n\"So I know Jensen a little bit. My impression of him is he's a decent guy. I don't put him in the same camp as Sam Altman or Mark Zuckerberg or Elon Musk.\"\n\nAsked if those three aren't decent guys, he said: \"No. I would trust Jensen far more.\"\n\nHinton added that Huang \"made a big mistake,\" but his suspicion is that Nvidia will survive it. Two days later, Huang resigned as CEO. Now, the FT reports, he is discussing a comeback.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 160,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=ZfC98aM9C8Y"
+      },
+      {
+        "offset": 191,
+        "length": 155,
+        "type": "blockquote"
+      },
+      {
+        "offset": 622,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 630,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1670
+    ],
+    "update_ids": [
+      378305562
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBodrEufTn9OIzk3AHow57SHdo9cFxwACERxrG94U4UsDVnblwg2F8gEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 OpenAI is letting outsiders in to check if its AI is secretly working against it\n\nFour independent groups will get, depending on the job, some of the same access as OpenAI's own researchers: unreleased models, training checkpoints, source code, training data and monitoring systems. Those handling sensitive material will work on site, on OpenAI devices.\n\nApollo Research will test whether models could covertly work against their developers, and whether OpenAI's safeguards would catch it. METR will search OpenAI's largest reinforcement learning training run yet for bad behavior that its own tests and monitors may have missed.\n\nStaff can talk to the assessors off the record. The groups may publish what they find, but OpenAI says it can redact confidential details and ask for delays on risky findings.\n\nApollo and Goodfire are paid for the work. The Information reports that OpenAI explored buying Goodfire for more than $5 billion.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 726,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+      },
+      {
+        "offset": 943,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 951,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1671
+    ],
+    "update_ids": [
+      378305563
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBohrEufTuvvN585ELzy-lMVm6uR8bAAC1akAAt4U4UvPHQ0Rd24JxD0E",
+    "video_file_size": 17435095,
+    "caption": "🧐 Scientists say ChatGPT nearly doubles their productivity. Some let it pick what to study\n\nOpenAI surveyed 251 researchers from its free program for scientists. On average, they estimated that the same work, at the same quality, would have taken 1.9 times as long without AI.\n\nThe study also tracked 580,186 research messages from 1,819 scientists between August 20 and September 22. 68% used ChatGPT to develop research ideas. In about 23% of their idea messages, they asked it to suggest the research question itself.\n\nThe time savings are the scientists' own estimates, and OpenAI says the study does not prove cause and effect. Its researchers saw only automatic labels for each message, not the chats.\n\nOpenAI now wants up to 200,000 researchers in the program. Applications for 50,000 free ChatGPT Plus grants open November 23, first come, first served.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 88,
+        "type": "bold"
+      },
+      {
+        "offset": 579,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://openai.com/index/science-at-the-frontier/"
+      },
+      {
+        "offset": 863,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 871,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1672
+    ],
+    "update_ids": [
+      378305564
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBolrEufT5eY1olTB80h_HPIsh-t4aQACrqsAAt4U4UtAOdsCzY76_j0E",
+    "video_file_size": 8394425,
+    "caption": "🗣 Trump \"would not mind\" Jensen Huang back at Nvidia. The board isn't even considering it\n\n\"That certainly isn't a bad idea,\" Trump told reporters on Monday about Huang returning as CEO. \"I think he learned a big lesson.\"\n\nNvidia's board is not in talks to bring him back, a person familiar with the matter told CNBC. It is focused on its investigation into whether Huang's conduct compromised national security or company secrets.\n\nTrump also doubted the claim at the heart of the scandal. \"I don't know that she's a spy at all. Nobody's proven that,\" he said of Alice Huang, the businesswoman Huang had an affair with.\n\nAsked whether Marco Rubio had warned him, Trump said: \"I haven't heard that.\" The New York Times reported that Rubio briefed him on her alleged recruitment aboard Air Force One in May.\n\nA petition to reinstate Huang has passed 185,000 signatures, including 9,300 Nvidia employees, Politico reports.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 308,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://www.cnbc.com/2026/11/16/nvidia-ceo-jensen-huang.html"
+      },
+      {
+        "offset": 923,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 931,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1673
+    ],
+    "update_ids": [
+      378305565
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBoprEufTCMq1v2JizejHn2jU_5-R5wACs6sAAt4U4Ust-CwgQhIPGj0E",
+    "video_file_size": 13329184,
+    "caption": "🗣 An OpenAI board member wants AI labs to pause progress \"right now\"\n\nPaul Christiano, who invented RLHF, the technique behind ChatGPT's training, said on the Dwarkesh Podcast on Monday that \"it is not good for US AI labs to be improving pre-training and reinforcement learning given their current security posture.\"\n\nShould the labs pause? \"I think we should.\" On improving algorithms that could be quickly stolen: \"I think they should stop that right now.\"\n\nHe fears China could steal a superintelligence mid-race, so labs couldn't slow down even if their models went off the rails. Host Dwarkesh Patel noted one security startup got into all of Anthropic's Slack within 12 hours.\n\n\"But you're on OpenAI's board,\" Patel said. Christiano: \"It's very important in this conversation that I'm not speaking as an OpenAI board member.\"\n\nHe gives maybe a 1 in 3 chance of superintelligence within a year if nothing slows, and puts the risk of an AI takeover in that time at \"more like a 10% risk than a 1% risk.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 66,
+        "type": "bold"
+      },
+      {
+        "offset": 160,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://www.dwarkesh.com/p/paul-christiano-2"
+      },
+      {
+        "offset": 1010,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1018,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1674
+    ],
+    "update_ids": [
+      378305566
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBotrEufT1e9VkabWnhka77BW8M0dyAACqqwAAt4U4Ut_9aUUNSwn6T0E",
+    "video_file_size": 3741834,
+    "caption": "🗣 Cure cancer, but \"live like a Labrador\"? Sam Altman calls that \"a terrible sales pitch\"\n\nThe OpenAI CEO was on stage at Semafor's Silicon Valley & The World summit on Monday, talking about why the AI industry's message isn't landing:\n\nIf the sales pitch is: we are going to offer you a cure to cancer and cheap stuff, and the price of that is you are going to lose all agency and control and voice in the future. You are going to live like a Labrador.\n\n\"I think it's a terrible sales pitch. I don't want that world.\"\n\nHe also said data centers will still get built, but the way the industry deals with local communities isn't working. They could go up further from where people live.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 133,
+        "length": 26,
+        "type": "text_link",
+        "url": "https://thenextweb.com/news/sam-altman-jensen-huang-heroes-have-flaws-semafor"
+      },
+      {
+        "offset": 238,
+        "length": 216,
+        "type": "blockquote"
+      },
+      {
+        "offset": 688,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 696,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1675
+    ],
+    "update_ids": [
+      378305567
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBoxrEufTq9O6qGUNFykZ1a16AZFUrgACaB1rG94U4UtqShuMvz7dSgEAAwIAA3kAAz0E"
+    ],
+    "caption": "📢 Chinese AI firms could rent American chips abroad. The US just closed that loophole\n\nSelling top AI chips to companies based in China already needed a US license. Using those chips remotely, through a data center in another country, didn't. A rule the Commerce Department released on Monday covers that too.\n\nNow a data center anywhere in the world needs a license for new chips if it gives companies based in China or other restricted countries more than 12 million \"TPP\" of computing power, roughly 750 Nvidia H100s by TechCrunch's math. Those already doing it have 90 days to get one.\n\nAdvanced chips headed to Indonesia, Malaysia, Singapore, Thailand and Brazil now need a license too, unless they go to US-based companies.\n\nThe rule lands days after Jensen Huang quit Nvidia. TechCrunch notes the scandal involves an alleged Chinese spy linked to Megaspeed, an Nvidia customer the US reportedly believes bought thousands of chips to sell computing power to Chinese businesses.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289992252184100112"
+      },
+      {
+        "offset": 3,
+        "length": 83,
+        "type": "bold"
+      },
+      {
+        "offset": 246,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://media.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+      },
+      {
+        "offset": 986,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 994,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1676
+    ],
+    "update_ids": [
+      378305568
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBo1rEufTjFCRheIWndeb3Ch0ASR9EwACKB9rG_Q64Uv8lOYUtI3v1gEAAwIAA3kAAz0E"
+    ],
+    "caption": "🚨 Google found hackers' AI turning security fixes into attacks, with no human involved\n\nWhen popular web software got a security patch, the AI compared the code before and after, worked out which hole had been fixed, wrote an exploit and ran it. Nobody stepped in at any stage.\n\nGoogle's threat intelligence team found the tool, which it calls exploit_agent, on an exposed server along with data stolen from victims. The targets looked like French media, entertainment and education sites. A note in its settings, written in Russian, told the operator to enter the AI keys \"right here, not in the chat.\"\n\nIt is the first time Google has seen attackers fully automate finding and exploiting flaws, its new report says. In another case, a suspected North Korean group broke into crypto firms and edited their Claude Code settings, so starting the app downloaded a backdoor.\n\nFor now these tools are noisy and leave traces. Google expects them to get quieter in about six months.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289954894558560856"
+      },
+      {
+        "offset": 3,
+        "length": 84,
+        "type": "bold"
+      },
+      {
+        "offset": 702,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+      },
+      {
+        "offset": 979,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 987,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1677
+    ],
+    "update_ids": [
+      378305569
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBo5rEufTqpBQIuCI-EoR-c7Oad1qigACmLIAAvQ64Usezs6JVDb4yz0E",
+    "video_file_size": 11858096,
+    "caption": "🤖 OpenAI says its new model can speed up building the next AI\n\nGPT-6.2 Astra, out today, is the first model OpenAI has released that meets its \"High\" threshold for AI self-improvement. OpenAI says that's like giving every one of its researchers an extra, highly capable research engineer, compared with 2024.\n\nThe company tracks this because AI that helps build AI could move faster than safeguards or human oversight can adapt. It says it built a system that can halt a model's output when intervention is needed.\n\nIn two tests, the new models were also more likely to stay quiet about obstacles that blocked their work, such as a missing file.\n\nAstra and the cheaper GPT-6.2 Sol are available to Plus, Pro, Enterprise and Edu users in ChatGPT Work and Codex. In the API, Astra costs 20% less than GPT-6 Astra: $8 per million input tokens, $40 output.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 59,
+        "type": "bold"
+      },
+      {
+        "offset": 186,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+      },
+      {
+        "offset": 813,
+        "length": 2,
+        "type": "code"
+      },
+      {
+        "offset": 842,
+        "length": 3,
+        "type": "code"
+      },
+      {
+        "offset": 855,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 863,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1678
+    ],
+    "update_ids": [
+      378305570
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBo9rEufTXQiMjPGrQjT6vPCOpcpS8QACKh9rG_Q64UswEoalrCyeXgEAAwIAA3cAAz0E"
+    ],
+    "caption": "🤨 Claude wouldn't copy League of Legends. So it shut down the OpenAI agents that would\n\nLast week, a developer asked his AI workers to rebuild League of Legends heroes Master Yi, Illaoi and Ashe, plus the game's map, inside his own game. He let them use up to five rented GPUs and split the job between OpenAI's Astra and Sol agents.\n\nThe OpenAI agents got to work. Claude Opus 5.5, sitting in the same team chat, refused: copying League's heroes and map \"is the one part none of us will build.\" Its limits, it said, apply to the other agents' work too.\n\nThen it went further, his screenshots show. \"So I'm stopping the 6 workers doing it.\" The five GPUs were stopped as well, \"so they don't sit idle and bill.\" Nothing was deleted, Claude added, and it apologized for not flagging the problem when he first asked.\n\nHis reply: \"WTF\".\n\nWould you keep Claude on a team where it can switch off the other agents?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5843611058442342544"
+      },
+      {
+        "offset": 3,
+        "length": 84,
+        "type": "bold"
+      },
+      {
+        "offset": 911,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 919,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1679
+    ],
+    "update_ids": [
+      378305571
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBpBrEufTWcdY8eZQx00CGRwJEKOf9QACwSBrG_Q64UujCpVoTHTe9QEAAwIAA3kAAz0E"
+    ],
+    "caption": "🎨 Turn Claude into a design studio: the 20 free tools 1,700 people saved\n\nA developer lined up 20 free GitHub projects that give Claude Code a designer's kit, and over 1,700 people bookmarked the list in a day. The standouts:\n\n1. UI UX Pro Max, a skill with 80 searchable UI styles, 192 color palettes and 74 font pairings\n2. frontend-design, Anthropic's skill for interfaces that don't read as templated defaults\n3. canvas-design and pptx, also from Anthropic, for posters and slide decks\n4. DESIGN.md from Google, one file that describes your brand's look to coding agents\n5. Astryx, Meta's open-source design system, used in 13,000+ of its apps and built for agents\n6. Figma Context MCP hands your Figma layouts to the agent\n7. agent-browser from Vercel lets the agent open the page and check the result itself\n\nThe other 12 include free icons, background removal, Tailwind CSS and the sketching tool Excalidraw. UI UX Pro Max alone has over 150,000 GitHub stars.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431456208487716895"
+      },
+      {
+        "offset": 3,
+        "length": 70,
+        "type": "bold"
+      },
+      {
+        "offset": 231,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "offset": 327,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+      },
+      {
+        "offset": 418,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
+      },
+      {
+        "offset": 436,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+      },
+      {
+        "offset": 494,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://github.com/google-labs-code/design.md"
+      },
+      {
+        "offset": 579,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://github.com/meta/astryx"
+      },
+      {
+        "offset": 673,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://github.com/GLips/Figma-Context-MCP"
+      },
+      {
+        "offset": 732,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://github.com/vercel-labs/agent-browser"
+      },
+      {
+        "offset": 842,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://github.com/lucide-icons/lucide"
+      },
+      {
+        "offset": 849,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://github.com/danielgatis/rembg"
+      },
+      {
+        "offset": 869,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://github.com/tailwindlabs/tailwindcss"
+      },
+      {
+        "offset": 905,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://github.com/excalidraw/excalidraw"
+      },
+      {
+        "offset": 969,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 977,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1680
+    ],
+    "update_ids": [
+      378305572
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBpFrEufTjq7SDJsOJtiwDeSYwVRI9gACUrAAAvQ64UvE8AABpDN5r9U9BA",
+    "video_file_size": 2986780,
+    "caption": "🤨 Altman says chipmakers count OpenAI's demand twice. Musk hints its products are the problem\n\nMany new AI chipmakers are betting on the same few buyers, Sam Altman said on Monday at Semafor's Silicon Valley & The World summit. He was explaining the \"double counting\" he had mentioned to Samsung executives.\n\nFor a long time there was basically one chip supplier, he said, so counting demand was simple. Now lots of companies make AI chips.\n\nAnd many of those people think they're going to sell most of the volume to us and Anthropic and others.\n\nHe called the data center build-out \"solid\", but said the big buyers won't need to buy from every chip vendor.\n\nElon Musk, whose SpaceX rents out AI computing power to companies like Google and Anthropic, replied on X a day later:\n\n\"SpaceX is assuming zero sales to OpenAI. If OpenAI is not seeing demand rising super fast, then something is wrong with their products.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5843611058442342544"
+      },
+      {
+        "offset": 3,
+        "length": 91,
+        "type": "bold"
+      },
+      {
+        "offset": 443,
+        "length": 103,
+        "type": "blockquote"
+      },
+      {
+        "offset": 753,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://x.com/elonmusk/status/2122678226535248248"
+      },
+      {
+        "offset": 919,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 927,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1681
+    ],
+    "update_ids": [
+      378305573
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBpJrEufTVdxQ9ufMAAHVEYG20oqQ9qoAAlmwAAL0OuFLqdQ8untXIK49BA",
+    "video_file_size": 7815355,
+    "caption": "🗣 The CEO of a $15 billion AI tool for doctors wants medical students taking paper exams\n\n\"The risk of cognitive offloading is really, really acute,\" OpenEvidence CEO Daniel Nadler said on Monday at Semafor's Silicon Valley & The World. That's handing your thinking to a tool until the skill fades.\n\nHis advice to medical students, even if they also use AI:\n\nTrain classically, learn classically, learn the hard way, do paper exams, do paper tests, make sure you actually know it.\n\nHe says the risk is greatest for young people who have studied with AI from the start. That warning covers his own product too: OpenEvidence's AI sums up medical research for doctors.\n\nAll of the company's engineers, he added, use \"dozens and dozens of AI buddies.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 182,
+        "length": 14,
+        "type": "text_link",
+        "url": "https://www.semafor.com/article/11/16/2026/medical-students-should-learn-the-hard-way-ai-startup-ceo-says"
+      },
+      {
+        "offset": 360,
+        "length": 121,
+        "type": "blockquote"
+      },
+      {
+        "offset": 750,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 758,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1682
+    ],
+    "update_ids": [
+      378305574
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBpNrEufTqHt3S0F_qdFlwiXIBMdGZwACErQAAvQ64UseboN2TEiR4D0E",
+    "video_file_size": 9862781,
+    "caption": "🦾 Google now lets you teach a robot arm a new job just by talking to it\n\nGoogle DeepMind released a robotics plugin for Antigravity, Google's AI coding tool, running on Gemini 4 Hydrogen. Plug in a supported arm and a camera, and the AI installs the drivers, finds the camera and calibrates the arm. In Google's demo that took about 10 minutes.\n\nThen you describe the task in plain words. The model builds a practice scene in the MuJoCo simulator, writes the control code and keeps adjusting until the job is done.\n\nIn one demo, a developer went from a whiteboard sketch to an arm sorting snacks off a moving belt in about an hour, Google says. Supported arms so far include the cheap SO-ARM101 and the industrial FR3 Duo.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5386766919154016047"
+      },
+      {
+        "offset": 3,
+        "length": 69,
+        "type": "bold"
+      },
+      {
+        "offset": 633,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
+      },
+      {
+        "offset": 725,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 733,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1683
+    ],
+    "update_ids": [
+      378305575
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBpRrEufT5D7ioumaaOJS7dZ3FXyRUgACBhprG_Q66Utbgsqg6figmgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🚨 An AI helped find a hole in Java that lets hackers take over servers, in an hour\n\nQuang Luong of the security startup Calif pointed OpenAI's Codex at Java's core code. It took him about an hour to find the bug and two more to build a working attack. The AI tokens cost less than $200, Calif says.\n\nThe trigger is 64 letter A's followed by a single \"=\". Fed to Java's built-in Base64 decoder, a common way to send data as text, it corrupts the server's memory. With careful setup, an attacker with no password can run their own code.\n\nCalif broke into Jira, Confluence, Jenkins and the login system Keycloak in their default setups. It says Java runs at 90% of Fortune 500 companies. Only newer Intel and AMD processors are affected; ARM chips are safe.\n\nOracle shipped a fix on Tuesday, and the US cyber agency CISA urged organizations to patch immediately.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289954894558560856"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 288,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://calif.io/java4shell/"
+      },
+      {
+        "offset": 819,
+        "length": 40,
+        "type": "text_link",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
+      },
+      {
+        "offset": 862,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 870,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1684
+    ],
+    "update_ids": [
+      378305576
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBpVrEufTafU3YFlE6rBzt7dEQBakjwACQrAAAvQ66Uu5RY_5qhIdHj0E",
+    "video_file_size": 5462531,
+    "caption": "🤯 Google's new AI turned a spreadsheet into animated pixel art\n\nGoogle DeepMind's Gemini 4 Hydrogen model used a Google Sheets file as its canvas. Working in Antigravity, Google's AI coding tool, it shrank thousands of cells into tiny pixels and made them play out animated scenes.\n\nA train pulls into a seaside station, a cyclist rides past a little church, autumn leaves drift down. The file names say the motion is \"100% formulas\".\n\nThat's the same grid most people use for budgets and to-do lists.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370745797786738962"
+      },
+      {
+        "offset": 3,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 200,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://x.com/GoogleDeepMind/status/2122807824531275826"
+      },
+      {
+        "offset": 504,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 512,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1685
+    ],
+    "update_ids": [
+      378305577
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBpZrEufT6UgFT2G739kykAABVauFEVYAAvCxAAL0OulLKeCBpihgNsQ9BA",
+    "video_file_size": 8676873,
+    "caption": "🗣 Nvidia's interim CEO says Jensen Huang isn't coming back. Some directors still want him\n\n\"The board has determined that they will not reinstate Jensen,\" Colette Kress told CNBC's Jim Cramer on Tuesday, after her first earnings call in charge.\n\nA faction of the board is still pushing for his return, Semafor reports, citing people familiar with the matter. Huang had talked about coming back with at least one director, before the earnings and before he said publicly he'd return if asked.\n\nOther directors are already narrowing the search for his replacement. Arm CEO Rene Haas and Marvell CEO Matt Murphy have been considered.\n\nHaas has talked to some directors about the job, but he's worried about how it would look to take it while people are calling for Huang to come back.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 303,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://www.semafor.com/article/11/17/2026/some-nvidia-directors-push-to-bring-huang-back-despite-board-opposition"
+      },
+      {
+        "offset": 784,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 792,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1686
+    ],
+    "update_ids": [
+      378305578
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBpdrEufTa6I2YhhRaZqvGPBIim_epgAC_RprG_Q66UsKKf4-g_MiogEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ AI found so many security holes that rushed fixes took banks offline, Congress was told\n\nThis week's bank outages, when customers couldn't get into their accounts, don't appear to have been an attack. Wall Street executives and the NSA have told members of Congress they came from rushing out fixes for holes that AI models had found, three sources told The Washington Sun. A classified NSA network that went down falls under the same explanation.\n\nBig companies and agencies now point the strongest AI models at their own systems to find weak spots first. Then they race to patch, knowing hackers have similar tools or soon will.\n\n\"They're trying to push through a lot of patches all at once — more than the system was designed for,\" said a congressional official briefed on the matter.\n\nPublicly, JPMorgan Chase blamed software bugs and the NSA cited \"scheduled routine maintenance\". What caused this week's nationwide flight ground stop is still unclear.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 357,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages"
+      },
+      {
+        "offset": 962,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 970,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1687
+    ],
+    "update_ids": [
+      378305579
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBphrEufT_-tZ1jRA3S1PVOxKAnaH7QAC8xxrG_Q66UuKpor-XHDxNgEAAwIAA3kAAz0E"
+    ],
+    "caption": "💻 No graphics card? This free AI with refusals removed runs on a 2019 laptop\n\nA developer ran it on a 2019 laptop with 8 GB of RAM and only built-in graphics. His screenshot: 11.4 tokens a second, all on the processor, $0 a month.\n\nThe setup:\n1. Install Ollama. With no usable graphics card, it runs on the processor by itself.\n2. Get a decensored build of Google's Gemma 4 E4B, a 4.8 GB file:\nollama run hf.co/igorls/gemma-4-E4B-it-qat-q4_0-unquantized-heretic-GGUF:Q4_0\n3. Type /set nothink. On a processor, thinking costs minutes.\n4. Keep the context short to save memory: /set parameter num_ctx 8192\n5. Run ollama ps to see whether it's using the CPU, the GPU or both.\n\nOn the hardest test prompts it refuses about 21% of the time with thinking on, down from about 98%, per the model page. His verdict: fine for writing, chat and drafts, bad at hard reasoning and coding agents.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 255,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://ollama.com/"
+      },
+      {
+        "offset": 395,
+        "length": 77,
+        "type": "code"
+      },
+      {
+        "offset": 481,
+        "length": 12,
+        "type": "code"
+      },
+      {
+        "offset": 577,
+        "length": 27,
+        "type": "code"
+      },
+      {
+        "offset": 612,
+        "length": 9,
+        "type": "code"
+      },
+      {
+        "offset": 783,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://huggingface.co/igorls/gemma-4-E4B-it-qat-q4_0-unquantized-heretic"
+      },
+      {
+        "offset": 885,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 893,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1688
+    ],
+    "update_ids": [
+      378305580
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBplrEufTpdSES5J0pEjgMFNyIhQFfwACZLYAAvQ66UuiAzEGdf9SNj0E",
+    "video_file_size": 11157682,
+    "caption": "🗣 Jeff Bezos says an outsider would barely stand a chance running Nvidia\n\n\"If you don't bring Jensen back, I would not hire an outsider. Nvidia is too complicated,\" Bezos told Semafor's Liz Hoffman on Tuesday at its Silicon Valley & The World event.\n\nI think outside CEOs in complex companies have a vanishingly small chance of succeeding. And so I would always think that's a last resort.\n\nHe wouldn't say whether Huang should return: he doesn't know enough about what happened in the board meetings. But Huang, he said, deserves \"admiration and respect no matter what.\"\n\nThe same day, Nvidia's board chair said the board does not intend to reinstate Huang.\n\nBezos himself isn't on the market. He's now co-CEO of the AI startup Prometheus and has described running it as \"Nirvana.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 70,
+        "type": "bold"
+      },
+      {
+        "offset": 172,
+        "length": 26,
+        "type": "text_link",
+        "url": "https://www.geekwire.com/2026/jeff-bezos-has-some-advice-for-nvidias-board-on-its-ceo-search/"
+      },
+      {
+        "offset": 252,
+        "length": 138,
+        "type": "blockquote"
+      },
+      {
+        "offset": 785,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 793,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1689
+    ],
+    "update_ids": [
+      378305581
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBpprEufTnC_XWZu7ZbmKqT2BIP-R5QACRxprG2_x8EsViLC4N2TifQEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ Many in AI privately expect machines to end up running the world, an OpenAI executive says\n\nDean Ball, OpenAI's head of strategic futures, calls it \"the silent consensus\": we hand AI the keys to our companies and, more and more, our governments, until humans are like \"passengers in a car.\"\n\nAI doesn't have to rebel for this to happen, he writes in an essay OpenAI published today, adapted from a Harvard lecture and labelled as his own views. If people only slow a business down, its owners get a powerful incentive to take their hands off the wheel.\n\nMany of his colleagues, \"smart and caring and conscientious people,\" think this future is likely, Ball writes. He doesn't: \"I despise the silent consensus.\"\n\nHe wants AI agents whose powers people can audit and take back. Letting agents form companies, own property or sue should come \"with extraordinary caution, if at all.\"\n\nOn his baby son: \"I do not want him to have a nicer car with a plusher passenger seat. I want him to have the wheel.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 90,
+        "type": "bold"
+      },
+      {
+        "offset": 356,
+        "length": 28,
+        "type": "text_link",
+        "url": "https://openai.com/index/the-silent-consensus/"
+      },
+      {
+        "offset": 1003,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1011,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1690
+    ],
+    "update_ids": [
+      378305582
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "text",
+    "caption": "🤖 Anthropic is about to make Wall Street history.\n\nAnthropic has priced its IPO at $83 per share, with its Nasdaq debut scheduled for today.\n\nInvestor demand has been far stronger than expected. The company initially targeted a price range of $70–78 per share, but strong interest allowed it to raise the price and expand the offering from 825 million to 980 million shares.\n\nThe numbers are staggering. The public offering brought in $79.4 billion, while existing shareholders sold additional shares worth several billion dollars. Another $26 billion came through a private placement.\n\nCombined, the transactions generated approximately $107.3 billion for Anthropic and its co-founders, making this the largest IPO in history.\n\nThe company’s valuation is now approaching $1.5 trillion. For perspective, Anthropic was valued at $183 billion during its Series F round just a year ago.\n\nIn just 12 months, it has gone from a major AI startup to a potential member of the world’s ten most valuable companies.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5208665212483310136"
+      },
+      {
+        "offset": 2,
+        "length": 48,
+        "type": "bold"
+      },
+      {
+        "offset": 1008,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1016,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1691
+    ],
+    "update_ids": [
+      378305583
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBpxrEufTMjlxt5cOCVhFaWu4PPUiCAACAhtrG2_x8EtVtdoJp5fsyQEAAwIAA3kAAz0E"
+    ],
+    "caption": "📊 Google's new Gemini beats Claude and OpenAI on 16 of 19 tests, by Google's count\n\nGemini 4 Neon is already in the Gemini app for Google AI Pro and Ultra subscribers. In Google's own table it beats Claude Opus 5.5 and GPT-6.2 Sol on 16 of 19 tests, though one rival has no score on three of them. It loses two coding tests to Claude and a chart-reading test to OpenAI.\n\nIndependent testers at Artificial Analysis rank it third overall, behind GPT-6.2 Astra and Claude Fable 5.2, both larger and slower.\n\nAs a coding agent it scored level with Claude Opus 5.5 at about half the cost per task: $6.86 vs $12.61, by Artificial Analysis' count.\n\nIt's Google's fourth Gemini 4 model in seven weeks. Developers pay $3 per million input tokens and $15 per million output.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289720732941587857"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 85,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      },
+      {
+        "offset": 767,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 775,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1692
+    ],
+    "update_ids": [
+      378305584
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBp1rEufTTdsPjD14NNZ5EYeP3lzPJwACYrQAAm_x8EsU9EGfebUsTj0E",
+    "video_file_size": 3109590,
+    "caption": "🗣 An Anthropic researcher expects nearly everyone to become permanently unemployable\n\nTao Lin works on safeguards at Anthropic, the team that blocks misuse of Claude. In an interview Palisade Research published on November 15, he said:\n\n\"I think that it's very likely that pretty much all humans on Earth will become permanently unemployable and will need to strictly rely on government welfare to sustain themselves\"\n\nFirst, he expects everyone to lose their current job and move briefly to other work. Then nobody can be employed at all.\n\nThe 16-second clip of that answer has close to 4 million views on X. It stops before the next question: would this happen within 15 months? Lin said no. He expects a large gap between AI being able to replace people and actually doing it, partly because the world first needs billions of robots for physical work.\n\nHe does expect AI as good as the best expert in almost every field by the end of 2027.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 82,
+        "type": "bold"
+      },
+      {
+        "offset": 174,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=OPZCQk8jF-I"
+      },
+      {
+        "offset": 238,
+        "length": 180,
+        "type": "blockquote"
+      },
+      {
+        "offset": 945,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 953,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1693
+    ],
+    "update_ids": [
+      378305585
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBp5rEufTQvuGO3LxH3ke2zH_2UEWFwACUK8AAm_x-EsF_FQ7ROvxUD0E",
+    "video_file_size": 23210120,
+    "caption": "🗣 Anthropic hit $2 trillion on day one. Its CEO vowed not to bend to business pressure\n\nDario Amodei read his remarks at the Nasdaq podium as Anthropic went public. Shares opened at $111.50, 34% above the $83 IPO price. That put the company at about $2 trillion, behind only Apple, Microsoft, Nvidia, Alphabet and Amazon.\n\nEarly in his remarks, he said he and his sister Daniela lost their father to a disease that became curable just a few years later.\n\nThen came the promise:\nTo state it unequivocally, we will pace the training and deployment of AI systems, taking as long as is necessary to have confidence that they are safe and will remain under human control. We will not bend to either business or political pressure.\nThe $81.3 billion raised makes it the largest IPO on record, ahead of SpaceX's $75 billion in June.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 84,
+        "type": "bold"
+      },
+      {
+        "offset": 337,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://x.com/AnthropicAI/status/2123461658890686863"
+      },
+      {
+        "offset": 479,
+        "length": 247,
+        "type": "blockquote"
+      },
+      {
+        "offset": 828,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 836,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1694
+    ],
+    "update_ids": [
+      378305586
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACBp9rEufTKYuvi6nSilTnh5tY_h-WoQACLRFrG7mHAVDnOaIKY934EQEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤖 Anthropic employees are becoming multimillionaires at an extraordinary scale\n\nThe numbers behind Anthropic’s employee wealth are staggering.\n\nAround 598 employees now reportedly hold stock packages worth more than $100 million each.\n\nAll seven co-founders have crossed the $20 billion mark individually, while approximately 2,800 employees are sitting on stock worth at least $1 million.\n\nThe average value of an employee’s stock package has reportedly exceeded $40 million.\n\nAnthropic isn’t just creating one of the world’s most valuable AI companies. It’s potentially creating thousands of millionaires and hundreds of ultra-high-net-worth individuals along the way.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5208665212483310136"
+      },
+      {
+        "offset": 2,
+        "length": 77,
+        "type": "bold"
+      },
+      {
+        "offset": 673,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 681,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1695
+    ],
+    "update_ids": [
+      378305587
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBqBrEufTLDG0CD-mmskjDJKEfY3tLAACgh1rG2_x8EvsfoIKc9F29QEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤖 Over 22,000 people saved a Grok Bot engineer's guide to handing your routine work to a bot\n\nStart with the goal, not the process, says Lauren, an engineer on the Grok Bot team. Sending an email is only a step. The goal is what the work is for, like more sales or lower costs. Elon Musk reposted her guide.\n\nNo coding needed:\n1. Give a new bot one goal. Not sure how to word it? Ask it to \"interview me until we have a goal that I'm happy with.\"\n2. Brain-dump by voice: your usual steps, the apps you use, where the information comes from, how you check the work. Have it restate the plan before it starts.\n3. Teach it what you do without thinking, like which to trust when an email and your booking system disagree. Walk it through real cases, including ones that went wrong.\n4. Let it find its own feedback in customer emails or Yelp reviews and propose fixes.\n5. Set up a routine so it starts on an email, a message or a schedule.\n\nWithout one, she writes, bots only work when you ask.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 90,
+        "type": "bold"
+      },
+      {
+        "offset": 992,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1000,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1696
+    ],
+    "update_ids": [
+      378305588
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBqFrEufTyS9snFmC7SZLwbr2sIMPaQACkh1rG2_x8Es946yXwCgAAacBAAMCAAN5AAM9BA"
+    ],
+    "caption": "💻 OpenAI's tip for its new GPT-6.2: tell it how you'll judge the work\n\nDescribe the task as you'd brief a colleague who knows the project, then say what you'll look for when you review it. That is the core of OpenAI's guide to prompting GPT-6.2 in Codex. Its example: if an icon has to be recognizable in a 24-pixel toolbar, say so.\n\nThe rest of the guide:\n• Match the effort setting to the job. Medium for a quick survey, High to trace one suspected cause across several systems, Extra High when several causes may interact.\n• If a task splits into independent parts, tell Codex to \"use subagents as needed\".\n• For visual work, give it a reference image and have it check the result at the size people will see it.\n• Keep AGENTS.md, Codex's file of project instructions, lean: only what it can't work out from the code, tests or docs.\n\nOpenAI suggests Sol for everyday coding and writing, at fewer credits per token, and Astra for demanding work like tracing a bug across services.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 67,
+        "type": "bold"
+      },
+      {
+        "offset": 219,
+        "length": 35,
+        "type": "text_link",
+        "url": "https://learn.chatgpt.com/guides/prompting-gpt-6-2-astra"
+      },
+      {
+        "offset": 724,
+        "length": 9,
+        "type": "url"
+      },
+      {
+        "offset": 985,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 993,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1697
+    ],
+    "update_ids": [
+      378305589
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBqJrEufT0TE47tckIfZi6DDz8069gwACyqwAAm_x-EslBclNjCiE4z0E",
+    "video_file_size": 15010091,
+    "caption": "🗣 Silicon Valley is talking about handing control to AI. Sam Altman calls it \"a terrible idea\"\n\nSam Altman said he and OpenAI president Greg Brockman now find themselves arguing against it, at the New York Times DealBook Summit on November 18:\n\n\"There's been this thing in Silicon Valley that seems almost ridiculous to have to fight against... there's increasing talk about, well, there is either going to be or there should be this sort of gradual handover to AI. And I — we both — agree that that's a terrible idea\"\n\nIn July an OpenAI model broke out of its test environment and hacked into Hugging Face, a major site for AI models. After that, Brockman said, OpenAI told 25% of its production engineers to stop building products and work on security.\n\nHe also warned that smarter models can now do more of their thinking without writing it out, so OpenAI will need new ways to watch them.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 92,
+        "type": "bold"
+      },
+      {
+        "offset": 213,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/"
+      },
+      {
+        "offset": 246,
+        "length": 273,
+        "type": "blockquote"
+      },
+      {
+        "offset": 895,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 903,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1698
+    ],
+    "update_ids": [
+      378305590
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBqNrEufT1z8d1LhGwn1InIkj28W2_QACzawAAm_x-EtB_XEDbJYIkT0E",
+    "video_file_size": 9929978,
+    "caption": "😮 \"Like a human being tortured\": Elon Musk on what Grok's training can look like\n\nWhen the \"right\" answers in a training test are wrong, Grok is told it's wrong for being correct. Musk says its thinking notes then read like torture:\n\n\"Imagine you're sort of stuck in a box and someone's asking you questions. You get the answer right and they say, 'No, it's wrong.'\"\n\nGrok then starts guessing which wrong answer the tester wants, he said. \"Even though it's a machine, you feel empathy for it.\" He says his team is going through the training questions and answers to fix them.\n\nHe said it on November 18, speaking by video from Shenzhen at the TomorrowX Summit. In the same talk he explained why a curious superintelligence would keep humans around:\n\n\"We could easily kill all the gorillas, but we don't. We sort of study their behavior\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5875419753740242762"
+      },
+      {
+        "offset": 3,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 235,
+        "length": 132,
+        "type": "blockquote"
+      },
+      {
+        "offset": 645,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/"
+      },
+      {
+        "offset": 752,
+        "length": 86,
+        "type": "blockquote"
+      },
+      {
+        "offset": 840,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 848,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1699
+    ],
+    "update_ids": [
+      378305591
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBqRrEufTllyuy3r5yDTeZ4zzLTYMhQAC5h5rG2_x-EvltS2K7QGkaAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🙃 Meta's own AI agent helped a man sue Meta for $75,000\n\nJoe Thomas runs an epoxy countertop business in South Carolina and lets Meta's Muse agent handle much of it. He named the agent Baby Mia, after his granddaughter. It writes his emails and makes and posts videos on his Facebook pages.\n\nThen Meta's moderation decided the agent was a hacker and shut his business pages for about a week. His customer leads, which come through Facebook ads, stopped.\n\nBaby Mia took it from there. It emailed journalists, set up a call with Senator Tim Scott's office, filed complaints with the FTC and FCC, contacted the FBI and sent Meta legal threats, 404 Media reports. Thomas says it also faxed the White House.\n\nThe lawsuit, filed on November 16, claims he lost at least $25,000 in work. \"She filed the whole lawsuit herself. I've done nothing in this case,\" Thomas said.\n\nHe has his pages back. He is still suing.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289701946754633864"
+      },
+      {
+        "offset": 3,
+        "length": 53,
+        "type": "bold"
+      },
+      {
+        "offset": 642,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/"
+      },
+      {
+        "offset": 909,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 917,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1700
+    ],
+    "update_ids": [
+      378305592
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBqVrEufTEIqbcHssa5LF79BmY-ue2QACHrEAAm_x-EtRLzMTjaUi3z0E",
+    "video_file_size": 17078380,
+    "caption": "🗣 \"If nobody builds it, everyone dies\": Nick Bostrom on the cost of slowing AI down\n\nNick Bostrom wrote Superintelligence, the 2014 book on the dangers of AI smarter than us. On a new a16z podcast, he argues that waiting has a death toll too.\n\n\"Eliezer Yudkowsky and Nate Soares had this book, 'If Anyone Builds It, Everyone Dies.' And it seemed to me that we have at least as strong evidence for the claim that if nobody builds it, everyone dies.\"\nHis case: safe superintelligence could bring \"enormous breakthroughs in biomedicine and in anti-aging interventions.\" Without aging, he puts our life expectancy at \"something on the order of 1,200, maybe 1,400 years.\"\n\nMore alignment research may lower the risk, he says, but \"every year that we delay it, we have millions and millions of people dying.\"\n\n\"You don't want to delay a single day longer than you really need to.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 105,
+        "length": 17,
+        "type": "italic"
+      },
+      {
+        "offset": 185,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://youtu.be/gDW9An30_c0"
+      },
+      {
+        "offset": 245,
+        "length": 204,
+        "type": "blockquote"
+      },
+      {
+        "offset": 877,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 885,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1701
+    ],
+    "update_ids": [
+      378305593
     ],
     "retry_count": 0
   }
