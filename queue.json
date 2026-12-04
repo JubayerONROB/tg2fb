@@ -1,398 +1,5 @@
 [
   {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBmZrEELs3omt0YgxC9E9oQMi9MaPPwACLLoAAp3CIEiuhF8kW5B6QT0E",
-    "video_file_size": 824627,
-    "caption": "🔍 Google’s Homepage Gets a Memory\n\nA new side panel opens from a gray bar on the left of Google’s desktop homepage. It stores AI Mode conversations, so users can reopen a thread where they stopped.\n\nThe panel also lets users start a new thread, search older conversations, or connect Gemini Notebook. Google product VP Robbie Stein says people increasingly arrive with questions that need more than one answer.\n\nThe update is rolling out worldwide for desktop users. In tests, Stein says, the panel helped people continue exploring the web.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431644246450908867"
-      },
-      {
-        "offset": 3,
-        "length": 31,
-        "type": "bold"
-      },
-      {
-        "offset": 66,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 127,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 285,
-        "length": 15,
-        "type": "bold"
-      },
-      {
-        "offset": 320,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 427,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 453,
-        "length": 13,
-        "type": "bold"
-      },
-      {
-        "offset": 543,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 543,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 545,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 545,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1638
-    ],
-    "update_ids": [
-      378305530
-    ],
-    "retry_count": 1
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgQAAyEFAAMBClOLWAACBmdrEELso00ozZK5ZB_yzp7xpN8TrAACqhJrGwwHIFCIzxSzI-yCXQEAAwIAA3kAAz0E"
-    ],
-    "caption": "How many foreign customers did you lose this month to a declined card?\n\nYou'll never know. The bank just says no, and the sale disappears.\n\nCrypto doesn't go through the buyer's bank. Add it in a day:\n➡️ a payment form on your site\n➡️ a payment link\n➡️ invoices\n\nFree to connect, no extra charges for tools.\n\n👉 See it in a free demo: @Commerce0xprocessing",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 70,
-        "type": "bold"
-      },
-      {
-        "offset": 201,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5215480011322042129"
-      },
-      {
-        "offset": 232,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5215480011322042129"
-      },
-      {
-        "offset": 250,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5215480011322042129"
-      },
-      {
-        "offset": 309,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 309,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5316622329319529230"
-      },
-      {
-        "offset": 311,
-        "length": 23,
-        "type": "bold"
-      },
-      {
-        "offset": 335,
-        "length": 21,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1639
-    ],
-    "update_ids": [
-      378305531
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "video",
-    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBmhrEELsoMCI4YXmrpO2CfdXbbcILAACqyAAAs7aMFDfqIjc8bw35T0E",
-    "video_file_size": 50894,
-    "caption": "🍏 Apple’s Affordable Device Wave\n\nAccording to Bloomberg’s Mark Gurman, Apple is tying updates for its more affordable models to the iOS 27.4 cycle, expected in February and March.\n\nThe lineup includes iPhone 18e. It also includes an updated base iPad. MacBook Neo, the regular iPhone 18, and a new MacBook Air are expected in the same window. The timing remains an insider report.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5398012024003246287"
-      },
-      {
-        "offset": 3,
-        "length": 30,
-        "type": "bold"
-      },
-      {
-        "offset": 48,
-        "length": 23,
-        "type": "bold"
-      },
-      {
-        "offset": 134,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 162,
-        "length": 18,
-        "type": "bold"
-      },
-      {
-        "offset": 203,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 243,
-        "length": 9,
-        "type": "bold"
-      },
-      {
-        "offset": 254,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 279,
-        "length": 9,
-        "type": "bold"
-      },
-      {
-        "offset": 300,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 384,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 384,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 386,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 386,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1640
-    ],
-    "update_ids": [
-      378305532
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBmlrEELsRGp5adFW_uk5b5085xr7mAACz64AAg6_MEh8V_wu34yWBT0E",
-    "video_file_size": 7695480,
-    "caption": "🤖 Claude Ship Automates GitHub Approvals\n\nAnthropic's Claude Ship uses 3 AI agents to review code, fix issues, then assess whether changes can be merged into the main branch.\n\nThe /ship command in Claude Code starts the workflow from the terminal. Developers can continue writing features while agents handle the previous change.\n\nTeams set which changes AI may approve automatically and which require human review. The beta is available on Team and Enterprise for GitHub projects.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5208665212483310136"
-      },
-      {
-        "offset": 3,
-        "length": 38,
-        "type": "bold"
-      },
-      {
-        "offset": 72,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 181,
-        "length": 5,
-        "type": "bot_command"
-      },
-      {
-        "offset": 181,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 186,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 421,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 484,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 484,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 486,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 486,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1641
-    ],
-    "update_ids": [
-      378305533
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBmprEELs5GgGNEoJeVzlkVyZ7ovYRgAClrUAArSsIEilEOHPEG12kD0E",
-    "video_file_size": 3683093,
-    "caption": "🔍 Gemini 4 Finds Cheaper Quantum Algorithms\n\nDeepMind and Google Quantum AI ran several independent swarms of Gemini 4 agents to optimize quantum circuits. Each idea had to be verified in Lean with a formal mathematical proof.\n\nAfter about 180 iterations, an arcsine procedure for loading numbers into quantum states ran 290x faster. Fusion simulation became 11.8x cheaper, while error-corrected memory fell from 5,650 to 4,338 qubits.\n\nThe gains are still theoretical. No computer in the world can run these circuits yet, so the result is a reduction in the resources future quantum systems may need.\n\n📊@tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431644246450908867"
-      },
-      {
-        "offset": 3,
-        "length": 41,
-        "type": "bold"
-      },
-      {
-        "offset": 46,
-        "length": 30,
-        "type": "bold"
-      },
-      {
-        "offset": 111,
-        "length": 15,
-        "type": "bold"
-      },
-      {
-        "offset": 189,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 241,
-        "length": 14,
-        "type": "bold"
-      },
-      {
-        "offset": 322,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 360,
-        "length": 13,
-        "type": "bold"
-      },
-      {
-        "offset": 414,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 471,
-        "length": 51,
-        "type": "bold"
-      },
-      {
-        "offset": 604,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 604,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5449841756596101801"
-      },
-      {
-        "offset": 606,
-        "length": 5,
-        "type": "mention"
-      },
-      {
-        "offset": 606,
-        "length": 5,
-        "type": "bold"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1642
-    ],
-    "update_ids": [
-      378305534
-    ],
-    "retry_count": 0
-  },
-  {
     "type": "photo",
     "photo_file_ids": [
       "AgACAgIAAyEFAAMBClOLWAACBmtrEELs7srRYFevNm_fFHU_WOvzZgACoB1rG8xcQEg2ycClRUQLiAEAAwIAA3kAAz0E"
@@ -1627,6 +1234,210 @@
     ],
     "update_ids": [
       378305551
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBnxrEXemK1kQVOh-JPCxqTBacbcBAANQJQACiIuAUB_mtCpFsShMPQQ",
+    "video_file_size": 1801189,
+    "caption": "📈 Firecrawl agent skill maps company growth\n\nFirecrawl's Growth Teardown uses more than 3300 tools to collect company data and rebuild its timeline.\n\nThe agent gathers product launches, ad campaigns and sponsor integrations with dates. It matches them to growth spikes to show which marketing moves may have brought in users.\n\nTeardowns of fast-growing startups can show which promotion mechanics to try in your own project.\n\n📊@tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5244837092042750681"
+      },
+      {
+        "offset": 3,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 79,
+        "length": 20,
+        "type": "bold"
+      },
+      {
+        "offset": 427,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 427,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449841756596101801"
+      },
+      {
+        "offset": 429,
+        "length": 5,
+        "type": "mention"
+      },
+      {
+        "offset": 429,
+        "length": 5,
+        "type": "bold"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1660
+    ],
+    "update_ids": [
+      378305552
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBn1rEXemyApuQpZ_cm7zilkdQYkWJQACWLYAAmILgEiObRwBKpSVMz0E",
+    "video_file_size": 6411111,
+    "caption": "🤖 Claude Comes to Apple Watch\n\nRaise your wrist to start a voice chat with Claude or continue an existing conversation on Apple Watch.\n\nThe app supports model and speech controls. With permission, Claude can access location data and scheduling information.\n\nIt works without an iPhone over Wi-Fi or mobile networks, on watchOS 26 and later, for free and paid users. Siri has another competitor on the wrist. Vibe coding is not mentioned.\n\n📊@tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5208665212483310136"
+      },
+      {
+        "offset": 3,
+        "length": 27,
+        "type": "bold"
+      },
+      {
+        "offset": 60,
+        "length": 22,
+        "type": "bold"
+      },
+      {
+        "offset": 123,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 216,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 291,
+        "length": 24,
+        "type": "bold"
+      },
+      {
+        "offset": 320,
+        "length": 20,
+        "type": "bold"
+      },
+      {
+        "offset": 440,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 440,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449841756596101801"
+      },
+      {
+        "offset": 442,
+        "length": 5,
+        "type": "mention"
+      },
+      {
+        "offset": 442,
+        "length": 5,
+        "type": "bold"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1661
+    ],
+    "update_ids": [
+      378305553
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgEAAyEFAAMBClOLWAACBn5rEXemgmKmyrHoAAHEN2LikNcLkxEAAlYOaxuNr4FEdcu4xkEGST4BAAMCAAN5AAM9BA"
+    ],
+    "caption": "⚠ Invest in This AI Platform Today\n\nEvery AI company is renting GPUs they can't afford to buy.\nA single H100 costs ~$26,000. An AI startup needs dozens. Most would rather spend that on engineers — so they rent.\n\n📥Somebody owns those cards and collects the rent.\nGridStake has built a way for that somebody to be you. Fractional GPU ownership from $59, with a fixed 90-day term — you know your exit date and return on investment before you put a cent in.\n\n📥No lock-up for years. No picking which AI company wins.\nAnd most important, highest return on investment in the industry.\n\nStart growing your money at gridstake.si",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5447644880824181073"
+      },
+      {
+        "offset": 2,
+        "length": 32,
+        "type": "bold"
+      },
+      {
+        "offset": 74,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 212,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5443127283898405358"
+      },
+      {
+        "offset": 263,
+        "length": 54,
+        "type": "bold"
+      },
+      {
+        "offset": 408,
+        "length": 20,
+        "type": "bold"
+      },
+      {
+        "offset": 456,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5443127283898405358"
+      },
+      {
+        "offset": 534,
+        "length": 28,
+        "type": "bold"
+      },
+      {
+        "offset": 581,
+        "length": 28,
+        "type": "bold"
+      },
+      {
+        "offset": 609,
+        "length": 12,
+        "type": "url"
+      },
+      {
+        "offset": 609,
+        "length": 12,
+        "type": "bold"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1662
+    ],
+    "update_ids": [
+      378305554
     ],
     "retry_count": 0
   }
