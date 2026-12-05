@@ -7675,5 +7675,50 @@
       378305478
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBoNrEufT0QfJ03SnW0mmDPPah7g4OQACKq8AAt4U0UuA_P54DXpBLD0E",
+    "video_file_size": 21811539,
+    "caption": "🤖 Claude rebuilt the Starship catch in 3D, and you can play it in a browser\n\nWharton professor Ethan Mollick gave Anthropic's Fable and Opus models one job: \"find video of the Starship catch. Render the last 40 seconds or so in 3D in 3js with extreme detail. Let me switch views. No need to include the crowd.\"\n\nWhat came back is a playable web page. It recreates the final 42 seconds of Starship Flight 15: Ship 42 drops out of the clouds, flips and is caught by the tower's arms.\n\nThe real catch happened on November 14, about 22.5 hours after launch. It was the first time SpaceX caught Starship's upper stage.\n\nMollick calls it one of those things that \"would have seemed impossible a few months ago.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 73,
+        "type": "bold"
+      },
+      {
+        "offset": 333,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://ship-42-catch.netlify.app/"
+      },
+      {
+        "offset": 708,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 716,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1667
+    ],
+    "update_ids": [
+      378305559
+    ],
+    "retry_count": 0
   }
 ]
