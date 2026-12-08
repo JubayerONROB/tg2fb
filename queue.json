@@ -2,101 +2,232 @@
   {
     "type": "photo",
     "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBqRrEufTllyuy3r5yDTeZ4zzLTYMhQAC5h5rG2_x-EvltS2K7QGkaAEAAwIAA3kAAz0E"
+      "AgACAgIAAyEFAAMBClOLWAACBqlrF782l3IrWOHxDxch5IJInmxYhwACjydrG9_puEif5QkYoQ9auAEAAwIAA3cAAz0E"
     ],
-    "caption": "🙃 Meta's own AI agent helped a man sue Meta for $75,000\n\nJoe Thomas runs an epoxy countertop business in South Carolina and lets Meta's Muse agent handle much of it. He named the agent Baby Mia, after his granddaughter. It writes his emails and makes and posts videos on his Facebook pages.\n\nThen Meta's moderation decided the agent was a hacker and shut his business pages for about a week. His customer leads, which come through Facebook ads, stopped.\n\nBaby Mia took it from there. It emailed journalists, set up a call with Senator Tim Scott's office, filed complaints with the FTC and FCC, contacted the FBI and sent Meta legal threats, 404 Media reports. Thomas says it also faxed the White House.\n\nThe lawsuit, filed on November 16, claims he lost at least $25,000 in work. \"She filed the whole lawsuit herself. I've done nothing in this case,\" Thomas said.\n\nHe has his pages back. He is still suing.\n\n@aipost 🏴",
+    "caption": "🖥 9.3-Severity Exchange Zero-Day Has No Patch\n\nAttackers are already exploiting a critical Microsoft Exchange zero-day, and there is no patch yet. A malicious email lets them read and send mail as the victim through Outlook Web Access.\n\nThe bug is CVE-2026-145693, rated 9.3 on the CVSS scale. It lets attackers run scripts in the victim's browser, and the linked write-up lists mitigations.\n\n📊 @tech",
     "entities": [
       {
         "offset": 0,
         "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5289701946754633864"
-      },
-      {
-        "offset": 3,
-        "length": 53,
         "type": "bold"
       },
       {
-        "offset": 642,
-        "length": 17,
-        "type": "text_link",
-        "url": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/"
-      },
-      {
-        "offset": 909,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 917,
+        "offset": 0,
         "length": 2,
         "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
+        "custom_emoji_id": "5226746500813464928"
+      },
+      {
+        "offset": 2,
+        "length": 44,
+        "type": "bold"
+      },
+      {
+        "offset": 92,
+        "length": 18,
+        "type": "bold"
+      },
+      {
+        "offset": 134,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 217,
+        "length": 18,
+        "type": "bold"
+      },
+      {
+        "offset": 249,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 272,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 317,
+        "length": 31,
+        "type": "text_link",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      },
+      {
+        "offset": 394,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 397,
+        "length": 5,
+        "type": "mention"
       }
     ],
     "media_group_id": null,
     "chat_id": -1004468214616,
     "message_ids": [
-      1700
+      1705
     ],
     "update_ids": [
-      378305592
+      378305597
     ],
     "retry_count": 0
   },
   {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBqVrEufTEIqbcHssa5LF79BmY-ue2QACHrEAAm_x-EtRLzMTjaUi3z0E",
-    "video_file_size": 17078380,
-    "caption": "🗣 \"If nobody builds it, everyone dies\": Nick Bostrom on the cost of slowing AI down\n\nNick Bostrom wrote Superintelligence, the 2014 book on the dangers of AI smarter than us. On a new a16z podcast, he argues that waiting has a death toll too.\n\n\"Eliezer Yudkowsky and Nate Soares had this book, 'If Anyone Builds It, Everyone Dies.' And it seemed to me that we have at least as strong evidence for the claim that if nobody builds it, everyone dies.\"\nHis case: safe superintelligence could bring \"enormous breakthroughs in biomedicine and in anti-aging interventions.\" Without aging, he puts our life expectancy at \"something on the order of 1,200, maybe 1,400 years.\"\n\nMore alignment research may lower the risk, he says, but \"every year that we delay it, we have millions and millions of people dying.\"\n\n\"You don't want to delay a single day longer than you really need to.\"\n\n@aipost 🏴",
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBqprF782ujDW7OtLAusfuJVMBy_DZQACdChrG9_puEiM1nL4AT53qQEAAwIAA3cAAz0E"
+    ],
+    "caption": "✈️ Telegram Launches Account Recovery Page\n\nTelegram added a new support page for people whose accounts were hacked or who lost access to them. It replaces the standard support form with a step-by-step questionnaire that adapts to your exact situation.\n\nTo speed things up, Telegram asks you to fill it in from the same device and the same internet connection you normally use for your account. The questionnaire lives at telegram.org/restore. Save the link before you need it.\n\n📊 @tech",
     "entities": [
       {
         "offset": 0,
         "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5287468155738821335"
-      },
-      {
-        "offset": 3,
-        "length": 81,
         "type": "bold"
       },
       {
-        "offset": 105,
-        "length": 17,
-        "type": "italic"
-      },
-      {
-        "offset": 185,
-        "length": 12,
-        "type": "text_link",
-        "url": "https://youtu.be/gDW9An30_c0"
-      },
-      {
-        "offset": 245,
-        "length": 204,
-        "type": "blockquote"
-      },
-      {
-        "offset": 877,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 885,
+        "offset": 0,
         "length": 2,
         "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
+        "custom_emoji_id": "5226638160263427260"
+      },
+      {
+        "offset": 2,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 44,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 274,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 315,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 335,
+        "length": 24,
+        "type": "bold"
+      },
+      {
+        "offset": 399,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://telegram.org/restore"
+      },
+      {
+        "offset": 422,
+        "length": 20,
+        "type": "url"
+      },
+      {
+        "offset": 422,
+        "length": 20,
+        "type": "bold"
+      },
+      {
+        "offset": 479,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 482,
+        "length": 5,
+        "type": "mention"
       }
     ],
     "media_group_id": null,
     "chat_id": -1004468214616,
     "message_ids": [
-      1701
+      1706
     ],
     "update_ids": [
-      378305593
+      378305598
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBqtrF782vo65NVKkSMavt_TUU2DJxQACOClrG9_puEgPhAG7kdofKwEAAwIAA3cAAz0E"
+    ],
+    "caption": "🟧 Claude Turns Old Xiaomi Into Grandma Phone\n\nA developer in Spain used Claude to rebuild the software on an old Xiaomi phone for his grandparents. Anyone with a spare phone and an AI assistant can now build a simpler one for older relatives.\n\nThe AI stripped out the bloatware, removed the sound and Wi-Fi toggles so nobody switches them off by accident, and added a large, simple interface. The apps they need sit on the home screen, and there are no ads or pop-ups.\n\nThe volume can no longer be turned down, so a call always gets through.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226856078314088018"
+      },
+      {
+        "offset": 2,
+        "length": 43,
+        "type": "bold"
+      },
+      {
+        "offset": 62,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 73,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 114,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 269,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 292,
+        "length": 23,
+        "type": "bold"
+      },
+      {
+        "offset": 369,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 544,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 547,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1707
+    ],
+    "update_ids": [
+      378305599
     ],
     "retry_count": 0
   }
