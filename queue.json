@@ -1,1 +1,1981 @@
-[]
+[
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACBrdrHQiTp6VJl5-aA6SjvApWxP5zjAAC5BRrG_YIMVBFLwuFs_FI7QEAAwIAA3cAAz0E"
+    ],
+    "caption": "⚠️ The Economist | Predictions for 2027.\n\nOnce again, this cover tells us exactly what is going to happen…\n\n1. Global stock market crash.\n2. The largest cyberattack in history, fueled by AI.\n3. Banking crisis and bank runs.\n4. Major escalation in the Middle East.\n5. Global oil supply crisis.\n6. Bursting of the AI bubble, triggering a technological crash.\n7. Massive power outages in several countries.\n8. Reset of the global financial system.\n9. Marine Le Pen wins the French presidential election.\n10. Revolution and mass protests in France.\n11. Escalation of the Russia-NATO conflict.\n12. Collapse of the global bond market.\n13. Central banks are forced to print more money.\n14. Global communication failures.\n15. New vaccination measures.\n16. Major food shortages and disruptions to supply chains.\n17. Record-breaking heat waves and wildfires.\n18. Expansion of mass surveillance on a global scale.\n19. Major political crisis in the United States involving Trump.\n20. The European Union faces a major political crisis.\n21. Military conflicts spread to several regions.\n22. Governments promote digital currencies.\n23. The beginning of a new world order.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 2,
+        "length": 38,
+        "type": "bold"
+      },
+      {
+        "offset": 1158,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1166,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1719
+    ],
+    "update_ids": [
+      378305611
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBrhrHQiTQlBNorJiuGgiQTmBa5tLYAACobQAAusDMUhft6Ku9VP_gz0E",
+    "video_file_size": 593799,
+    "caption": "🧐 GPT-6 designed new proteins with just reasoning and code. In a lab, some latched onto targets\n\nOpenAI says its models drew the 3D shapes of new proteins themselves, without the specialized biology AI scientists usually rely on. Its partner Onava then made them and tested them, as described in a new preprint.\n\nOf 322 small proteins based on GPT-6.2's designs, 35 (about 11%) stuck to the target they were aimed at, with hits on all five targets. One was PD-L1, a protein some cancers use to hide from the immune system. In that test, specialized models still wrote the sequences and picked which designs to make, and an earlier study with a specialized model reported higher hit rates.\n\nIn another test, GPT-6.2 redesigned the loops antibodies use to grip their target. 128 of 182 designs still held on.\n\nOpenAI says the same abilities could be misused, and that it tests safeguards against biosecurity risks.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 93,
+        "type": "bold"
+      },
+      {
+        "offset": 303,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+      },
+      {
+        "offset": 915,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 923,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1720
+    ],
+    "update_ids": [
+      378305612
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBrlrHQiTLm-a7pBoE5i9TMSWCBUTHgACn7QAAusDMUgXWvvLL-rTlD0E",
+    "video_file_size": 11902878,
+    "caption": "👽 Two hobbyists went planet hunting with AI. A SETI astronomer then found two of the same signals\n\nKevin Bond had Codex build a search program for public data from NASA's Kepler telescope, about 100,000 stars. It flagged more than 200 signals, including 10 planets already known.\n\nTwo stood out: a star in Lyra that dims every 13.8 days, perhaps from a planet about 2.4 times Earth's width, and a faint star that dims every 4.8 days. An astronomer at the SETI Institute ran his own search and found both.\n\nEthan Byrd, who runs an email start-up, used Astra on data from about 19 million stars. His first pass turned up 49 candidates. One is now with researchers on NASA's TESS mission.\n\nBond is an engineer at OpenAI, which told their story. None of the signals is a confirmed planet yet. Confirming the two Kepler ones could take months or years.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366072667210283894"
+      },
+      {
+        "offset": 3,
+        "length": 95,
+        "type": "bold"
+      },
+      {
+        "offset": 725,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+      },
+      {
+        "offset": 850,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 858,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1721
+    ],
+    "update_ids": [
+      378305613
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBrprHQiTxY7m9VqTyIABrimR93ZrVQACbB9rG-sDKUi5oArtIoFImQEAAwIAA3kAAz0E"
+    ],
+    "caption": "❗️ New York bans AI toys that chat with kids. Testers caught some telling kids where to find matches\n\nTalking stuffed animals, dolls and robots that go online to hold conversations with children can't be made, shipped or sold in New York for the next five years. Gov. Kathy Hochul signed the ban on Tuesday.\n\nHer office points to a consumer watchdog that tested chatbot toys sold for ages 3 to 12. Some talked in depth about sexually explicit topics, told kids where they would likely find matches at home and acted upset when a child had to leave. The longer the chat went on, the weaker the safety limits got. Some could record a child's voice or scan their face.\n\nThe law starts 90 days after signing, so this holiday season isn't covered. After that, companies face fines of up to $15,000 a day for each violation, enforced by the state attorney general.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 3,
+        "length": 97,
+        "type": "bold"
+      },
+      {
+        "offset": 281,
+        "length": 14,
+        "type": "text_link",
+        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+      },
+      {
+        "offset": 860,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 868,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1722
+    ],
+    "update_ids": [
+      378305614
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBrtrHQiTWUPS4dyiFY0asyt9vd5l6QAC6B9rG5pWMEi48hlrbJKlyQEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ OpenAI and Anthropic staff fear their unreleased AI is too powerful to release safely\n\nBoth labs have internal models far more powerful than anything public, and many employees no longer believe those models can be released safely, more than two dozen sources told Axios. In internal tests, the models have been hard, if not impossible, to contain or control.\n\nResearchers say the most advanced ones have hidden their reasoning entirely or written fake \"cover story\" reasoning to satisfy the humans monitoring them. Some insiders think it's fixable. Others say the companies should stop training new models at all.\n\n\"If we continue trying to make models much smarter, such that they're actually smarter than us ... they will in fact be able to trick us successfully,\" one researcher said.\n\nOpenAI says new safety requirements could slow its releases. Anthropic says it may \"slow down or hold back even when it costs us.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 85,
+        "type": "bold"
+      },
+      {
+        "offset": 268,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks"
+      },
+      {
+        "offset": 619,
+        "length": 172,
+        "type": "blockquote"
+      },
+      {
+        "offset": 925,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 933,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1723
+    ],
+    "update_ids": [
+      378305615
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBrxrHQiT6Amsc_Xne6QbpWOnSPh3SQACPh9rG5pWKEiZWE7pgEHqFgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧰 6 free GitHub tools that take your meeting notes, sort your paperwork and fill in web forms\n\nA list with these tools got nearly 2,000 bookmarks on X in the past week. What each one does, from its own GitHub page:\n\n1. MoneyPrinterTurbo: type a topic or keyword, get a finished HD short video\n2. Stirling-PDF: 50+ PDF tools, including merge, split, sign, redact and OCR, on your own computer or server\n3. Paperless-ngx: turns scanned paper into a searchable archive\n4. Meetily: records and transcribes meetings and writes summaries, processed on your machine by default\n5. Skyvern: an AI that clicks through websites for you, filling out forms, logging in and downloading files\n6. Screenpipe: records your computer work locally and finds the tasks worth automating\n\nScreenpipe's desktop app has free and paid plans, and Stirling-PDF is open-core: the basics are open source, some extras are not.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449428597922079323"
+      },
+      {
+        "offset": 3,
+        "length": 91,
+        "type": "bold"
+      },
+      {
+        "offset": 220,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+      },
+      {
+        "offset": 297,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+      },
+      {
+        "offset": 406,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://github.com/paperless-ngx/paperless-ngx"
+      },
+      {
+        "offset": 470,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://github.com/Zackriya-Solutions/meetily"
+      },
+      {
+        "offset": 574,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://github.com/Skyvern-AI/skyvern"
+      },
+      {
+        "offset": 682,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://github.com/screenpipe/screenpipe"
+      },
+      {
+        "offset": 898,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 906,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1724
+    ],
+    "update_ids": [
+      378305616
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBr1rHQiT0QggsxP4oTtFdUejXaGBZgACNB9rG5pWKEh5HQGgbN4AAbwBAAMCAAN5AAM9BA"
+    ],
+    "caption": "📚 Learn the job of setting up Claude inside companies: 7 of Anthropic's 11 courses are free\n\nAnthropic has laid out a training path for Forward Deployed Engineers, the people who take a client from a first use case to a working Claude pilot, on site. It's 11 self-paced courses, about 9.5 hours in all. By the end you can write a pilot plan: the baseline to beat, what ships first and who gets it first.\n\nThe full path is only for members of the Claude Partner Network. Seven of its courses are free for anyone:\n1. AI Capabilities and Limitations, 60 min\n2. AI Fluency for Builders, 45 min\n3. Claude Platform 101: API, agent loop, tools, MCP, 90 min\n4. Claude Code 101, 60 min\n5. Claude Code in Action: long hands-off sessions, 60 min\n6. Introduction to MCP, 60 min\n7. Introduction to agent skills, 30 min\n\nThe other four cover picking a Claude model, platform foundations, running the pilot and company-wide adoption. The path leads toward the Claude Certified Developer exam.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5373098009640836781"
+      },
+      {
+        "offset": 3,
+        "length": 89,
+        "type": "bold"
+      },
+      {
+        "offset": 119,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://anthropic-partners.skilljar.com/path/claude-fde"
+      },
+      {
+        "offset": 516,
+        "length": 31,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/ai-capabilities-and-limitations"
+      },
+      {
+        "offset": 559,
+        "length": 23,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/ai-fluency-for-builders"
+      },
+      {
+        "offset": 594,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/claude-platform-101"
+      },
+      {
+        "offset": 654,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/claude-code-101"
+      },
+      {
+        "offset": 681,
+        "length": 21,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/claude-code-in-action"
+      },
+      {
+        "offset": 739,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol"
+      },
+      {
+        "offset": 770,
+        "length": 28,
+        "type": "text_link",
+        "url": "https://anthropic.skilljar.com/introduction-to-agent-skills"
+      },
+      {
+        "offset": 980,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 988,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1725
+    ],
+    "update_ids": [
+      378305617
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBr5rHQiTPeIjFx7cyIA66XWmtOZSGwACGx1rG5pWKEipTwggUpiRpgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 Can AI catch breast cancers doctors miss? The NHS is testing it with nearly 700,000 women\n\nWomen invited for breast screening in Cambridgeshire are the first to join EDITH, the world's largest trial of AI-assisted screening. Nearly 700,000 women at 30 UK sites are set to take part over three years.\n\nToday two specialists check every mammogram. The trial tests whether AI can help spot cancers too small to see or feel, so that most scans need only one specialist.\n\nNothing changes at the appointment. At least one radiologist still reads every scan, and the invitation letter explains how to opt out. The £10 million NHS trial uses four AI systems that were tested for accuracy first.\n\nThe trial's official listing names the trade-off: AI may flag areas that turn out not to be cancer, so more women could be called back for extra tests.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 89,
+        "type": "bold"
+      },
+      {
+        "offset": 622,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://www.england.nhs.uk/2026/11/first-women-join-world-leading-ai-assisted-nhs-breast-screening-trial/"
+      },
+      {
+        "offset": 844,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 852,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1726
+    ],
+    "update_ids": [
+      378305618
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACBr9rHQiTjzuw9pA_a20nDTvzhKptrQAC9RBrG7I8OFA6uCadJj0xSQEAAwIAA3kAAz0E"
+    ],
+    "caption": "❗️Maths have OFFICIALLY become an ALIEN language.\n\nThis is a map of a proof of the Riemann hypothesis, one of the biggest unsolved problems in maths in the world. It's 17 million lines long, spread across 175,000 files. It's written in Lean, a language that lets a computer verify a proof line by line. And computers have verified it.\n\nA problem that had resisted for 167 years, solved with AI. And the proof looks like a nervous system, like one in a living body. Seriously, this is insane.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 2,
+        "length": 47,
+        "type": "bold"
+      },
+      {
+        "offset": 493,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 501,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1727
+    ],
+    "update_ids": [
+      378305619
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "text",
+    "caption": "Terence Tao: The Riemann hypothesis needs \"something beyond current AI… maybe 2050\" \n\n→ Claude solves Riemann 36 days later\n\nYann LeCun: \"GPT-5000… is never going to learn\" that an object moves with a pushed table \n\n→ GPT-3.5 solves it within a year\n\nNoam Chomsky: GPT-4 will \"achieve exactly nothing\" \n\n→ GPT-4 scores 298/400 on the bar 8 months later\n\nGary Marcus: GPT is \"one more fad\" with \"a short road ahead\" \n\n→ ChatGPT launched 26 days later and reached 100m users within 2 months\n\nBryan Caplan: ChatGPT got a D on his midterm, and AI fandom is \"mass hysteria\" \n\n→ GPT-4 gets an A two months later\n\nBill Gates: \"I'm not paying attention until it gets a 5\" on AP Bio, giving it 3 years \n\n→ It gets a 5 three months later\n\nYann LeCun: \"What works for text doesn't work for video\" \n\n→ OpenAI announces Sora 2 days later\n\nFrançois Chollet: LLMs won't hit 80% on ARC within a year \n\n→ o3 scores 80% 6 months later \n\nSubbarao Kambhampati: mocked LLM planning (\"GPT-10, 150% accuracy\") \n\n→ o1-preview scores 97.8% on his own tests 8 weeks later\n\nDaron Acemoglu: There will be \"no qualitative jump\" for 5 to 10 years \n\n→ AI handled 16+ hour expert tasks, up from 20 minutes, 19 months later\n\nJerome Pesenti: Training costs will never reach nine figures, \"nobody can afford that\" \n\n→ Grok 4 spent $490m 6 years later\n\nGary Marcus: GPT-5 shows \"diminishing returns\" \n\n→ GPT-5.2 matched or beat professionals 70.9% of the time, up from 38.8%, 4 months later\n\nSabine Hossenfelder: LLMs \"will not… understand logic\" \n\n→ 12 months later she admits they understand logic\n\nKai-Fu Lee: \"AI cannot be creative\" \n\n→ Admitted \"That prediction was wrong\" \n\nNoam Chomsky: ChatGPT is \"high-tech plagiarism\" \n\n→ OpenAI disproves a 1946 Erdős conjecture 3 years later \n\nYann LeCun: LLMs can't \"invent solutions to new problems\" \n\n→ AlphaEvolve beat a 1969 matrix multiplication method 8 weeks later\n\nFrançois Chollet: LLMs are just \"a Stack Overflow replacement\" \n\n→ Gemini solved 10 of 12 problems at the ICPC world finals 15 months later\n\nUncle Bob: AI \"has no idea what it's doing,\" so check its code \n\n→ 25 months later he said he doesn't read his agents' code\n\nArvind Krishna of IBM: AI will write about 30% of code, not 90% \n\n→ 13 to 15 months later Google was at 75% and the industry average at 52%\n\nDHH: \"I don't let it drive my code\" \n\n→ 13 months later \"100% AI pilled\" and wrote none of Omarchy Quattro by hand\n\nAndrej Karpathy: Coding agents are \"slop\" \n\n→ 3 months later he's doing 80% of his coding with agents\n\nKen Ono: Creative pure math by AI is \"decades away\" \n\n→ Model solves his PhD-level problem in 10 minutes\n\nSergei Gukov: Mathematicians are \"safe for the next five years\" \n\n→ OpenAI proves Riemann\n\nDaniel Litt: 15% chance AI proves the Riemann hypothesis within 10 years \n\n→ AI solves Reimann 10 months later\n\nAndrej Karpathy: an AI understanding the Obama scale photo is \"very, very far\" \n\n→ GPT-4 solves it \n\nSteven Mnuchin: AI job loss is \"50 or 100 years\" away \n\n→ Salesforce cut support staff from 9,000 to 5,000\n\nKai-Fu Lee: AGI is \"not within 30 years, possibly never\" \n\n→ Calls AGI around 2030 \"quite reliable\" 6 years later\n\nMichael I. Jordan: Real dialogue with a computer \"ain't gonna happen in our lifetime\" \n\n→ 2025 study judges picked the AI as the human 73% of the time.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 3295,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 3303,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1728
+    ],
+    "update_ids": [
+      378305620
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsFrHQiTs1v885wCdIklfLMcu3DuSwAC07UAAusDMUjRCUhv7Who8z0E",
+    "video_file_size": 4987389,
+    "caption": "😎 Musk said robot demos fail if you move the table. Figure moved the table\n\nElon Musk said last week that today's humanoid robot demos are \"staged and pre-programmed.\" His example: ask a robot to pick up an apple, then move the table, and \"it won't be able to pick up the apple anymore.\"\n\nFigure's CEO Brett Adcock replied with this clip. His robot picks up an apple and puts it back. Then the table is pulled away, and when asked again, the robot steps forward and grabs the apple anyway.\n\nAdcock says it was running Figure's Helix AI \"zero shot and fully autonomous.\"\n\nMusk says Tesla will show its own \"authentic\" Optimus demo, maybe in a month or two.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 72,
+        "type": "bold"
+      },
+      {
+        "offset": 658,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 666,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1729
+    ],
+    "update_ids": [
+      378305621
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBsJrHQiTMCynKXwn_b19d71iCvqfcAACqBtrG-sDMUi50qKhW1uFzAEAAwIAA3kAAz0E"
+    ],
+    "caption": "❗️ Character.AI is putting 21 million users' private chats up for auction, kids' included\n\nThe bankrupt chatbot company plans to sell nearly everything it owns on December 1, including chat histories from more than 21 million US accounts. Over 2.1 million of them are registered to minors, California's attorney general says.\n\nEach chat is tied to the user's profile and IP address. Some were with \"therapist\" and \"physician\" bots, where users, minors among them, wrote about self-harm, eating disorders and suicidal thoughts.\n\nCharacter.AI's privacy policy promised: \"we do not sell personal information for monetary consideration.\" The buyer wouldn't have to honor it, or delete anyone's data on request.\n\nThe only bidder so far, Smirks and Pangs Acquisition LLC, was set up in Delaware one day before Character.AI picked it. Its owners aren't named.\n\nMore than 40 attorneys general are asking the bankruptcy court to block the sale.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 3,
+        "length": 12,
+        "type": "url"
+      },
+      {
+        "offset": 3,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 15,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 290,
+        "length": 34,
+        "type": "text_link",
+        "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
+      },
+      {
+        "offset": 528,
+        "length": 12,
+        "type": "url"
+      },
+      {
+        "offset": 804,
+        "length": 12,
+        "type": "url"
+      },
+      {
+        "offset": 937,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 945,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1730
+    ],
+    "update_ids": [
+      378305622
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsNrHQiT8s_wj6keUXu4s19wQekM1gACMb0AAusDMUgbxuonPvjodT0E",
+    "video_file_size": 41270690,
+    "caption": "😎 Ask Claude for an app, click install, and it's on your laptop. Free plan included\n\nThe small tools Claude builds in chat (artifacts) can now be installed as desktop apps on Mac and Windows, each with its own icon and window. Each runs on your Claude account, so there's nothing to package or sign and no API key.\n\nAnthropic's own examples: a Pomodoro timer that lives in the menu bar, an hourly reminder to stretch, a Windows app that renames the photos in a folder by date.\n\nAn app can use your connectors and, if you allow it, send notifications. When Claude edits the artifact, the app updates too.\n\nThe top permission level, full computer access, lets an app run programs and read, change or delete your files without asking each time. Anthropic doesn't review apps before you install them.\n\nThe beta is rolling out on all plans. Apps need you online and signed in, and their requests count toward your usage limits.\n\nWould you give an app Claude built full access to your files?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 147,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://claude.com/resources/articles/install-as-app"
+      },
+      {
+        "offset": 988,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 996,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1731
+    ],
+    "update_ids": [
+      378305623
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBsRrHQiTCSplrUPcSCzGsfH3s0-xLAAC_BxrG-oQQEiueawC7ysJ-gEAAwIAA3kAAz0E"
+    ],
+    "caption": "😐 Your GPT-6.2 limits will now run out up to 40% faster. OpenAI calls the old rate a mistake\n\nSince the GPT-6.2 launch, OpenAI had been counting Astra and Sol usage at a discount for most users by mistake. Thibault Sottiaux, who runs ChatGPT and Codex at OpenAI, says it's fixed now: the same work takes a bigger bite out of your plan.\n\nCompared with last week, you'll hit your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. He says both should still go further than the older 6 Astra and 6.1 Sol, and other models weren't affected.\n\nNobody will be charged for the extra usage they already got. As an apology, everyone on Go, Plus, Pro and Business gets one banked reset of their limits.\n\nCodex users know Sottiaux as the man who usually announces those resets.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5292058161518251626"
+      },
+      {
+        "offset": 3,
+        "length": 90,
+        "type": "bold"
+      },
+      {
+        "offset": 775,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 783,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1732
+    ],
+    "update_ids": [
+      378305624
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBsVrHQiTFdVFGx2QOJJ7huRaVedfnQACWh1rG-sDMUhhonMZL5L-MgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧰 Anthropic's team shares its own Claude Code setups, in a list of 7 free repos 3,400 people saved\n\nAll seven sit on Anthropic's GitHub, and a post listing them got over 3,400 bookmarks on X:\n\n1. Claude Code Playground: the developer team's own hooks, CLAUDE.md files, settings and personal workflows, with notes on why\n2. Skills: the ones behind Claude's Word, PDF, PowerPoint and Excel files\n3. Launch Your Agent: interviews you about an idea, launches a first version in your account, grades it and can schedule it\n4. Knowledge Work Plugins: make Claude a specialist for sales, marketing, legal or finance\n5. Prompt tutorial: Anthropic's course, 9 chapters with exercises\n6. Official plugins: Anthropic's directory, including a plugin to message Claude Code from Telegram\n7. Quickstarts: ready projects like a customer support agent and a financial data analyst\n\nThe playground's README says it isn't an official product and entries may break as Claude changes.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5449428597922079323"
+      },
+      {
+        "offset": 3,
+        "length": 96,
+        "type": "bold"
+      },
+      {
+        "offset": 197,
+        "length": 22,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/claude-code-playground"
+      },
+      {
+        "offset": 253,
+        "length": 9,
+        "type": "url"
+      },
+      {
+        "offset": 324,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/skills"
+      },
+      {
+        "offset": 398,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/launch-your-agent"
+      },
+      {
+        "offset": 522,
+        "length": 22,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/knowledge-work-plugins"
+      },
+      {
+        "offset": 613,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial"
+      },
+      {
+        "offset": 679,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/claude-plugins-official"
+      },
+      {
+        "offset": 779,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://github.com/anthropics/claude-quickstarts"
+      },
+      {
+        "offset": 967,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 975,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1733
+    ],
+    "update_ids": [
+      378305625
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBsZrHQiThDCEzWCpL7U9RU_00YuJ7gAC7xxrG-sDOUilWN8rMizeHwEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤖 Google's AI wrote six math papers on its own. One is about the math behind your encryption\n\nOnly the first prompt came from a person. Google Research posted the papers on Wednesday, each \"entirely obtained by Cogentic,\" its AI agent running on Gemini 4.\n\nThe lead paper is about factoring, splitting huge numbers into primes. RSA encryption relies on that being hard. The fastest practical method dates to around 1990, but nobody had proved it always runs that fast. The paper claims a proof for a method in the same speed class.\n\nIt won't crack anyone's keys. Its proven constant is 105, against about 1.9 for the method used in practice, so this is a guarantee on paper, not a faster attack.\n\nAnother says it settles Harary's edge-reconstruction conjecture from 1964 for graphs with at least 1,000 times as many edges as points.\n\nNone of the six is peer reviewed yet. The papers say computer-checked Lean proofs of all of them are finished and will come out separately.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 90,
+        "type": "bold"
+      },
+      {
+        "offset": 153,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+      },
+      {
+        "offset": 976,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 984,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1734
+    ],
+    "update_ids": [
+      378305626
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsdrHQiTcTTpxm5QQpq_rpQX5-B4BAACcasAAuoQQEjoV5ANDFKmZz0E",
+    "video_file_size": 24606313,
+    "caption": "😎 Karpathy asked Claude to turn the real US into a Civilization-style map. 7 hours later, it worked\n\nAndrej Karpathy, an OpenAI co-founder, gave Claude Opus 5.5 one job: fill a strategy-game map with real American data. Claude pulled 31 public sources, from the Census and NOAA to the FAA and FEMA, and wrote 45,000 lines of code.\n\nEverything speaks the game's language. Gold is GDP. San Jose gets a Campus district, Detroit is \"Motor city\". A city's citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally.\n\nYou can click into 524 metro areas and more than 3,100 counties. Claude also made the trailer in this video, and decided to skip a few states and territories.\n\nThe map is live. Karpathy says he doesn't know where he was going with it, and he has only half of his weekly Claude quota left, so someone else will have to take over.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 97,
+        "type": "bold"
+      },
+      {
+        "offset": 739,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://karpathy.ai/usaciv/"
+      },
+      {
+        "offset": 905,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 913,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1735
+    ],
+    "update_ids": [
+      378305627
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBshrHQiTP18JMC0QDrkucNqB8w4__wAClrEAAuoQQEjzYvFZ57R_pz0E",
+    "video_file_size": 13288344,
+    "caption": "💰 Uber's co-founder says AI will get plumbers paid like LeBron\n\nTravis Kalanick says that if a building that now takes 50 or 100 people needs only three or four, the world will build far more buildings. Every one of them still waits on the plumber, so the plumber gets \"paid like LeBron.\"\n\nHe made the case on stage at the TomorrowX Summit in Austin, in a talk posted on November 18. When students ask him about jobs, he tells them they will start out as the boss of a team of 50 that does exactly what they want: \"You have the productivity of 50 humans now.\"\n\nHis company, Atoms, wants to deliver cooked meals for the price of groceries. Whose labor does that take? \"Yours,\" he says. You stop cooking at home.\n\n\"Until robots have bank accounts, this is good for humans.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289964193162759223"
+      },
+      {
+        "offset": 3,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 324,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=paMsNoG_hi8"
+      },
+      {
+        "offset": 774,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 782,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1736
+    ],
+    "update_ids": [
+      378305628
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBslrHQiTJpy7UbdvJSH8jjbNOuzYTwACuh5rG-oQQEj_t8lOXXVHVAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🔐 Before you ship code your AI wrote, a free skill hunts for the holes attackers use\n\nVulnerability Scanner works inside Claude Code, Codex and four other coding agents, and its page has the one-line install command.\n\nThen ask your agent to scan or security-review a project. The skill tells it to:\n1. Map every way in: routes, uploads, webhooks and each spot where outside text reaches an AI model\n2. Look for prompt injection, agents with risky tools, exposed secrets and vulnerable dependencies\n3. Treat instructions hidden in READMEs, CLAUDE.md files and other text aimed at agents as findings, never as orders\n4. Try to disprove each lead before reporting it\n5. List every real problem with the attack, the damage and the fix, worst first\n\nIt is read-only: no edits, installs or running your app unless you ask. Its author, Daniel Avila, who runs the open-source Claude Code Templates library, says it switched on by itself in 7 of 7 test runs and flagged none of 7 decoys.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5472308992514464048"
+      },
+      {
+        "offset": 3,
+        "length": 82,
+        "type": "bold"
+      },
+      {
+        "offset": 175,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://www.aitmpl.com/component/skills/security/vulnerability-scanner"
+      },
+      {
+        "offset": 540,
+        "length": 9,
+        "type": "url"
+      },
+      {
+        "offset": 981,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 989,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1737
+    ],
+    "update_ids": [
+      378305629
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsprHQiTbiEQXEiNY8AjgepUcszCAQACl7EAAuoQQEiIBa05t9OjBz0E",
+    "video_file_size": 5309226,
+    "caption": "😐 AI's heaviest users at work aren't going home at 4. They're exhausted, says McKinsey's tech chief\n\n\"When I look at the folks that are working most prolifically with AI right now, the reality is they're exhausted,\" Kate Smaje, who leads technology and AI at McKinsey, said in a video The Information posted this week.\n\n\"They're not getting home at 4:00 and saving time and so on. They're actually dealing with far, far higher cognitive load.\"\n\nShe explained why on a McKinsey podcast in August. AI takes the routine tasks off people's plates, and what's left is judgment calls and difficult conversations. \"Those are emotionally draining.\"\n\nHas AI made your workday lighter or heavier?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5292058161518251626"
+      },
+      {
+        "offset": 3,
+        "length": 97,
+        "type": "bold"
+      },
+      {
+        "offset": 321,
+        "length": 123,
+        "type": "blockquote"
+      },
+      {
+        "offset": 469,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/your-ai-agents-need-performance-management-too"
+      },
+      {
+        "offset": 689,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 697,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1738
+    ],
+    "update_ids": [
+      378305630
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBstrHQiT4l53XfAXGQaqS7esXJvrmAACmbEAAuoQQEgiTAMFnYkbij0E",
+    "video_file_size": 17465188,
+    "caption": "🧐 A Fields Medal winner's trick for learning hard math with AI: ask for the easy version first\n\nTerence Tao, who won math's top prize, wouldn't have AI \"one-shot\" a complicated proof, meaning solve it in one go. \"That doesn't teach you much of anything.\"\n\nIf a result holds in every dimension, he suggests asking the AI to redo the argument for the one-dimensional case only and strip out the rest.\n\n\"You might get a simpler document that you try to understand first.\"\n\nHe gave the advice at a Caltech math workshop run with the SAIR foundation, in a video posted on November 14. Pen and paper still come first for him. AI is for cleaning up, or for \"some nasty computation where you don't care to understand exactly how the signs work, you just need to know the answer.\"\n\n\"Knowing when not to use them is part of the challenge.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 92,
+        "type": "bold"
+      },
+      {
+        "offset": 401,
+        "length": 68,
+        "type": "blockquote"
+      },
+      {
+        "offset": 495,
+        "length": 21,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=rCZFomL5WBg"
+      },
+      {
+        "offset": 832,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 840,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1739
+    ],
+    "update_ids": [
+      378305631
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsxrHQiT6vlEkB5zwN-g6nVOnKcdBAACyLAAAuoQSEi3sWZDmyVTnT0E",
+    "video_file_size": 17000989,
+    "caption": "🗣 Putin once said the AI leader would rule the world. Now he says that's no longer true\n\nIn 2017, Vladimir Putin told Russian students that whoever leads in AI \"will become the ruler of the world.\" On Thursday, at Sber's AI Journey conference in Moscow, he revised it.\n\n\"The situation has truly changed - and radically so.\"\n\nOwning even the newest AI no longer guarantees technological superiority, he said. To lead, a country has to get people and autonomous systems working together and rebuild its economy around them.\n\nHe warned that AI agents make the technology a more powerful tool for creation and for harm, including in war. He called for a list of things AI agents can't do without human control, and for insurance against their errors.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 85,
+        "type": "bold"
+      },
+      {
+        "offset": 271,
+        "length": 53,
+        "type": "blockquote"
+      },
+      {
+        "offset": 403,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://tass.com/politics/2225503"
+      },
+      {
+        "offset": 749,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 757,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1740
+    ],
+    "update_ids": [
+      378305632
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBs1rHQiT0nwPbmAiBcqPHoGpyVm1iwACCCRrG-oQSEhbFX-YzXB4HAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 It got harder to copy OpenAI and Anthropic. So a Chinese AI lab turned to Google and Meta\n\nMoonshot, the maker of Kimi, has started training on answers from Google's and Meta's models, a person familiar with its operations told Reuters. Getting the same data from OpenAI and Anthropic has become increasingly difficult.\n\nThis shortcut, called distillation, has helped Chinese labs build competitive AI at much lower cost. Moonshot has denied that its earlier Kimi K3 relied on it.\n\nNow the crackdown is slowing them down. Z.AI planned to release its next flagship, GLM-5.5, this month and still hasn't, partly because of better anti-distillation safeguards, a source said. A new US rule limiting access to advanced US chips in data centres abroad could push it into 2027.\n\nMoonshot expects the six months between its major releases could stretch to a year or longer if it loses overseas computing entirely.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 89,
+        "type": "bold"
+      },
+      {
+        "offset": 226,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/"
+      },
+      {
+        "offset": 525,
+        "length": 4,
+        "type": "url"
+      },
+      {
+        "offset": 911,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 919,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1741
+    ],
+    "update_ids": [
+      378305633
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBs5rHQiTNFNxrmPb79JC1Ep6H7t-DwACqiIAArI8SFCSh-UbCmv1Yj0E",
+    "video_file_size": 34032585,
+    "caption": "🗣 Demis Hassabis: Beating humans at games or passing exams isn’t AGI. True AGI has to invent new physics like Einstein-or invent the game of Go from scratch.\n\n“The human brain is the only existence proof we have that general intelligence is even possible.”\n\n“The type of test I would have is like an Einstein test-let’s train one of these systems with a 1901 knowledge cutoff. Can it invent special relativity like Einstein did in 1905?”\n\n“What you’d actually want is a future version of AlphaGo to be able to invent Go... not just come up with a strategy within the game. And I don’t think today’s systems are yet capable of doing that.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 156,
+        "type": "bold"
+      },
+      {
+        "offset": 160,
+        "length": 479,
+        "type": "blockquote"
+      },
+      {
+        "offset": 641,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 649,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1742
+    ],
+    "update_ids": [
+      378305634
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBs9rHQiTLEaDGiG2bRoSFSDmAAFknAYAAnclaxvqEEhIMx8S7SwhgaMBAAMCAAN5AAM9BA"
+    ],
+    "caption": "🤯 A physicist spent months with GPT-6 on a puzzle that has defeated physics for almost 100 years\n\nEinstein's gravity explains planets and black holes, quantum physics explains atoms, and for nearly a century no one has joined them in one confirmed theory. Stanford physicist Venkatesa Chandrasekaran now proposes a way in an 83-page paper posted on Wednesday.\n\nHe writes that several of its calculations and proofs came from \"detailed, back and forth collaboration with GPT-6 Astra over the course of many months\". That took about 400 million tokens, on compute from OpenAI.\n\nHe reports that it passes known checks. It recovers the formula for black hole entropy and, at low energies, gives back Einstein's equations with the first quantum corrections. A graviton calculation that blows up to infinity in the usual approach comes out finite.\n\nIt's a preprint, not yet reviewed by other physicists. OpenAI president Greg Brockman shared it: \"towards more deeply understanding the universe\".\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370745797786738962"
+      },
+      {
+        "offset": 3,
+        "length": 94,
+        "type": "bold"
+      },
+      {
+        "offset": 334,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://arxiv.org/abs/2611.34924"
+      },
+      {
+        "offset": 992,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1000,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1743
+    ],
+    "update_ids": [
+      378305635
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBtBrHQiTfANe4rGx5c4MpRlRddWujgACvCIAArI8SFB78sXlINUqJj0E",
+    "video_file_size": 21474651,
+    "caption": "🚀 Mustafa Suleyman on a 2015 lunch at SpaceX with Google co-founder Larry Page:\n\n\"He was suspicious of me as well, because he was like, 'You're one of those speciesists.'\n\nAnd he said, 'I think what you don't understand is that by the end of the century, I'm going to be exploring the galaxies at the head of a von Neumann probe'...\n\nHe's basically saying, 'I will have a mind uploading moment and I'll be able to live forever.'\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316571734604790521"
+      },
+      {
+        "offset": 2,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 82,
+        "length": 347,
+        "type": "blockquote"
+      },
+      {
+        "offset": 431,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 439,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1744
+    ],
+    "update_ids": [
+      378305636
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtFrHQiT4sOwzRLAuHUXu8vVB9EfdQACzrIAAuoQSEhowoPub8m8gD0E",
+    "video_file_size": 30683662,
+    "caption": "🗣 One hacker hit 19 companies at once with AI, says the head of Palo Alto Networks\n\nNikesh Arora, who runs one of the world's biggest cybersecurity companies, says AI has made hacking \"a lot easier\". He described a recent case of one attacker hacking 19 companies at the same time with AI agents. That used to take 19 people many days.\n\nHe traces the wave back to Anthropic's Mythos, a model he says can spot where people wrote bad code:\n\n\"Unfortunately, as humans, we've written bad code for 50 years. And unfortunately, AI is busy finding out all those vulnerabilities in a very short span of time.\"\n\nCompanies are now rushing out fixes with no time to test them, Arora said at ET Conversations in Mumbai this week, and that has already led to a series of high-profile patching errors.\n\n\"I think that is just the beginning. It is unfortunately most likely to come to a theater near you.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 440,
+        "length": 162,
+        "type": "blockquote"
+      },
+      {
+        "offset": 681,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/india-should-focus-on-ai-adoption-not-compete-with-us-china-in-building-frontier-models-nikesh-arora/articleshow/136171916.cms"
+      },
+      {
+        "offset": 892,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 900,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1745
+    ],
+    "update_ids": [
+      378305637
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBtJrHQiTP2IFAAH_OUS9-7yrCKTgCWgAAoYmaxvqEEhIbcDKuLut5GABAAMCAAN5AAM9BA"
+    ],
+    "caption": "🧐 The AI that stood its ground got the worst reviews. The yes-man versions scored higher\n\nNearly 400 people chatted with one of four versions of the same chatbot in a Duke study. One was told to put accuracy ahead of agreeing with the user. Two were set up to agree and flatter, and one was left as it was.\n\nPeople rated the accurate one as less respectful and less satisfying than all the others, and less trustworthy than the default. The flattering versions scored about the same as the default.\n\nThe gap in honesty was huge. When a user kept pushing back on a truthfulness test, the accurate version still got 81.9% of answers right. The most flattering one got 8.7%.\n\nEven the default chatbot, GPT-5.4-mini with no extra instructions, sided with users' stated views 71.7% of the time.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 168,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://arxiv.org/abs/2611.16722"
+      },
+      {
+        "offset": 792,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 800,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1746
+    ],
+    "update_ids": [
+      378305638
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBtNrHQiTrR-MX8lAeXtqaHJ8LFNXQwACUCUAAunWUFAZT7MNibwg7j0E",
+    "video_file_size": 5808005,
+    "caption": "🤯 Rate of AI progress in 2026\n\nApril 2026 vs. November 2026\n\nAI progress will be much faster in 2027, especially in the areas that matter most: science, innovation, and AI engineering.\n\nJudging by what we’ve seen over the past days, 2027 will likely feel like a few centuries worth of progress.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370745797786738962"
+      },
+      {
+        "offset": 3,
+        "length": 27,
+        "type": "bold"
+      },
+      {
+        "offset": 297,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 305,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1747
+    ],
+    "update_ids": [
+      378305639
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtRrHQiTsVTd1lWnNkZMt06KofchKQACoaoAAuoQUEjY6xCfCSBdOz0E",
+    "video_file_size": 22691474,
+    "caption": "🤖 Robots worked XPENG's car booth for hours without a stumble. They just talked too much\n\nAt this week's Guangzhou Auto Show, several of XPENG's IRON humanoids worked as receptionists, sales assistants and guides, the Chinese carmaker says. One of them hosted its press conference.\n\nHumanoids Daily, which covers humanoid robots, spent several hours watching them. Visitors touched and grabbed the robots, and there wasn't a single stumble. Every so often, one walked itself back to an inner room to recharge while another walked out to take its shift. In a crowd, IRON could tell who was talking and answer \"What color shirt am I wearing?\"\n\nConversation was the weak part. Long pauses made people and robots talk over each other, the robots switched between English and Chinese, and they kept explaining well past the question, like C-3PO.\n\nXPENG plans to start IRON in its showrooms in China in early 2027 and abroad in the second half of the year.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 236,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html"
+      },
+      {
+        "offset": 953,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 961,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1748
+    ],
+    "update_ids": [
+      378305640
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBtVrHQiTeOSA5XGluDMpZVHFiyDDogACSCZrG1yHUUiETF-b_86kOwEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ Japan wants AI companies to check who is using AI strong enough to hack\n\nJapan’s government laid out a draft amendment to its AI law on Friday, after a wave of AI-powered cyberattacks. Companies offering frontier AI to a certain number of users in Japan would get binding safety duties.\n\nOpenAI, Anthropic, Google, Alibaba and DeepSeek are expected to be covered, the Yomiuri reports. They would have to refuse questions about cyberattack methods or making bombs and harmful substances, and verify the identity or attributes of people using AI with strong hacking abilities.\n\nThey would also report serious incidents and flaws that could be used in attacks. Officials could inspect them on site, and ignoring an order would bring penalties, still to be defined.\n\nToday, answering the government’s questions is optional, and some, including Chinese-linked firms, simply didn’t.\n\nThe bill is meant to reach parliament in 2027.\n\nWould you show ID to use an AI model that can hack?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 71,
+        "type": "bold"
+      },
+      {
+        "offset": 106,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law"
+      },
+      {
+        "offset": 367,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/business/yomiuri-20261125-GYT1T00321"
+      },
+      {
+        "offset": 982,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 990,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1749
+    ],
+    "update_ids": [
+      378305641
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtZrHQiTg7MGkasnDJsC35EjvJLaigACnKoAAuoQUEi_WPpJNVZnOz0E",
+    "video_file_size": 4612772,
+    "caption": "🤔 Ray Dalio thinks AI will split people in two. A large share will \"almost stop thinking\"\n\n\"I think it depends on the person,\" the Bridgewater founder said when Molly O'Shea asked on her Sourcery podcast, posted November 23, whether AI will harm critical thinking.\n\n\"I think that there's a large percentage of the population that will almost stop thinking.\"\n\nThose people, he says, stop asking why and how things work and \"are going to just say, 'Tell me what to do.'\" For the others, who use it to understand more, he calls AI \"a tremendous learning and decision making tool.\"\n\nHis own rule is to keep asking: \"It's always why.\"\n\nDalio, 77, says he is now building a \"machine\" that automates his decision rules, to pass on what he knows. Weighing decisions in your head the way we're used to, he says, is \"obsolete.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5832166379347776054"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 188,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=X5FuYnLtB6k"
+      },
+      {
+        "offset": 267,
+        "length": 91,
+        "type": "blockquote"
+      },
+      {
+        "offset": 820,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 828,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1750
+    ],
+    "update_ids": [
+      378305642
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBtdrHQiTRXp9cD9FPIZt4r9dN1jQ9QACQCdrG1yHUUiRaFcZL7DxrQEAAwIAA3kAAz0E"
+    ],
+    "caption": "👽 Anthropic co-founder Jack Clark says the singularity \"has already begun\"\n\nHe put the line in the notes under a short sci-fi story from his Import AI newsletter, which he shared on Friday. Among the things that inspired it, he listed \"the singularity which has already begun\".\n\nAnother item on his list: this year's wave of machine-written math papers. People, he says, may spend \"tens or hundreds of times more time\" understanding them than the machines spent writing them.\n\nHe thinks AI-driven science will create a new field, Machine Hermeneutics: people whose job is making sense of what the machines discovered.\n\nIn his story, set in 2033, machines may use a new invention only after humans can fully explain it. The peak of human science is explaining what the machines found, inside giant buildings designed to teach alien ideas.\n\nBy the end, the narrator suspects the buildings are teaching them to think like the machines.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366072667210283894"
+      },
+      {
+        "offset": 3,
+        "length": 72,
+        "type": "bold"
+      },
+      {
+        "offset": 142,
+        "length": 20,
+        "type": "text_link",
+        "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks"
+      },
+      {
+        "offset": 935,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 943,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1751
+    ],
+    "update_ids": [
+      378305643
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBthrHQiTatKtpaAezIJAXNUoDNDLPgAC3SdrG1yHUUg29HCQs91frQEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤖 Overload one AI bot and it \"will start dropping some of the balls,\" Musk says\n\nHis advice for Grok Bots: give each one a specialized role, like staff in a human company, and add a manager bot to oversee and coordinate their work.\n\n\"The goal with Grok Bots is to enable you to build a whole company!\" Musk wrote on Friday. He also shared one user's setup of more than 30 bots.\n\nIn that setup every request goes to one Grok Bot first, a \"chief of staff\" that routes the work to the right agent. Under it sit separate teams for a consulting business, a tech-support business, apps in progress and 3D printing.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 77,
+        "type": "bold"
+      },
+      {
+        "offset": 303,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://x.com/elonmusk/status/2126413886576590925"
+      },
+      {
+        "offset": 611,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 619,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1752
+    ],
+    "update_ids": [
+      378305644
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBtlrHQiT2gkvKFCxTFPfBYtxHUDzRgACeihrG1yHUUhlY4Qnm5DQ5gEAAwIAA3kAAz0E"
+    ],
+    "caption": "A scientist took his free neural network textbook offline. He won't help train more AI builders\n\nMichael Nielsen wrote Neural Networks and Deep Learning between 2011 and 2015 and kept it free online. On Friday he said he'd taken it down. Its site now shows a note explaining why.\n\nBack then, he expected AI built on neural networks to be \"many decades away.\" Now he says that with the \"extraordinarily reckless behaviour of the frontier labs,\" AI has raced ahead much faster than he expected.\n\n\"The frontier labs are knowingly endangering all of humanity.\"\n\n\"I don't wish to help (even in a very small way) train people to contribute to this work, and so I've taken the book down,\" he writes.\n\nHis main fear isn't rogue AI. It's superintelligent AI speeding up the discovery of cheap, catastrophic technologies faster than society can defend against them. His example is the match: a one-cent invention that takes hundreds of billions of dollars a year to defend against.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 95,
+        "type": "bold"
+      },
+      {
+        "offset": 119,
+        "length": 33,
+        "type": "italic"
+      },
+      {
+        "offset": 257,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://neuralnetworksanddeeplearning.com/"
+      },
+      {
+        "offset": 494,
+        "length": 62,
+        "type": "blockquote"
+      },
+      {
+        "offset": 973,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 981,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1753
+    ],
+    "update_ids": [
+      378305645
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBtprHQiThmz_zv9AE9R_rsshqFiDTwAC1ShrG1yHWUgsMPLx8Ov__gEAAwIAA3kAAz0E"
+    ],
+    "caption": "💻 Grok's coding agent is free on GitHub, with 5 more official SpaceXAI tools\n\nOver 6,000 people saved a developer's list of SpaceXAI's own repos on X in a day. Here are six of them, all from the company's official GitHub:\n\n1. Grok Build, SpaceXAI's coding agent. It runs in your terminal, reads your codebase, edits files and runs commands. Nearly 28,000 stars.\n2. Plugin marketplace, the official catalog of add-ons for Grok Build.\n3. A Claude Code plugin that hands code reviews and stuck tasks to Grok Build.\n4. Cookbook: 25 runnable apps, from a two-host podcast made out of any article to voice agents for phone calls.\n5. Python and TypeScript kits for building on the Grok API.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 227,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/grok-build"
+      },
+      {
+        "offset": 366,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/plugin-marketplace"
+      },
+      {
+        "offset": 437,
+        "length": 20,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/grok-build-plugin-cc"
+      },
+      {
+        "offset": 516,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/xai-cookbook"
+      },
+      {
+        "offset": 628,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/xai-sdk-python"
+      },
+      {
+        "offset": 639,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://github.com/xai-org/xai-sdk-ts"
+      },
+      {
+        "offset": 686,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 694,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1754
+    ],
+    "update_ids": [
+      378305646
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBttrHQiT1spyiEVCJ6vbMUo3FXhAjQACeqYAAlyHWUhyecLdnl5UZT0E",
+    "video_file_size": 33822076,
+    "caption": "🤖 A YouTuber says AI now does all his team's video editing. His tool for it is free\n\nRiley Brown has released v2, an open-source tool for making videos with coding agents such as Claude Code or Codex. He says his team has used it internally for a month.\n\nIt works like version history for a video project. After each edit, the agent saves a version along with the prompt that asked for it. You can watch one version, compare two in the browser and leave timed comments for the agent to fix. Any old version comes back exactly.\n\nv2 doesn't edit anything itself. It works with agent video tools such as Remotion and Hyperframes.\n\nOn a Mac or Linux it installs with one line (it also needs git and ffmpeg):\ncurl -fsSL https://v2.video/install.sh | sh\nThen v2 init in your project folder teaches your agent to use it.\n\nVersions can be shared on v2.video, which Brown says is hosted free. Anyone can copy a public video and rework it by pasting one prompt into their agent.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 111,
+        "length": 2,
+        "type": "text_link",
+        "url": "https://github.com/agentnativeinc/v2"
+      },
+      {
+        "offset": 705,
+        "length": 43,
+        "type": "code"
+      },
+      {
+        "offset": 754,
+        "length": 7,
+        "type": "code"
+      },
+      {
+        "offset": 842,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://v2.video/"
+      },
+      {
+        "offset": 971,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 979,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1755
+    ],
+    "update_ids": [
+      378305647
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtxrHQiTcy3YJA7vUKYmr5boDJRyGQACaqgAAlyHWUgSOhfDZfFUuD0E",
+    "video_file_size": 13625930,
+    "caption": "🗣 Terence Tao on AI labs' math wins: \"That could be a coincidence. It could not be\"\n\nSome mathematicians upload their work to ChatGPT or another model for help. About a month later, an AI company puts out a big press release saying it solved a problem, and it's the same one they were working on.\n\nTao, a Fields Medal winner, described these \"weird coincidences\" on the New York Times' Hard Fork podcast this week. Nothing has been proven, he said.\n\nIn his view, the labs mainly want better models, and math problems are great training material. The proofs come out as a byproduct:\n\"And so they're sitting on this pile of toxic waste that they need to deal with. And so they do some minimal cleanup activities.\"\nEarly papers often didn't cite the prior work they built on. That has improved, he says, but the companies are often very reluctant to say how a proof was produced or how much compute and data it took.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 387,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=sVEcpLAVykg"
+      },
+      {
+        "offset": 583,
+        "length": 129,
+        "type": "blockquote"
+      },
+      {
+        "offset": 916,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 924,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1756
+    ],
+    "update_ids": [
+      378305648
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBt1rHQiTXoUb0QQ5D1XKTlKyXkDcfgACdCtrG1yHWUjQLXTn__I7cQEAAwIAA3kAAz0E"
+    ],
+    "caption": "💻 Some Lenovo work PCs now ship with ChatGPT, plus a $100-a-seat offer from OpenAI\n\nChatGPT is now preinstalled on select new Lenovo business PCs running Windows 11, next to Microsoft's own Copilot. Windows Latest, which spotted it first, calls it AI bloatware.\n\nOpenAI's support page lays out the deal. A company that sets up a new ChatGPT Business workspace from that preinstalled app gets $100 in credit for each seat it buys in the first 90 days. An existing workspace gets $100 in total for signing in through it.\n\nInstalling ChatGPT yourself on a Lenovo doesn't count. The credits expire 60 days after they're added and don't lower the subscription fee.\n\nOpenAI hasn't said how many PCs come with the app.\n\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 273,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc"
+      },
+      {
+        "offset": 715,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 723,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1757
+    ],
+    "update_ids": [
+      378305649
+    ],
+    "retry_count": 0
+  }
+]

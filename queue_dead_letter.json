@@ -7770,5 +7770,44 @@
       378305586
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBrZrHQiT5Og28ULdzqsIbwzDY1FiOgAC_qkAAppWKEgmL1ZLrg3pZT0E",
+    "video_file_size": 49445023,
+    "caption": "😎 Google's AI rebuilt Alan Turing's 1936 room in 3D from old photos, with a working Turing machine\n\nGoogle DeepMind says its Gemini 4 Neon model made an interactive 3D copy of Room X.8 at King's College, Cambridge, Turing's study in 1936. It worked from archival photos inside Antigravity, Google's AI coding tool.\n\nThe room has a running Universal Turing Machine in it. That is the idea Turing published in 1936: one machine that can carry out the steps of any other, the concept modern computers grew out of.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 96,
+        "type": "bold"
+      },
+      {
+        "offset": 513,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 521,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1718
+    ],
+    "update_ids": [
+      378305610
+    ],
+    "retry_count": 0
   }
 ]
