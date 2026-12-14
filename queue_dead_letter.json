@@ -7809,5 +7809,50 @@
       378305610
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsNrHQiT8s_wj6keUXu4s19wQekM1gACMb0AAusDMUgbxuonPvjodT0E",
+    "video_file_size": 41270690,
+    "caption": "😎 Ask Claude for an app, click install, and it's on your laptop. Free plan included\n\nThe small tools Claude builds in chat (artifacts) can now be installed as desktop apps on Mac and Windows, each with its own icon and window. Each runs on your Claude account, so there's nothing to package or sign and no API key.\n\nAnthropic's own examples: a Pomodoro timer that lives in the menu bar, an hourly reminder to stretch, a Windows app that renames the photos in a folder by date.\n\nAn app can use your connectors and, if you allow it, send notifications. When Claude edits the artifact, the app updates too.\n\nThe top permission level, full computer access, lets an app run programs and read, change or delete your files without asking each time. Anthropic doesn't review apps before you install them.\n\nThe beta is rolling out on all plans. Apps need you online and signed in, and their requests count toward your usage limits.\n\nWould you give an app Claude built full access to your files?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 147,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://claude.com/resources/articles/install-as-app"
+      },
+      {
+        "offset": 988,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 996,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1731
+    ],
+    "update_ids": [
+      378305623
+    ],
+    "retry_count": 0
   }
 ]
