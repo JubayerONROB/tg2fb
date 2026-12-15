@@ -7854,5 +7854,50 @@
       378305623
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBsdrHQiTcTTpxm5QQpq_rpQX5-B4BAACcasAAuoQQEjoV5ANDFKmZz0E",
+    "video_file_size": 24606313,
+    "caption": "😎 Karpathy asked Claude to turn the real US into a Civilization-style map. 7 hours later, it worked\n\nAndrej Karpathy, an OpenAI co-founder, gave Claude Opus 5.5 one job: fill a strategy-game map with real American data. Claude pulled 31 public sources, from the Census and NOAA to the FAA and FEMA, and wrote 45,000 lines of code.\n\nEverything speaks the game's language. Gold is GDP. San Jose gets a Campus district, Detroit is \"Motor city\". A city's citizens are its real workforce: 1 in 4 San Jose workers are engineers, coders or scientists, against 1 in 14 nationally.\n\nYou can click into 524 metro areas and more than 3,100 counties. Claude also made the trailer in this video, and decided to skip a few states and territories.\n\nThe map is live. Karpathy says he doesn't know where he was going with it, and he has only half of his weekly Claude quota left, so someone else will have to take over.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 97,
+        "type": "bold"
+      },
+      {
+        "offset": 739,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://karpathy.ai/usaciv/"
+      },
+      {
+        "offset": 905,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 913,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1735
+    ],
+    "update_ids": [
+      378305627
+    ],
+    "retry_count": 0
   }
 ]
