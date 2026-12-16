@@ -7948,5 +7948,149 @@
       378305634
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBtBrHQiTfANe4rGx5c4MpRlRddWujgACvCIAArI8SFB78sXlINUqJj0E",
+    "video_file_size": 21474651,
+    "caption": "🚀 Mustafa Suleyman on a 2015 lunch at SpaceX with Google co-founder Larry Page:\n\n\"He was suspicious of me as well, because he was like, 'You're one of those speciesists.'\n\nAnd he said, 'I think what you don't understand is that by the end of the century, I'm going to be exploring the galaxies at the head of a von Neumann probe'...\n\nHe's basically saying, 'I will have a mind uploading moment and I'll be able to live forever.'\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316571734604790521"
+      },
+      {
+        "offset": 2,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 82,
+        "length": 347,
+        "type": "blockquote"
+      },
+      {
+        "offset": 431,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 439,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1744
+    ],
+    "update_ids": [
+      378305636
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtFrHQiT4sOwzRLAuHUXu8vVB9EfdQACzrIAAuoQSEhowoPub8m8gD0E",
+    "video_file_size": 30683662,
+    "caption": "🗣 One hacker hit 19 companies at once with AI, says the head of Palo Alto Networks\n\nNikesh Arora, who runs one of the world's biggest cybersecurity companies, says AI has made hacking \"a lot easier\". He described a recent case of one attacker hacking 19 companies at the same time with AI agents. That used to take 19 people many days.\n\nHe traces the wave back to Anthropic's Mythos, a model he says can spot where people wrote bad code:\n\n\"Unfortunately, as humans, we've written bad code for 50 years. And unfortunately, AI is busy finding out all those vulnerabilities in a very short span of time.\"\n\nCompanies are now rushing out fixes with no time to test them, Arora said at ET Conversations in Mumbai this week, and that has already led to a series of high-profile patching errors.\n\n\"I think that is just the beginning. It is unfortunately most likely to come to a theater near you.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 440,
+        "length": 162,
+        "type": "blockquote"
+      },
+      {
+        "offset": 681,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/india-should-focus-on-ai-adoption-not-compete-with-us-china-in-building-frontier-models-nikesh-arora/articleshow/136171916.cms"
+      },
+      {
+        "offset": 892,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 900,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1745
+    ],
+    "update_ids": [
+      378305637
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtRrHQiTsVTd1lWnNkZMt06KofchKQACoaoAAuoQUEjY6xCfCSBdOz0E",
+    "video_file_size": 22691474,
+    "caption": "🤖 Robots worked XPENG's car booth for hours without a stumble. They just talked too much\n\nAt this week's Guangzhou Auto Show, several of XPENG's IRON humanoids worked as receptionists, sales assistants and guides, the Chinese carmaker says. One of them hosted its press conference.\n\nHumanoids Daily, which covers humanoid robots, spent several hours watching them. Visitors touched and grabbed the robots, and there wasn't a single stumble. Every so often, one walked itself back to an inner room to recharge while another walked out to take its shift. In a crowd, IRON could tell who was talking and answer \"What color shirt am I wearing?\"\n\nConversation was the weak part. Long pauses made people and robots talk over each other, the robots switched between English and Chinese, and they kept explaining well past the question, like C-3PO.\n\nXPENG plans to start IRON in its showrooms in China in early 2027 and abroad in the second half of the year.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 236,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html"
+      },
+      {
+        "offset": 953,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 961,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1748
+    ],
+    "update_ids": [
+      378305640
+    ],
+    "retry_count": 0
   }
 ]
