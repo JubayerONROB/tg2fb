@@ -7899,5 +7899,54 @@
       378305627
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACBs5rHQiTNFNxrmPb79JC1Ep6H7t-DwACqiIAArI8SFCSh-UbCmv1Yj0E",
+    "video_file_size": 34032585,
+    "caption": "🗣 Demis Hassabis: Beating humans at games or passing exams isn’t AGI. True AGI has to invent new physics like Einstein-or invent the game of Go from scratch.\n\n“The human brain is the only existence proof we have that general intelligence is even possible.”\n\n“The type of test I would have is like an Einstein test-let’s train one of these systems with a 1901 knowledge cutoff. Can it invent special relativity like Einstein did in 1905?”\n\n“What you’d actually want is a future version of AlphaGo to be able to invent Go... not just come up with a strategy within the game. And I don’t think today’s systems are yet capable of doing that.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 156,
+        "type": "bold"
+      },
+      {
+        "offset": 160,
+        "length": 479,
+        "type": "blockquote"
+      },
+      {
+        "offset": 641,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 649,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1742
+    ],
+    "update_ids": [
+      378305634
+    ],
+    "retry_count": 0
   }
 ]
