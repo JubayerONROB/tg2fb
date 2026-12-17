@@ -8153,5 +8153,94 @@
       378305647
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBuZrIuudtR3GKISWbs-YmphmRL_EDwACGaUAAicm6EhTEQ99bl9t5T0E",
+    "video_file_size": 21401275,
+    "caption": "🧿 GPT-6.3 Astra Rebuilds Sutro Baths in 3D\n\nOpenAI shared a clip of GPT-6.3 Astra recreating the Sutro Baths, a bath complex in San Francisco that burned down in 1966. The model built the whole scene in Blender, and the video shows the result.\n\nAccording to OpenAI, Astra did it without any video model. It reportedly found the original blueprints and hundreds of archive photos on its own. Even the splash at the bottom of the slide, around 0:29, comes from the model's own scene.\n\nA building lost to fire is back, at least on screen.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226639143810936496"
+      },
+      {
+        "offset": 2,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 45,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 69,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 98,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 163,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 204,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 259,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 353,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 443,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 538,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 541,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1766
+    ],
+    "update_ids": [
+      378305658
+    ],
+    "retry_count": 0
   }
 ]
