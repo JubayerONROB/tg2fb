@@ -2,250 +2,6 @@
   {
     "type": "photo",
     "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBtVrHQiTeOSA5XGluDMpZVHFiyDDogACSCZrG1yHUUiETF-b_86kOwEAAwIAA3kAAz0E"
-    ],
-    "caption": "⚠️ Japan wants AI companies to check who is using AI strong enough to hack\n\nJapan’s government laid out a draft amendment to its AI law on Friday, after a wave of AI-powered cyberattacks. Companies offering frontier AI to a certain number of users in Japan would get binding safety duties.\n\nOpenAI, Anthropic, Google, Alibaba and DeepSeek are expected to be covered, the Yomiuri reports. They would have to refuse questions about cyberattack methods or making bombs and harmful substances, and verify the identity or attributes of people using AI with strong hacking abilities.\n\nThey would also report serious incidents and flaws that could be used in attacks. Officials could inspect them on site, and ignoring an order would bring penalties, still to be defined.\n\nToday, answering the government’s questions is optional, and some, including Chinese-linked firms, simply didn’t.\n\nThe bill is meant to reach parliament in 2027.\n\nWould you show ID to use an AI model that can hack?\n\n@aipost 🏴",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5366332658760580843"
-      },
-      {
-        "offset": 3,
-        "length": 71,
-        "type": "bold"
-      },
-      {
-        "offset": 106,
-        "length": 15,
-        "type": "text_link",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law"
-      },
-      {
-        "offset": 367,
-        "length": 19,
-        "type": "text_link",
-        "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/business/yomiuri-20261125-GYT1T00321"
-      },
-      {
-        "offset": 982,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 990,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1749
-    ],
-    "update_ids": [
-      378305641
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "video",
-    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBtZrHQiTg7MGkasnDJsC35EjvJLaigACnKoAAuoQUEi_WPpJNVZnOz0E",
-    "video_file_size": 4612772,
-    "caption": "🤔 Ray Dalio thinks AI will split people in two. A large share will \"almost stop thinking\"\n\n\"I think it depends on the person,\" the Bridgewater founder said when Molly O'Shea asked on her Sourcery podcast, posted November 23, whether AI will harm critical thinking.\n\n\"I think that there's a large percentage of the population that will almost stop thinking.\"\n\nThose people, he says, stop asking why and how things work and \"are going to just say, 'Tell me what to do.'\" For the others, who use it to understand more, he calls AI \"a tremendous learning and decision making tool.\"\n\nHis own rule is to keep asking: \"It's always why.\"\n\nDalio, 77, says he is now building a \"machine\" that automates his decision rules, to pass on what he knows. Weighing decisions in your head the way we're used to, he says, is \"obsolete.\"\n\n@aipost 🏴",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5832166379347776054"
-      },
-      {
-        "offset": 3,
-        "length": 87,
-        "type": "bold"
-      },
-      {
-        "offset": 188,
-        "length": 16,
-        "type": "text_link",
-        "url": "https://www.youtube.com/watch?v=X5FuYnLtB6k"
-      },
-      {
-        "offset": 267,
-        "length": 91,
-        "type": "blockquote"
-      },
-      {
-        "offset": 820,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 828,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1750
-    ],
-    "update_ids": [
-      378305642
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBtdrHQiTRXp9cD9FPIZt4r9dN1jQ9QACQCdrG1yHUUiRaFcZL7DxrQEAAwIAA3kAAz0E"
-    ],
-    "caption": "👽 Anthropic co-founder Jack Clark says the singularity \"has already begun\"\n\nHe put the line in the notes under a short sci-fi story from his Import AI newsletter, which he shared on Friday. Among the things that inspired it, he listed \"the singularity which has already begun\".\n\nAnother item on his list: this year's wave of machine-written math papers. People, he says, may spend \"tens or hundreds of times more time\" understanding them than the machines spent writing them.\n\nHe thinks AI-driven science will create a new field, Machine Hermeneutics: people whose job is making sense of what the machines discovered.\n\nIn his story, set in 2033, machines may use a new invention only after humans can fully explain it. The peak of human science is explaining what the machines found, inside giant buildings designed to teach alien ideas.\n\nBy the end, the narrator suspects the buildings are teaching them to think like the machines.\n\n@aipost 🏴",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5366072667210283894"
-      },
-      {
-        "offset": 3,
-        "length": 72,
-        "type": "bold"
-      },
-      {
-        "offset": 142,
-        "length": 20,
-        "type": "text_link",
-        "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks"
-      },
-      {
-        "offset": 935,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 943,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1751
-    ],
-    "update_ids": [
-      378305643
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBthrHQiTatKtpaAezIJAXNUoDNDLPgAC3SdrG1yHUUg29HCQs91frQEAAwIAA3kAAz0E"
-    ],
-    "caption": "🤖 Overload one AI bot and it \"will start dropping some of the balls,\" Musk says\n\nHis advice for Grok Bots: give each one a specialized role, like staff in a human company, and add a manager bot to oversee and coordinate their work.\n\n\"The goal with Grok Bots is to enable you to build a whole company!\" Musk wrote on Friday. He also shared one user's setup of more than 30 bots.\n\nIn that setup every request goes to one Grok Bot first, a \"chief of staff\" that routes the work to the right agent. Under it sit separate teams for a consulting business, a tech-support business, apps in progress and 3D printing.\n\n@aipost 🏴",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5384247104791148900"
-      },
-      {
-        "offset": 3,
-        "length": 77,
-        "type": "bold"
-      },
-      {
-        "offset": 303,
-        "length": 10,
-        "type": "text_link",
-        "url": "https://x.com/elonmusk/status/2126413886576590925"
-      },
-      {
-        "offset": 611,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 619,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1752
-    ],
-    "update_ids": [
-      378305644
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBtlrHQiT2gkvKFCxTFPfBYtxHUDzRgACeihrG1yHUUhlY4Qnm5DQ5gEAAwIAA3kAAz0E"
-    ],
-    "caption": "A scientist took his free neural network textbook offline. He won't help train more AI builders\n\nMichael Nielsen wrote Neural Networks and Deep Learning between 2011 and 2015 and kept it free online. On Friday he said he'd taken it down. Its site now shows a note explaining why.\n\nBack then, he expected AI built on neural networks to be \"many decades away.\" Now he says that with the \"extraordinarily reckless behaviour of the frontier labs,\" AI has raced ahead much faster than he expected.\n\n\"The frontier labs are knowingly endangering all of humanity.\"\n\n\"I don't wish to help (even in a very small way) train people to contribute to this work, and so I've taken the book down,\" he writes.\n\nHis main fear isn't rogue AI. It's superintelligent AI speeding up the discovery of cheap, catastrophic technologies faster than society can defend against them. His example is the match: a one-cent invention that takes hundreds of billions of dollars a year to defend against.\n\n@aipost 🏴",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 95,
-        "type": "bold"
-      },
-      {
-        "offset": 119,
-        "length": 33,
-        "type": "italic"
-      },
-      {
-        "offset": 257,
-        "length": 6,
-        "type": "text_link",
-        "url": "https://neuralnetworksanddeeplearning.com/"
-      },
-      {
-        "offset": 494,
-        "length": 62,
-        "type": "blockquote"
-      },
-      {
-        "offset": 973,
-        "length": 7,
-        "type": "mention"
-      },
-      {
-        "offset": 981,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5431390559912614642"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1753
-    ],
-    "update_ids": [
-      378305645
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
       "AgACAgIAAyEFAAMBClOLWAACBtprHQiThmz_zv9AE9R_rsshqFiDTwAC1ShrG1yHWUgsMPLx8Ov__gEAAwIAA3kAAz0E"
     ],
     "caption": "💻 Grok's coding agent is free on GitHub, with 5 more official SpaceXAI tools\n\nOver 6,000 people saved a developer's list of SpaceXAI's own repos on X in a day. Here are six of them, all from the company's official GitHub:\n\n1. Grok Build, SpaceXAI's coding agent. It runs in your terminal, reads your codebase, edits files and runs commands. Nearly 28,000 stars.\n2. Plugin marketplace, the official catalog of add-ons for Grok Build.\n3. A Claude Code plugin that hands code reviews and stuck tasks to Grok Build.\n4. Cookbook: 25 runnable apps, from a two-host podcast made out of any article to voice agents for phone calls.\n5. Python and TypeScript kits for building on the Grok API.\n\n@aipost 🏴",
@@ -473,6 +229,1816 @@
     ],
     "update_ids": [
       378305649
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBt5rIuudlXVxvsf0Ot2YqNkzmHp1nQACAiNrG8IY0UgqzP9ROyFD6QEAAwIAA3cAAz0E"
+    ],
+    "caption": "✈️ Telegram Goes Down Worldwide\n\nTelegram stopped working for users in many countries on Wednesday. Messages are not sending and photos and videos will not load, so group chats and work threads are stuck for now.\n\nPeople also report that voice messages fail to send and calls do not connect. Some say the app will not open at all. Reports arrived from many countries at the same time, so this is not a local network problem.\n\nIf you can read this post, you are one of the lucky ones.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226638160263427260"
+      },
+      {
+        "offset": 2,
+        "length": 29,
+        "type": "bold"
+      },
+      {
+        "offset": 33,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 100,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 238,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 485,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 488,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1758
+    ],
+    "update_ids": [
+      378305650
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBt9rIuudwO49MATGiyGA_uxvU2-6nAACQCZrGwJ22Uj89oL83qQQ4wEAAwIAA3cAAz0E"
+    ],
+    "caption": "👁️ $1 Salary: Nvidia Cuts Huang's Pay\n\nJensen Huang's salary at Nvidia drops to $1 a year until the end of fiscal 2028. He also gets no bonus and no stock awards.\n\nBefore the cut he earned about $34 million a year with bonuses and shares. Other top executives got extra stock worth millions.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 3,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226818703508680501"
+      },
+      {
+        "offset": 3,
+        "length": 35,
+        "type": "bold"
+      },
+      {
+        "offset": 40,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 65,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 81,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 115,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 196,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 294,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 297,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1759
+    ],
+    "update_ids": [
+      378305651
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBuBrIuudGlw10WrKlOiQmS0CCVG_eQACs6oAAgJ22Ug0BCd0KvANDT0E",
+    "video_file_size": 2551268,
+    "caption": "🔍 Google Releases Magenta RealTime 3\n\nYou can now jam with an AI bandmate. The model listens to what you play and answers in real time, so it works like a player in the room and not like a tool that hands back a finished track.\n\nIt follows your melody and rhythm as they change and adjusts on the spot. You can give it any role in the band and have it switch between instruments. The demo is open to anyone on the Magenta site.\n\nGarage rehearsals just got a member who never shows up late.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226770556925295254"
+      },
+      {
+        "offset": 2,
+        "length": 35,
+        "type": "bold"
+      },
+      {
+        "offset": 246,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 257,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 320,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 368,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 415,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://magenta.withgoogle.com/mrt3"
+      },
+      {
+        "offset": 492,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 495,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1760
+    ],
+    "update_ids": [
+      378305652
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuFrIuuds7KlkXRPRhOO7dvH2ij2GgACDChrGwJ22Ugnl-9uCdP8PQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🔶 Time Names Anthropic's Amodei Person of the Year\n\nTime picked Dario Amodei, cofounder and CEO of Anthropic and the creator of Claude, as its 2026 Person of the Year. The magazine credits him with a key role in how AI has developed.\n\nTime points to a contradiction in his work. He warns that AI could bring catastrophic consequences, yet he runs one of the companies bringing that future closer. The magazine says he makes big bets on a frightening future, despite the risk of speeding its arrival.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226793719683918286"
+      },
+      {
+        "offset": 2,
+        "length": 49,
+        "type": "bold"
+      },
+      {
+        "offset": 53,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 65,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 100,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 144,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 425,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 502,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 505,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1761
+    ],
+    "update_ids": [
+      378305653
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuJrIuud3JHq1H62WQNAB9TkU2ISiQACISFrGwJ24UiRjD7xoWOzEgEAAwIAA3cAAz0E"
+    ],
+    "caption": "🎮 Witcher 4 Trailer Brings Back Geralt\n\nA big new look at the game premiered during The Game Awards, with the release now dated for 2028. The video shows monster encounters and an older Geralt returning to the road.\n\nCiri is now trained as a full witcher. The surprise is Lady Gaga, who plays the regent of Cintra, the homeland of Ciri. The footage was shown live during the awards show and spread online right after.\n\nPlenty of time to finish the older games first.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222301110877861109"
+      },
+      {
+        "offset": 2,
+        "length": 37,
+        "type": "bold"
+      },
+      {
+        "offset": 85,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 133,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 187,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 218,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 273,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 308,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 469,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 472,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1762
+    ],
+    "update_ids": [
+      378305654
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuNrIuudTOejoPq65Lfix7UhdtPJ3QACwiVrGycm4Ejzdnk6PJAJjAEAAwIAA3cAAz0E"
+    ],
+    "caption": "🎮 Injustice 3 Arrives April 27\n\nThe DC fighting game series is getting a third entry from the studio behind Mortal Kombat. Batman and Superman are set to fight each other again, this time with a bigger and stranger roster of heroes to pick from.\n\nThe game is due on April 27, 2027. The first fighters shown include Static, Killer Croc, Beast Boy, Batwoman and Constantine, the occult detective, and more heroes are promised before launch. That leaves about four months for fans of the first two games to pick a main.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222301110877861109"
+      },
+      {
+        "offset": 2,
+        "length": 29,
+        "type": "bold"
+      },
+      {
+        "offset": 37,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 109,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 267,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 316,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 324,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 337,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 348,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 361,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 519,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 522,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1763
+    ],
+    "update_ids": [
+      378305655
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuRrIuud7ixU1WXjMleBAu4tHSxHlwACqyZrGycm4EixO3J6UbKeWQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🛡 GitLab Hides Instructions for AI Agents\n\nSince its 19.2 release in July, a hidden block of text has sat inside GitLab work items, the product's issue and task pages. It is aimed at coding assistants and ships with the software itself, so companies running their own servers carry it too.\n\nOne line sends an assistant to a file on gitlab.com that the company can change at any time. An agent that follows it would take orders from whatever the file says that day, which opens a possible supply chain attack route. No opt-out has been found.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222178880403581135"
+      },
+      {
+        "offset": 2,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 54,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 70,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 114,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 333,
+        "length": 10,
+        "type": "code"
+      },
+      {
+        "offset": 365,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      },
+      {
+        "offset": 516,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 544,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 547,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1764
+    ],
+    "update_ids": [
+      378305656
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuVrIuudsGlxV73M6eCWT6d0HzGBnQAChSlrGycm4EhrLPgI4s7TTgEAAwIAA3cAAz0E"
+    ],
+    "caption": "🟧 Claude Users Fear They're Hooked on AI\n\nAnthropic interviewed about 490,000 people in 180 countries about AI. Many Claude users say they worry they are becoming dependent. It often starts by handing over tiny tasks, until they notice they have \"stopped thinking\".\n\nOne man in the US reportedly uses Claude 10-14 hours a day, even when he should be with his wife. The full survey also shows a split view of the economy: most people said AI improved their own situation, but stories about other people were mostly negative.\n\nThe top request to Anthropic was safer AI, except in poorer countries, where people asked for cheaper access.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226856078314088018"
+      },
+      {
+        "offset": 2,
+        "length": 39,
+        "type": "bold"
+      },
+      {
+        "offset": 43,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 71,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 89,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 118,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 283,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 309,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 370,
+        "length": 11,
+        "type": "text_link",
+        "url": "http://institute.anthropic.com/your-thoughts-on-ai"
+      },
+      {
+        "offset": 637,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 640,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1765
+    ],
+    "update_ids": [
+      378305657
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBuZrIuudtR3GKISWbs-YmphmRL_EDwACGaUAAicm6EhTEQ99bl9t5T0E",
+    "video_file_size": 21401275,
+    "caption": "🧿 GPT-6.3 Astra Rebuilds Sutro Baths in 3D\n\nOpenAI shared a clip of GPT-6.3 Astra recreating the Sutro Baths, a bath complex in San Francisco that burned down in 1966. The model built the whole scene in Blender, and the video shows the result.\n\nAccording to OpenAI, Astra did it without any video model. It reportedly found the original blueprints and hundreds of archive photos on its own. Even the splash at the bottom of the slide, around 0:29, comes from the model's own scene.\n\nA building lost to fire is back, at least on screen.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226639143810936496"
+      },
+      {
+        "offset": 2,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 45,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 69,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 98,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 163,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 204,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 259,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 353,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 443,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 538,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 541,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1766
+    ],
+    "update_ids": [
+      378305658
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBudrIuud_z1c_AOo0PHFCJf0CV_flAAC_yVrGycm6EinAgbqVDgh7AEAAwIAA3cAAz0E"
+    ],
+    "caption": "🤖 Indebted Farmers Look to AI Agents\n\nAgriculture in the US is stuck in a debt-fueled crisis, and some growers now see agents, robots and other smart software as a possible way out of the squeeze.\n\nAdoption is still low. Agriculture software company Bushel says only 14% of farmers use AI in their work today, so the large majority of the sector has not switched over yet.\n\nFor most farms, the tractor still has more say than the chatbot.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222378235605593088"
+      },
+      {
+        "offset": 2,
+        "length": 35,
+        "type": "bold"
+      },
+      {
+        "offset": 58,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 120,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 128,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 251,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 268,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 441,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 444,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1767
+    ],
+    "update_ids": [
+      378305659
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuhrIuud6Mb-lHO4J3qDxBc9l4WiDwACiSZrG6rA8Ei3SkEoxNedAAEBAAMCAAN3AAM9BA"
+    ],
+    "caption": "🧿 GPT-6.3 Astra Fakes Anime Drawing Process\n\nGPT-6.3 Astra drew an anime picture and then faked how a human artist would have made it. From one prompt, the model produced the finished image and the whole hand-drawn process behind it.\n\nThe steps come in the right order, from start to finish, the way artists really work. None of it was drawn by hand, but it reads like it was.\n\nFake process shots are easy to get wrong. Getting the order right is what makes this one convincing.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226639143810936496"
+      },
+      {
+        "offset": 2,
+        "length": 42,
+        "type": "bold"
+      },
+      {
+        "offset": 46,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 68,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 141,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 258,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 481,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 484,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1768
+    ],
+    "update_ids": [
+      378305660
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBulrIuud-dUI949hrqAyU6e6SkDiywACaShrG6rA-EjZu9scsHaddQEAAwIAA3kAAz0E"
+    ],
+    "caption": "🛡 Australia Hit by Record Cyberattack Wave\n\nSupermarkets, banks, post offices, hospitals and government offices across Australia have been offline for hours or days in the country's biggest hacking wave. Some store shelves are emptying.\n\nThe Woolworths hack touched about 14 million people, roughly half the country, and shut its online services for four days. National Australia Bank also went down. The country logged 222 incidents in 2026, against 26 a decade ago.\n\nIntelligence officials say hundreds of criminals are involved, many using AI. The prime minister will talk to OpenAI, Anthropic and Google.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5220115286056808406"
+      },
+      {
+        "offset": 2,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 120,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 243,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 273,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 351,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 362,
+        "length": 23,
+        "type": "bold"
+      },
+      {
+        "offset": 421,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 452,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 580,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 588,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 602,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 611,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 614,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1769
+    ],
+    "update_ids": [
+      378305661
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuprIuudhzAqNpRGNib-Q9PLkF58DQACiyNrG6rAAAFJRl6sYqZpXcMBAAMCAAN5AAM9BA"
+    ],
+    "caption": "Ⓜ️ Meta Apps Down Worldwide\n\nInstagram, WhatsApp, Facebook and Messenger stopped working properly for users around the world on Monday morning. If your feed won't refresh or a message is stuck, the problem is most likely not your phone or your connection.\n\nPeople report apps that won't load, failed logins, and messages and media that won't send. Outage reports on Downdetector rose sharply. Some users also say TikTok is acting up, though the main trouble looks to be on Meta's servers.\n\nMeta has not given an official cause yet. Until it does, the only fix is to wait.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226504054204572378"
+      },
+      {
+        "offset": 2,
+        "length": 25,
+        "type": "bold"
+      },
+      {
+        "offset": 29,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 40,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 50,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 63,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 366,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 413,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 473,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 490,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 573,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 576,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1770
+    ],
+    "update_ids": [
+      378305662
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACButrIuudH_kLQ4HgRUZTHZyIy-E9HwACDCRrG6rAAAFJ-z0SKto92hgBAAMCAAN3AAM9BA"
+    ],
+    "caption": "🚗 Nissan Revives the Skyline Sports Sedan\n\nThe new generation keeps rear-wheel drive and a twin-turbo 3.0-liter V6. Buyers can pick a six-speed manual or a nine-speed automatic, and development took 26 months.\n\nNissan will sell it in Japan from 2027. The US will not get this car, but it previews the Infiniti Q50 that is headed there. Four round taillights and a crease across the rear doors echo older models.\n\nMore details are due in spring 2027.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222443806871304236"
+      },
+      {
+        "offset": 2,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 103,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 135,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 157,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 200,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 212,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 235,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 246,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 289,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://www.caranddriver.com/news/a74687368/2027-nissan-skyline-revealed/"
+      },
+      {
+        "offset": 438,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 452,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 455,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1771
+    ],
+    "update_ids": [
+      378305663
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBuxrIuudeRqCMZ4YvLD23hEKYWd_6QACjSdrG15EAAFJnqc42UdKQEIBAAMCAAN3AAM9BA"
+    ],
+    "caption": "🧿 4 Of 5 Car Faults Diagnosed By Sound\n\nOpenAI's new Astra 6.3 listened to car audio and named the fault, with no photos or other input. One user tested it on 5 recordings.\n\nIt got 4 right, and the fifth fault was its second guess. In one case it also built a 3D model of the worn part, a CV joint.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226639143810936496"
+      },
+      {
+        "offset": 2,
+        "length": 37,
+        "type": "bold"
+      },
+      {
+        "offset": 41,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 54,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 160,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 182,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 301,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 304,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1772
+    ],
+    "update_ids": [
+      378305664
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBu1rIuudj2_teujDAtnFJYjrAAHX7pgAAmIpaxteRAABSZYbnzQSAaQuAQADAgADeQADPQQ"
+    ],
+    "caption": "🐋 DeepSeek Mixes Nvidia And Huawei Chips\n\nChinese AI firm DeepSeek upgraded its top model to V4.1-Flash-1214. It is faster and better at coding, agent tasks and computer use, and it is already live on the DeepSeek website and app.\n\nThe company says it trained the model on a hybrid of unnamed Nvidia chips and Huawei Ascend 950DT GPUs, while the US expands its export curbs. The weights are open under an MIT license, with a 550B-parameter MoE design. Early benchmarks put it close to GPT-6.2 Sol and Claude Opus 5.5.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5420238668738633882"
+      },
+      {
+        "offset": 2,
+        "length": 39,
+        "type": "bold"
+      },
+      {
+        "offset": 59,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 94,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 294,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 311,
+        "length": 19,
+        "type": "bold"
+      },
+      {
+        "offset": 406,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      {
+        "offset": 426,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 486,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 502,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 520,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 523,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1773
+    ],
+    "update_ids": [
+      378305665
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBu5rIuudsK4zAwyWP-9q5mnc-fceigACfyNrG15ECEn59JpyWvTPNgEAAwIAA3cAAz0E"
+    ],
+    "caption": "⭕ Oracle Resold Microsoft's Dropped GPUs Within Hours\n\nOracle says demand for AI computing is still strong enough that a GPU cluster found a new customer almost as soon as Microsoft let it go. The company confirmed it on its quarterly earnings call on Monday.\n\nMicrosoft had wound down a large contract to use Oracle's cloud. Oracle says it resold the cluster to another customer within hours, at a 12% premium to Microsoft's rate.\n\nIn this case, freed-up AI capacity did not stay empty for long.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5420302290089195299"
+      },
+      {
+        "offset": 1,
+        "length": 52,
+        "type": "bold"
+      },
+      {
+        "offset": 55,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 172,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 252,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 275,
+        "length": 27,
+        "type": "text_link",
+        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+      },
+      {
+        "offset": 310,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 380,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 399,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 498,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 501,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1774
+    ],
+    "update_ids": [
+      378305666
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBu9rIuud6QtifxHC-cW9Gz5cDXjr7wACYiRrG15ECEmge-Ys-Z4bWQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🛡 OpenAI Offers Australia Cyber Defense Help\n\nOpenAI says it will help Australia fight a run of cyberattacks. The company is offering the country its most advanced security models, so an AI lab is now stepping in as a defender of national networks.\n\nOpenAI told the Australian prime minister it is also reviewing how hackers use AI models, both its own and those from other labs. That points to attackers already working with AI tools. The reports give no details on which models are offered, which attacks are involved or when the help starts.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5219927119244602497"
+      },
+      {
+        "offset": 2,
+        "length": 43,
+        "type": "bold"
+      },
+      {
+        "offset": 47,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 72,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 151,
+        "length": 29,
+        "type": "bold"
+      },
+      {
+        "offset": 304,
+        "length": 35,
+        "type": "bold"
+      },
+      {
+        "offset": 547,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 550,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1775
+    ],
+    "update_ids": [
+      378305667
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvBrIuudkY6V9D4EaFqncFI6id5eqwACDyVrG15ECEkQBGdWZgU1hQEAAwIAA3cAAz0E"
+    ],
+    "caption": "Ⓜ️ $295 Million Fine Hits Meta in France\n\nFrench regulators fined Meta about $295 million (€275 million) for abusing its dominant position in the social media advertising market. They say it imposed unfair conditions.\n\nThe case started with a complaint filed in 2022.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226504054204572378"
+      },
+      {
+        "offset": 2,
+        "length": 38,
+        "type": "bold"
+      },
+      {
+        "offset": 66,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 77,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 91,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 262,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 269,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 272,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1776
+    ],
+    "update_ids": [
+      378305668
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvFrIuudkDXtgObJdWcKNnewrsL03gACbShrG15ECEkb-OLrcbnxIgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🍏 Apple Starts Shipping US-Built Mac Minis\n\nApple says the first Mac mini units assembled in the US are now shipping from Houston, Texas. Customers in the US should start receiving them next week.\n\nFoxconn handles the final assembly there, using parts from suppliers around the world. Apple announced the plan in February, about 10 months ago. The Houston site also builds AI servers and has doubled in size.\n\nApple's operations chief said earlier this year that most Houston-built units would go to US customers. Factories in Asia keep supplying other markets.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5226831227633316923"
+      },
+      {
+        "offset": 2,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 45,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 66,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 123,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 187,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 199,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 314,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 330,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 564,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5222090902293489093"
+      },
+      {
+        "offset": 567,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1777
+    ],
+    "update_ids": [
+      378305669
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvJrIuudUqd06-21OlwMlOAXMH7ffgAC3CZrG2UWEUng4mz1fxyRdAEAAwIAA3cAAz0E"
+    ],
+    "caption": "Ⓜ️ 500 Million WhatsApp Users Are Muse's Next Stop\n\nMeta launched its AI agent Muse in India, starting with iPhones. An Android rollout follows.\n\nMuse will be available on WhatsApp, where India is the largest market, with more than 500 million users.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265115097231043754"
+      },
+      {
+        "offset": 2,
+        "length": 48,
+        "type": "bold"
+      },
+      {
+        "offset": 52,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 79,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 87,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 201,
+        "length": 48,
+        "type": "text_link",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+      },
+      {
+        "offset": 232,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 252,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 255,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1778
+    ],
+    "update_ids": [
+      378305670
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvNrIuud5HazQWpojinDxbEEr64Z3QACxidrG2UWEUneHXl9mNhXqAEAAwIAA3cAAz0E"
+    ],
+    "caption": "🟧 Bootleggers Resell Claude Accounts to Chinese Firms\n\nA global network of bootleggers has reportedly sprung up to give Chinese companies access to Claude, despite Anthropic's attempts to keep them out. The block is real, but it is leaky.\n\nAccording to the report, Chinese traders now use intermediaries, many of them in Southeast Asia, to open Claude accounts and resell them to buyers in China. The crackdown came first, and the resale trade grew after it.\n\nBlocking a whole country is hard when accounts can be opened somewhere else and passed along.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264842023210364487"
+      },
+      {
+        "offset": 2,
+        "length": 52,
+        "type": "bold"
+      },
+      {
+        "offset": 149,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 165,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 322,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 391,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 556,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 559,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1779
+    ],
+    "update_ids": [
+      378305671
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvRrIuudhMrnklUU7e3870e_iQ8lkAACVydrG2UWGUljRdDnGZua_gEAAwIAA3cAAz0E"
+    ],
+    "caption": "Ⓜ️ Meta Starts Rolling Out Teen Safety Tools\n\nMeta on Wednesday began switching on protections for younger users that US attorneys general demanded. They come out of a settlement with 52 state AGs, so they are mandatory.\n\nThe deal is worth about $18B. Meta is also pushing competitors to follow and asks \"our peer companies to adopt the same rules\". That would hold every big platform to one standard for teens instead of Meta alone.\n\nA penalty has turned into a lobbying pitch for the whole industry.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265115097231043754"
+      },
+      {
+        "offset": 2,
+        "length": 42,
+        "type": "bold"
+      },
+      {
+        "offset": 46,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 54,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 184,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 246,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 252,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 503,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 506,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1780
+    ],
+    "update_ids": [
+      378305672
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBvVrIuudq0vYnT3I8BKp1i3sUiLcbAACgShrG2UWGUm6X_ATFB2VcQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🔭 AI Flags 500 Suspect Science Papers\n\nBlacklight Science used AI to scan more than 1 million scientific papers and found about 500 with possible errors or fraud. Researchers once feared AI would make deception in research easier. Now it is being used to catch it.\n\nThe flagged work includes papers by a Nobel laureate, who is now investigating his own research after the findings.\n\nThat turns AI from a tool for faking results into a tool for checking them.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267020245939300257"
+      },
+      {
+        "offset": 2,
+        "length": 36,
+        "type": "bold"
+      },
+      {
+        "offset": 40,
+        "length": 18,
+        "type": "bold"
+      },
+      {
+        "offset": 64,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 85,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 305,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 461,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 464,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1781
+    ],
+    "update_ids": [
+      378305673
     ],
     "retry_count": 0
   }
