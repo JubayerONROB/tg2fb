@@ -8092,5 +8092,66 @@
       378305640
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBttrHQiT1spyiEVCJ6vbMUo3FXhAjQACeqYAAlyHWUhyecLdnl5UZT0E",
+    "video_file_size": 33822076,
+    "caption": "🤖 A YouTuber says AI now does all his team's video editing. His tool for it is free\n\nRiley Brown has released v2, an open-source tool for making videos with coding agents such as Claude Code or Codex. He says his team has used it internally for a month.\n\nIt works like version history for a video project. After each edit, the agent saves a version along with the prompt that asked for it. You can watch one version, compare two in the browser and leave timed comments for the agent to fix. Any old version comes back exactly.\n\nv2 doesn't edit anything itself. It works with agent video tools such as Remotion and Hyperframes.\n\nOn a Mac or Linux it installs with one line (it also needs git and ffmpeg):\ncurl -fsSL https://v2.video/install.sh | sh\nThen v2 init in your project folder teaches your agent to use it.\n\nVersions can be shared on v2.video, which Brown says is hosted free. Anyone can copy a public video and rework it by pasting one prompt into their agent.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 111,
+        "length": 2,
+        "type": "text_link",
+        "url": "https://github.com/agentnativeinc/v2"
+      },
+      {
+        "offset": 705,
+        "length": 43,
+        "type": "code"
+      },
+      {
+        "offset": 754,
+        "length": 7,
+        "type": "code"
+      },
+      {
+        "offset": 842,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://v2.video/"
+      },
+      {
+        "offset": 971,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 979,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1755
+    ],
+    "update_ids": [
+      378305647
+    ],
+    "retry_count": 0
   }
 ]
