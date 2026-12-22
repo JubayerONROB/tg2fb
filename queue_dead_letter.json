@@ -8242,5 +8242,142 @@
       378305658
     ],
     "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBwtrKQFuvW2mb4tLbkQfYspRfC9uMAACvqgAAsbgYUij5SLNelpceT0E",
+    "video_file_size": 38289066,
+    "caption": "🎨 Your AI animations don't have to look like AI. 8 free tools 6,500 people saved\n\nAn animator on X says a set of 15 free GitHub projects is why the work doesn't look generated. Over 6,500 people saved the list. Eight of them:\n\n1. anidoodle: illustrations, loops and short films written as code, in dozens of styles\n2. papercraft: an agent skill for scenes, games and animations in a pop-up paper look\n3. mg-styles-15: 15 motion design styles, each made by Claude from one prompt, with the prompts to copy\n4. unslop: a Claude skill that redesigns AI-looking app screens\n5. Hallmark: an anti-\"AI slop\" design skill for Claude Code, Cursor and Codex\n6. Blender MCP: lets an AI model control the 3D program Blender\n7. rembg: removes the background from any image\n8. Real-ESRGAN: restores blurry, low-res images and video\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431456208487716895"
+      },
+      {
+        "offset": 3,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 231,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://github.com/alexgreensh/anidoodle"
+      },
+      {
+        "offset": 319,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://github.com/xikhar/papercraft"
+      },
+      {
+        "offset": 405,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://github.com/Vincentwei1021/mg-styles-15"
+      },
+      {
+        "offset": 509,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://github.com/heydamir/unslop"
+      },
+      {
+        "offset": 573,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://github.com/Nutlope/hallmark"
+      },
+      {
+        "offset": 651,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://github.com/ahujasid/mcp-for-blender"
+      },
+      {
+        "offset": 715,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://github.com/danielgatis/rembg"
+      },
+      {
+        "offset": 763,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://github.com/xinntao/Real-ESRGAN"
+      },
+      {
+        "offset": 819,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 827,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1803
+    ],
+    "update_ids": [
+      378305695
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACBw1rKQFuqYwLpiEeYVP6rc18cgc8RAACzqoAAsbgYUjsZoFUaLR5ST0E",
+    "video_file_size": 23231811,
+    "caption": "🌍 America wins the superintelligence race. Then what? A Google DeepMind researcher asks\n\nEge Erdil, a researcher at Google DeepMind, raised it on Dwarkesh Patel's podcast, released November 27. He borrowed the question from the AI writer Gwern:\n\n\"Let's say the US wins. We get our superintelligence. Then what? What do we do? Do we do some crazy operation to try to overthrow the Chinese government or something like that?\"\n\nIf China thinks that is the plan, he says, it will be \"extremely suspicious\" of any offer to slow AI down together.\n\nHe says the chances of a deal are \"being severely damaged by the policy of the US government towards China, and also, to some extent, of Anthropic towards China.\" He calls it \"very short-sighted.\"\n\nOn the same episode, Daniel Kokotajlo, one of the authors of the AI 2027 forecast, agreed with him on that.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5399898266265475100"
+      },
+      {
+        "offset": 3,
+        "length": 85,
+        "type": "bold"
+      },
+      {
+        "offset": 147,
+        "length": 24,
+        "type": "text_link",
+        "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+      },
+      {
+        "offset": 247,
+        "length": 177,
+        "type": "blockquote"
+      },
+      {
+        "offset": 850,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 858,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1805
+    ],
+    "update_ids": [
+      378305697
+    ],
+    "retry_count": 0
   }
 ]
