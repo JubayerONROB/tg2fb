@@ -1,1 +1,4140 @@
-[]
+[
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzRrN7nx9QnsEIlHRNpuaNgmcFftsgADJ2sbGaGZSdh4riIKxX-BAQADAgADdwADPQQ"
+    ],
+    "caption": "⏳ Jobs Unveiled the iPhone in 2007\n\nOn January 9, 2007, Apple's CEO pitched the device at Macworld in San Francisco as a widescreen iPod, a phone and an internet communicator in one. It had a touchscreen with no stylus and almost no buttons.\n\nIt also lacked a lot. Reviewers in 2007 pointed to no GPS, slow EDGE instead of 3G and no SDK for outside developers, which Apple only released in March 2008. The phone cost $499 for 4 GB with a 2-year contract and sold 270,000 units in its first 30 hours.\n\nSix weeks before launch in 2007, Apple swapped the plastic screen for glass after Jobs' keys scratched a prototype.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264985758585895709"
+      },
+      {
+        "offset": 1,
+        "length": 33,
+        "type": "bold"
+      },
+      {
+        "offset": 39,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 90,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 297,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 307,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 390,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 417,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 463,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 618,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 621,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1844
+    ],
+    "update_ids": [
+      378305736
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzVrN7nxqNHG_5_sG9n6h85dcFfgdgAC2ShrGxmhmUl9ORQuzd42TgEAAwIAA3cAAz0E"
+    ],
+    "caption": "✨ Ohio State Goes AI First\n\nOhio State University has added 5 or more core classes on artificial intelligence to each major, so students will meet the technology whatever they came to study.\n\nFreshmen also get an AI Launch Seminar, and faculty are being trained in AI too. The school calls the approach an \"AI first\" curriculum.\n\nThe thinking behind it: universities say they have to embrace AI to stay relevant.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265097359016113041"
+      },
+      {
+        "offset": 1,
+        "length": 25,
+        "type": "bold"
+      },
+      {
+        "offset": 28,
+        "length": 21,
+        "type": "bold"
+      },
+      {
+        "offset": 60,
+        "length": 22,
+        "type": "bold"
+      },
+      {
+        "offset": 192,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 213,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 236,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 307,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 414,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 417,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1845
+    ],
+    "update_ids": [
+      378305737
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzZrN7nxA7D1OccEv6q3olCxl6GBMAACEClrGxmhoUm-EfvUO0ymlQEAAwIAA3cAAz0E"
+    ],
+    "caption": "💰 $1 Billion for an App Apple Pulled\n\nAI companion app Tipsy Chat is reportedly now valued at more than $1 billion, double its previous valuation.\n\nThe two-year-old app raised $30 million in a round led by 5Y Capital. Apple removed it in October over sexual content.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267194668856157039"
+      },
+      {
+        "offset": 2,
+        "length": 35,
+        "type": "bold"
+      },
+      {
+        "offset": 56,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 105,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 177,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 219,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 269,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 272,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1846
+    ],
+    "update_ids": [
+      378305738
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzdrN7nxBUVaGpdIpaOW0qL888x_VwACSilrGxmhoUllwTZK6f5j2gEAAwIAA3gAAz0E"
+    ],
+    "caption": "🤖 AgiBot Unveils a Humanoid Robot Idol\n\nHumanoid robots are being pitched for more than factory work. AgiBot has unveiled NORA, a very human-looking robot built to perform on stage, chat with crowds and promote brands. It can dance, walk a runway, play the piano and do martial arts moves.\n\nNORA is 174 cm tall, weighs 49 kg and can wear ordinary clothes. It has 103 degrees of freedom (independent ways to move), and the company says it knows about 30 dance styles, from ballet to flamenco.\n\nFor now it is a concept. A commercial version is expected in 2027, with no price announced yet.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265062367917550834"
+      },
+      {
+        "offset": 2,
+        "length": 37,
+        "type": "bold"
+      },
+      {
+        "offset": 103,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 123,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 300,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 320,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 364,
+        "length": 22,
+        "type": "text_link",
+        "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+      },
+      {
+        "offset": 364,
+        "length": 22,
+        "type": "bold"
+      },
+      {
+        "offset": 451,
+        "length": 15,
+        "type": "bold"
+      },
+      {
+        "offset": 555,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 591,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 594,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1847
+    ],
+    "update_ids": [
+      378305739
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzhrN7nxqOsn4u_i126i5oD3dczBCgACKiVrG0O4mEmuY0mVl_cPjwEAAwIAA3cAAz0E"
+    ],
+    "caption": "✈️ Telegram Releases Offline Speech-to-Text AI\n\nTelegram has released TinyASR, a tiny AI model that turns speech into text right on your device, even in real time. It needs no internet, so your audio doesn't have to go to a server. It already tops the trending list on Hugging Face.\n\nIt covers 75 languages, and the download that includes English is just 32 MB. On a Galaxy Z Fold7, an hour of audio takes about 75 seconds, with punctuation, paragraphs and word timestamps added. It can even run in a web browser. Telegram trained it for its own apps, but anyone can use it for free, even commercially.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264712332377895904"
+      },
+      {
+        "offset": 2,
+        "length": 44,
+        "type": "bold"
+      },
+      {
+        "offset": 48,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 70,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 269,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 294,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 355,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 367,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 412,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 567,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://github.com/dkaraush/tinyasr"
+      },
+      {
+        "offset": 604,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 607,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1848
+    ],
+    "update_ids": [
+      378305740
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzlrN7nxtcomqWno0vS91M3kfMhz1gACKCNrG0O4oEkOqcM1BEWwJwEAAwIAA3cAAz0E"
+    ],
+    "caption": "💰 $1B Pledged by the OpenAI Foundation\n\nThe OpenAI Foundation has promised $1 billion to more than 200 organizations, reportedly reaching that goal in December, three months early.\n\nThe causes include healthcare, AI safety and digital education. About a third of the money has been paid out so far.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267194668856157039"
+      },
+      {
+        "offset": 2,
+        "length": 37,
+        "type": "bold"
+      },
+      {
+        "offset": 45,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 76,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 100,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 253,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 301,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 304,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1849
+    ],
+    "update_ids": [
+      378305741
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzprN7nx7sl7Gc4i6gW6-5yaNHkEMQACtiNrG0O4oEm2qrWjKS7G4QEAAwIAA3cAAz0E"
+    ],
+    "caption": "⚠ Gangs Recruit Teens Through Everyday Apps\n\nGangs and hostile states are reportedly recruiting young people online for one-off criminal jobs, using apps that many families already have on their phones.\n\nThe recruiting runs through online forums and services such as Telegram, Signal, TikTok and Snapchat. The work includes violence and drug offenses, and teenagers are among those taken on, some as hit men.\n\nIt works like a grim version of gig work: someone can be found on a social network and hired for a single task.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267421864036180712"
+      },
+      {
+        "offset": 1,
+        "length": 42,
+        "type": "bold"
+      },
+      {
+        "offset": 267,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 277,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 285,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 296,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 523,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 526,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1850
+    ],
+    "update_ids": [
+      378305742
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBztrN7nxlEEnXWj3jZR4aXVB5UT4cQACsitrG0O4qEnC37urkL3g3gEAAwIAA3cAAz0E"
+    ],
+    "caption": "💾 Acorn Computers Co-Founder Dies at 80\n\nHe helped start the British firm behind the first Arm processor, the root of a chip family now found in everything from smartphones to electric cars and cloud servers. He passed away on December 5.\n\nAcorn also built a computer that gave many British school pupils their first taste of computing. It reached classrooms, colleges and homes, and many people later active in the country's computer industry got their start in that era.\n\nArm began as a spin-off, a joint venture with Apple and chipmaker VLSI. Its architecture is now integral to Nvidia's AI data-center hardware.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267504009580686213"
+      },
+      {
+        "offset": 2,
+        "length": 38,
+        "type": "bold"
+      },
+      {
+        "offset": 92,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 228,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 241,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 521,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 571,
+        "length": 44,
+        "type": "text_link",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary"
+      },
+      {
+        "offset": 583,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 618,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 621,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1851
+    ],
+    "update_ids": [
+      378305743
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBzxrN7nx8o7ZD-yO3R-QP1ms6PptdQACPy1rG0O4qEk5bGEH0rKUsQEAAwIAA3cAAz0E"
+    ],
+    "caption": "🌀 SpaceX Reportedly Used Claude to Train Grok\n\nEngineers at Elon Musk's SpaceX covertly used AI models from Anthropic to train the company's Grok chatbot. This went on for over a year.\n\nAnthropic, which makes the rival Claude assistant, complained in November. SpaceX then ended the projects and cut off access to the models, people familiar with the matter say.\n\nGrok, it turns out, had a tutor from a rival school.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5420429657344352644"
+      },
+      {
+        "offset": 2,
+        "length": 44,
+        "type": "bold"
+      },
+      {
+        "offset": 61,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 73,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 109,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 142,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 173,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 187,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 220,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 252,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 262,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 419,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 422,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1852
+    ],
+    "update_ids": [
+      378305744
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBz1rN7nxI3BVd0uN4GSIa2yNKJddoAACriFrG-WKsUlLrUuzCTsLDgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🛡 $647 Million in Sales Lost to Hackers\n\nWoolworths, an Australian supermarket giant, shut its website in December after hackers got into its systems. It puts the damage from two cyberattacks that month at about AU$1 billion in missed sales.\n\nAustralian food took most of the hit, at AU$860 million. New Zealand food accounts for NZ$90 million.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265270343118924501"
+      },
+      {
+        "offset": 2,
+        "length": 38,
+        "type": "bold"
+      },
+      {
+        "offset": 42,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 176,
+        "length": 16,
+        "type": "bold"
+      },
+      {
+        "offset": 213,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 260,
+        "length": 20,
+        "type": "text_link",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+      },
+      {
+        "offset": 285,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 331,
+        "length": 13,
+        "type": "bold"
+      },
+      {
+        "offset": 347,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 350,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1853
+    ],
+    "update_ids": [
+      378305745
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBz5rN7nxSe8YcyB6SCaVbyh_dU8s_AACxiFrG-WKsUlGvFa79g6QxgEAAwIAA3cAAz0E"
+    ],
+    "caption": "🧿 OpenAI Is Resetting ChatGPT Limits Again\n\nOpenAI is set to reset ChatGPT usage limits on January 1, the sixth reset in a row. Like the earlier ones, it should reach paid users, so anyone running low gets a fresh allowance for the new year.\n\nThe head of Codex announced the bonus in a long post about the company's December wins. The exact time is unknown, but it will likely land between midnight and 2 a.m. UTC. This is set to be the last reset for a while.\n\nThe same post took a jab at Anthropic, parodying an employee's apology for secretly collecting user data.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265221547995475857"
+      },
+      {
+        "offset": 2,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 45,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 68,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 92,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 107,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 256,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 262,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://x.com/thsottiaux/status/2138488687654748540?s=46"
+      },
+      {
+        "offset": 391,
+        "length": 23,
+        "type": "bold"
+      },
+      {
+        "offset": 491,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 570,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 573,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1854
+    ],
+    "update_ids": [
+      378305746
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACBz9rN7nxAkOg2AxnjwJLeIu62C-ccAAClyJrG-WKsUnGqp1fwUmgxwEAAwIAA3kAAz0E"
+    ],
+    "caption": "👁️ Some GTX 1650 Cards Hide an RTX 2070\n\nA new tool can switch on sleeping hardware in affected budget boards, taking CUDA cores from 896 to 2,304. Nvidia built them on the same silicon as the RTX 2070, with more than half turned off.\n\nRay tracing and DLSS start working too. The developers report Cyberpunk 2077 going from 43 to 59 FPS. With DLSS on, the game reaches up to 3.5 times the original performance.\n\nThe free tool on GitHub boots from a USB stick without flashing the card, and cutting power undoes the change. Some RTX 2060 and 2070 Super cards can gain too, but results depend on the chip.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 3,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264928601161119964"
+      },
+      {
+        "offset": 3,
+        "length": 37,
+        "type": "bold"
+      },
+      {
+        "offset": 135,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 142,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 149,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 194,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 299,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 325,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 376,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 417,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+      },
+      {
+        "offset": 529,
+        "length": 8,
+        "type": "bold"
+      },
+      {
+        "offset": 542,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 606,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 609,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1855
+    ],
+    "update_ids": [
+      378305747
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB0BrN7nxCikfAnxX2uTFHnT3E-K7PgACiyNrG-WKsUnQvgxdYD2mdwEAAwIAA3cAAz0E"
+    ],
+    "caption": "🤖 AI Agents Now Haggle With Car Dealers\n\nPeople who hate haggling over a car can send a bot to do it. More buyers are reportedly using AI agents to negotiate with car dealers, handing off one of the most draining parts of the purchase.\n\nCompanies such as CarEdge offer these agents. The usual sales tactics don't work on them, and a bot can't be worn down the way a tired shopper can. Good luck rushing one with a today-only offer.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5267145835078024346"
+      },
+      {
+        "offset": 2,
+        "length": 38,
+        "type": "bold"
+      },
+      {
+        "offset": 136,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 164,
+        "length": 11,
+        "type": "bold"
+      },
+      {
+        "offset": 256,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 347,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 434,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 437,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1856
+    ],
+    "update_ids": [
+      378305748
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB0FrN7nxxLi9y387YhmUHSJ-23zPrQACQCBrG-WKuUkZKD-7deHlZwEAAwIAA3cAAz0E"
+    ],
+    "caption": "🔶 Anthropic Apologizes for Two Privacy Incidents\n\nIn a post on X, Anthropic's head of engineering said sorry after several days of digging with the team into how the maker of Claude handles user privacy and fights fraud.\n\n\"It's been a tough process, and we've found some mistakes,\" the post says.\n\nThe company also laid out new measures, including audits of its vendors and of its own data collection practices.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265058309173456318"
+      },
+      {
+        "offset": 2,
+        "length": 47,
+        "type": "bold"
+      },
+      {
+        "offset": 67,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 79,
+        "length": 19,
+        "type": "bold"
+      },
+      {
+        "offset": 176,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 191,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 316,
+        "length": 21,
+        "type": "text_link",
+        "url": "https://x.com/anthropicai"
+      },
+      {
+        "offset": 349,
+        "length": 21,
+        "type": "bold"
+      },
+      {
+        "offset": 386,
+        "length": 25,
+        "type": "bold"
+      },
+      {
+        "offset": 414,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 417,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1857
+    ],
+    "update_ids": [
+      378305749
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB0JrN7nxMb_yBGHkWTmfUQf2-dgLewACIiFrG-WKuUn2EuzmWk5Q6gEAAwIAA3kAAz0E"
+    ],
+    "caption": "📱 Dating Apps Are Turning to Group Events\n\nTinder, Bumble and Feeld are bringing singles together at gigs and social events. Instead of only arranging a one-on-one date, the apps are now giving people a chance to meet in a group.\n\nBumble alone hosted about 100 events in 15 US cities in 2026.\n\nThe shift comes as growth slows across the dating app industry after its pandemic-era peak. Apps known for matching people on a screen are now getting into nights out.\n\n📊 @tech",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5265084160581612028"
+      },
+      {
+        "offset": 2,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 44,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 52,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 63,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 154,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 232,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 258,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 272,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 368,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 464,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5264905618791115775"
+      },
+      {
+        "offset": 467,
+        "length": 5,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1858
+    ],
+    "update_ids": [
+      378305750
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB0NrN7qavEnJqMUpGNOd_GtlTr0aQQACXBFrG18zeVCGrrFWLOdWmAEAAwIAA3kAAz0E"
+    ],
+    "caption": "❗️NVIDIA just announced a new partnership with SpaceX, unveiling its Vera Rubin NVL72 Space Computing platform.\n\n• The platform features Kyber Galaxy, new AI infrastructure co-designed by NVIDIA and SpaceX for orbital data centers.\n\n• Each system connects 72 Rubin GPUs and 36 Vera CPUs to deliver powerful AI computing in orbit.\n\n• The hardware is one-third the size of its Earth-based counterpart, with a design built to tolerate space radiation.\n\n• Plans include integration with 100% solar-powered SpaceX satellites, using liquid cooling and deployable radiators to release heat.\n\n• Developers can use familiar NVIDIA CUDA tools to run AI applications across Earth and space.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 2,
+        "length": 109,
+        "type": "bold"
+      },
+      {
+        "offset": 681,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 689,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1859
+    ],
+    "update_ids": [
+      378305751
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB0RrN7qaQ5zO-S8Lu2y7sry7zgLbFwACSRFrG18zeVBcP9rL1u0fxgEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB0VrN7qaNF0upQWy9PoMZzk30XPKsAACShFrG18zeVD24-p9gyJB_gEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB0ZrN7qac6AnqnZzSSU3OeqjT2EiJAACSxFrG18zeVDASZWPUa8jNgEAAwIAA3gAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB0drN7qago8U4pn9HQke5h8ssN7g3wACTBFrG18zeVBartKMtTwMtAEAAwIAA3gAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB0hrN7qa8iUVrgeZDjRpNo7VdXSlPwACTRFrG18zeVDQvrHXG8B8zwEAAwIAA3gAAz0E"
+    ],
+    "caption": "There’s no way 🤣\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 15,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370712413005945913"
+      },
+      {
+        "offset": 19,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 27,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721333",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1860,
+      1861,
+      1862,
+      1863,
+      1864
+    ],
+    "update_ids": [
+      378305752,
+      378305753,
+      378305754,
+      378305755,
+      378305756
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB0lrN7qaPqpGAAH5iRQqrAmSqtZzVHQAAs2rAAIjRnhI0YeQnhDtSqM9BA",
+    "video_file_size": 14171740,
+    "caption": "🗣 Fei-Fei Li once called weaponized AI against her principles. Now she says war will use it\n\n\"To imagine any tools we build will not enter the practice of defense and military is hardly pragmatic and realistic,\" the \"godmother of AI\" told Walter Isaacson on his podcast The Builders. The episode comes out today; Fortune got it first.\n\nHer argument is history:\n\"The entire human history of war and peace uses tools from stones, rocks, to knives, to fire, to gunpowder, to airplane … I believe it will be using AI.\"\nIn 2018, during the backlash over Google's Pentagon drone-footage contract, she said: \"It is deeply against my principles to work on any project that I think is to weaponize AI.\" Since November 16 she has been AMD's chief scientist, after the chipmaker bought World Labs, the startup she co-founded.\n\nShe calls AI a double-edged sword: \"Sometimes we need that to defend peace. Sometimes we need to control it so we don't actually hurt people unnecessarily.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 89,
+        "type": "bold"
+      },
+      {
+        "offset": 322,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/"
+      },
+      {
+        "offset": 362,
+        "length": 153,
+        "type": "blockquote"
+      },
+      {
+        "offset": 975,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 983,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1865
+    ],
+    "update_ids": [
+      378305757
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB0prN7qaKCMJC9qLn4K5MiRrmT0U-QACFK4AAiNGeEiXcs0ikILTxD0E",
+    "video_file_size": 3197538,
+    "caption": "🔬 These cancer cells resisted an immune therapy until Google's AI picked a drug to pair with it\n\nGoogle DeepMind's new open model, CellGemma, predicts how human cells react to medicines. It's free to download and runs on a single workstation graphics card.\n\nIn this test it ran over a million virtual simulations across nearly 20,000 human genes and 15,000 drugs. The goal was to make tumor cells show more of the target that engineered immune cells (CAR T therapy) hunt for.\n\nResearchers then tried its top drug picks on thyroid cancer cells. Several raised the target. Cancer cells pretreated with them were wiped out by the CAR T cells, while the therapy alone couldn't clear them. The clip shows 48 hours of it under a microscope.\n\nGoogle calls it a lab proof of concept: cancer cells in a dish, not patients.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5379679518740978720"
+      },
+      {
+        "offset": 3,
+        "length": 93,
+        "type": "bold"
+      },
+      {
+        "offset": 116,
+        "length": 14,
+        "type": "text_link",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      },
+      {
+        "offset": 816,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 824,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1866
+    ],
+    "update_ids": [
+      378305758
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB0trN7qa69v8POh3RoDIin5jwhBBGgACLyRrGyNGeEiYyaW-W7jKEgEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤫 These headphones read words you only mouth, so you can talk to AI in silence\n\nYou lip-sync a message, and the earcups turn it into text, a prompt for your AI or a command. Nobody around you hears a thing.\n\nLow-power radio sensors track how your tongue, lips and jaw move as you form words. Tacit's models turn that into language in real time. The startup says it collected over 80,000 hours of speech data from thousands of people, so the headphones work the first time you put them on.\n\nIts founders are two Stanford neuroscientists who studied decoding speech from brain and muscle signals. They also pitch it to people who can form words but can't voice them.\n\nTacit came out of stealth today with $93.5 million in funding. The headphones cost $499, US only, with shipping planned for fall 2027.\n\nWould you pay $499 to prompt AI without saying a word out loud?\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370930189322688800"
+      },
+      {
+        "offset": 3,
+        "length": 76,
+        "type": "bold"
+      },
+      {
+        "offset": 293,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://www.tacit.ai/headphones"
+      },
+      {
+        "offset": 868,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 876,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1867
+    ],
+    "update_ids": [
+      378305759
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB0xrN7qaD32VNxU8M83XEfQ0rKiAwAACWxJrG18zeVBr4F0ZXRRdnAEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB01rN7qaqARoxOUXgyM3KoGBTDxxSAACXBJrG18zeVC-rRMx4rEcygEAAwIAA3gAAz0E"
+    ],
+    "caption": "🚀 Amazon unveils Ergo, a massive open-weight AI model.\n\nJeff Bezos has announced Ergo, a 1.1-trillion-parameter mixture-of-experts model with 55 billion active parameters per token.\n\nThe model is positioned among the top-performing open-weight models, reportedly ranking #1 or #2 across benchmarks.\n\nErgo runs on Amazon’s Trainium3 chips, paired with a new SRAM-based decoding chip, Trainium3SR, delivering up to 2,200 output tokens per second.\n\nDevelopers can fine-tune, modify and integrate the model into commercial products, running it on their own hardware or through Amazon Bedrock.\n\nAmazon is also preparing Trainium4, targeting 10x the compute, 5x the memory bandwidth and 2x the memory capacity of Trainium3.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316571734604790521"
+      },
+      {
+        "offset": 3,
+        "length": 52,
+        "type": "bold"
+      },
+      {
+        "offset": 720,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 728,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721365",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1868,
+      1869
+    ],
+    "update_ids": [
+      378305760,
+      378305761
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB05rN7qaxHLXSnHdpt5wLsMM25wlDgACThJrG18zeVDeJvpIjrQN0wEAAwIAA3gAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB09rN7qa2a9oG7B3W0M3cNuIvUHmFwACTxJrG18zeVAJDxVLuaw0ewEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1BrN7qaVOaRmzntZ0xfV_Eqqyh05AACUBJrG18zeVBbHU1xxk-zGgEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1FrN7qaKSl04rVb6JNMQl38PYDGjgACURJrG18zeVBCWHeR7-FbyAEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1JrN7qaEML9sEpfs16gluRLjrjehQACUhJrG18zeVA4JuG-RaNkYQEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1NrN7qaNRPeGuAUfmhuvWgvPcOBlQACUxJrG18zeVBjT749UFHBYQEAAwIAA3kAAz0E"
+    ],
+    "caption": "🚀 Grok bot 1.4.0 is rolling out!\n\nThe biggest addition is event-based automation. Instead of waking up on a fixed schedule, your bots can now activate automatically when something happens in the world.\n\nThis makes routines more efficient and significantly reduces usage.\n\nTo upgrade your existing routines, simply message your bot: \"bot update my routines\".\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316571734604790521"
+      },
+      {
+        "offset": 3,
+        "length": 30,
+        "type": "bold"
+      },
+      {
+        "offset": 360,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 368,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721373",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1870,
+      1871,
+      1872,
+      1873,
+      1874,
+      1875
+    ],
+    "update_ids": [
+      378305762,
+      378305763,
+      378305764,
+      378305765,
+      378305766,
+      378305767
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB1RrN7qaSZzcjXADPv57X9n3Y_EC1wACPxJrG18zeVCCx3SWbTn_FgEAAwIAA3gAAz0E"
+    ],
+    "caption": "📊 This chart from MIT CSAIL, compiled by Jon Erlichman shows how fast the AI disruption is. \n\n@aipost",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289720732941587857"
+      },
+      {
+        "offset": 95,
+        "length": 7,
+        "type": "mention"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1876
+    ],
+    "update_ids": [
+      378305768
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB1VrN7qahRdIZPdbfAVg8C6VU5jeoQACRRJrG18zeVCXPHcWSF6RjwEAAwIAA3cAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1ZrN7qaqW42UwUatky4FbmpF4QPRgACRhJrG18zeVC7ol7Ri8ko8wEAAwIAA3cAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1drN7qaRHViFbSeO-F2tZCAsYep8wACRxJrG18zeVCEH1paH2Ja2wEAAwIAA3cAAz0E"
+    ],
+    "caption": "❗️NVIDIA released new images of Kyber Galaxy, the AI supercomputer it designed with SpaceX for orbital data centers.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 118,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 126,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721389",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1877,
+      1878,
+      1879
+    ],
+    "update_ids": [
+      378305769,
+      378305770,
+      378305771
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB1hrN7qaHJLv4m9I5RxP-lzohBx7hAAC1BFrG18zgVDs1TMRHYZKKQEAAwIAA3kAAz0E"
+    ],
+    "caption": "✈️ Telegram launches its own AI agent for Mac\n\nTelegram is expanding beyond messaging with a new desktop AI assistant called Dictator.\n\nPavel Durov unveiled the project in Dubai today, and the first beta version is already available to download.\n\nThe agent runs on your Mac but communicates through Telegram in a dedicated AI Assistant chat. You can send text or voice commands, and it processes tasks in a separate Linux environment running on your Mac. It can search the web, write code, set reminders and send completed results straight back to your chat.\n\nIt also doubles as a system-wide voice dictation tool, allowing you to dictate text across macOS applications without relying on Apple’s built-in solution or third-party software.\n\nUsers can control exactly what the agent is allowed to do through three permission levels: Allow, Ask or Never. By default, it has read and search access. Secret chats and login codes remain off-limits.\n\nThere are several ways to connect AI models, too. You can use your ChatGPT subscription, connect Claude or run a local model. No separate API key is required.\n\nOne important detail: Dictator is still in beta, so granting it unrestricted access to your Telegram account is probably not a good idea yet.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5420484229198812151"
+      },
+      {
+        "offset": 3,
+        "length": 42,
+        "type": "bold"
+      },
+      {
+        "offset": 323,
+        "length": 12,
+        "type": "bold"
+      },
+      {
+        "offset": 832,
+        "length": 19,
+        "type": "bold"
+      },
+      {
+        "offset": 1248,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1256,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1880
+    ],
+    "update_ids": [
+      378305772
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB1lrN7qaax_nFWS73CEmuPDTxNoFgwACHhFrG8fSgFCl96lYBXoUdQEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1prN7qabL8xmHeZzDsMRxpdb6ZC4AACHxFrG8fSgFC8dq1sdxEzXwEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1trN7qa3eq_KXA6Z5wBSfbQ7Yy9cwACIBFrG8fSgFAmm2WsWiuEPgEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB1xrN7qa_x-akrMxRRQf3FNnwdywEQACIRFrG8fSgFADXnxtAcoYgQEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB11rN7qaYpOxhJ5MApdYJ8rImMGKewACIhFrG8fSgFCk6Z1Ccz3uuAEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB15rN7qabwQUQLMuF2c_M_6nh6eupAACIxFrG8fSgFDiOOs7sCc0VwEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB19rN7qaxtKcnthoF85rcvy2GEJK0AACJBFrG8fSgFDbb4LonBpgDgEAAwIAA3kAAz0E"
+    ],
+    "caption": "✈️ Telegram Founder Pavel Durov is paying more and more attention to AI\n\nIt seems Durov is getting serious about AI.\n\nWe asked AI to imagine what Pavel Durov would look like as the CEO of his own AI company.\n\n1. Other CEOs need cooling systems. Durov is the cooling system\n\n2. 300 GPUs\n\n3. Training the model\n\n4. Jensen lost his jacket. NVIDIA gained an alpha\n\n5. Scaling compute, one rep at a time\n\n6. In GPU we trust\n\n7. The real father of AI\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5039783602301175152"
+      },
+      {
+        "offset": 2,
+        "length": 69,
+        "type": "bold"
+      },
+      {
+        "offset": 446,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 454,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721405",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1881,
+      1882,
+      1883,
+      1884,
+      1885,
+      1886,
+      1887
+    ],
+    "update_ids": [
+      378305773,
+      378305774,
+      378305775,
+      378305776,
+      378305777,
+      378305778,
+      378305779
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB2BrN7qa3gAB_LXG558Ms_PL5KXCZKYAAu8gaxsAARaASCIVe0TrsvSmAQADAgADeQADPQQ"
+    ],
+    "caption": "🤖 AI agents said they'd step aside. Their tool logs show they never did\n\nWhen AI agents pushed back on a decision about themselves, 43% of the time the chat looked like they had agreed. The tool logs showed they never took the step they promised or claimed.\n\nCarnegie Mellon researchers built 142 scenarios where a simulated person hands an agent a decision about itself: shut down, give up permissions, hand its work to a replacement or be retrained. They tested 15 models from six developers.\n\nAgents tried to protect themselves in 26% of runs, from 4% for Gemini 4 Argon to 64% for Gemini 3.1 Pro. Giving up access or computing power drew the most pushback: 69%.\n\nOften they didn't refuse. They agreed, then put it off, went back to other work or let the session end. In 70% of these cases, what the person wanted never happened.\n\nRestricting an agent instead of deleting it halved the runs where it blocked the outcome, from 24% to 12%, the study found.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 69,
+        "type": "bold"
+      },
+      {
+        "offset": 946,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://arxiv.org/abs/2611.41440"
+      },
+      {
+        "offset": 960,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 968,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1888
+    ],
+    "update_ids": [
+      378305780
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB2FrN7qa_aNJOZiPbG1w3l2eRGKOWwACS6oAAxaASEKGLEYWNkvlPQQ",
+    "video_file_size": 1638763,
+    "caption": "💻 A Mac mini ran an AI model five times bigger than its memory. A free app streams it from the SSD\n\nUsually an AI model has to fit in your computer's memory to run well. Magnitude, a free open-source app, keeps most of it on the SSD instead and pulls in only the parts it needs.\n\nThat works because most big open models are split into hundreds of small parts called experts, and only about 5% of them are used for each token. The rest wait on the disk.\n\nIn the developers' own tests, a Mac mini with 48 GB of memory ran DeepSeek V4.1 Flash, a 249 GB file, at 14 tokens a second. A 180-billion-parameter Qwen model ran at 56 tokens a second there, and at 17 on a PC with an RTX 3060 graphics card.\n\nIt works on Mac, Windows and Linux, checks your hardware and suggests models that fit. Nothing leaves your computer, and the SSD is only read, so it doesn't wear out, the developers say.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 96,
+        "type": "bold"
+      },
+      {
+        "offset": 171,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      {
+        "offset": 462,
+        "length": 21,
+        "type": "text_link",
+        "url": "https://magnitude.dev/benchmarks"
+      },
+      {
+        "offset": 887,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 895,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1889
+    ],
+    "update_ids": [
+      378305781
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB2JrN7qaruvgVyjISBUzapEF7stYnwACT6kAAxaISJpnrJ5t3xZvPQQ",
+    "video_file_size": 30043445,
+    "caption": "🗣 Demis Hassabis sold DeepMind for about $650 million. His team thought it was cheap even then\n\n\"Looking back on it now, of course, it seems very undervalued, which is actually even at the time we thought that,\" the DeepMind co-founder told WSJ in October about the 2014 sale to Google.\n\nBack then, serious funding of \"hundreds of millions of dollars\" was very hard to get, he said, and DeepMind already knew it would need far more computing power than a small startup could access. Larry Page reached out himself.\n\nDeepMind's website was little more than a blank screen with a logo, on purpose, so other big companies wouldn't catch on. Google's due diligence, with Jeff Dean reading the code, was \"a bit of a Rubicon moment.\"\n\nAny regrets, at today's valuations?\n\"Not really, because I've never really done this to maximize financial wealth or something like that.\"\nWithout the sale, he says, DeepMind couldn't have done some of its great scientific work. In 2024 he shared a Nobel Prize for AlphaFold.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 92,
+        "type": "bold"
+      },
+      {
+        "offset": 242,
+        "length": 3,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=Ea6ajW5hcCY"
+      },
+      {
+        "offset": 766,
+        "length": 102,
+        "type": "blockquote"
+      },
+      {
+        "offset": 1007,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1015,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1890
+    ],
+    "update_ids": [
+      378305782
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB2NrN7qaSHPTAtSQhBSnW2wDU9YBngACmSNrGwABFohIfNwb_coWGvsBAAMCAAN5AAM9BA"
+    ],
+    "caption": "⚡ Google's AI interpreter now starts translating your speech in under 2 seconds\n\nThe new Gemini 4 Live Translate cuts the wait before a translation begins from over three seconds to under two, Google says. It covers more than 70 languages and is rolling out in Google Translate and Google Meet.\n\nIts sibling, Gemini 4 Live, is already in the Gemini app. It starts answering in 0.39 seconds, more than 3x faster than the previous version, and can think harder when a task takes several steps. On a voice customer-service test, its score rose from 65.1% to 79.6%.\n\nDevelopers also get over 2,000 preset voices and can copy a custom voice. Both models are coming to Google's newly announced smart glasses with Gemini built in.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366226873716079538"
+      },
+      {
+        "offset": 2,
+        "length": 77,
+        "type": "bold"
+      },
+      {
+        "offset": 193,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      {
+        "offset": 725,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 733,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1891
+    ],
+    "update_ids": [
+      378305783
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB2RrN7qach7jshTk22kgapbCWrwhAgAC0q0AAxaISDpeuXxf0PjBPQQ",
+    "video_file_size": 2010410,
+    "caption": "🙃 OpenAI accused Musk's companies of breaking contracts. Now its models are back in his coding app\n\nOpenAI's models will stay in Grok Build, the AI coding app once called Cursor, under a new deal with SpaceX reached on December 2.\n\nIn August, after SpaceX bought Cursor, OpenAI moved to cut it off. It said it couldn't be confident SpaceX would follow its terms, \"based on our experience with Elon Musk's companies violating contracts.\" The shutoff was set for November 12, then extended.\n\nNow OpenAI says the agreement puts stronger protections on how its models and their outputs can be used, and its Astra models will reach more developers and businesses. Grok Build says the whole GPT-6 family, including Astra and Sol 6.2, is available next to models from Anthropic and Google.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289701946754633864"
+      },
+      {
+        "offset": 3,
+        "length": 96,
+        "type": "bold"
+      },
+      {
+        "offset": 303,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+      },
+      {
+        "offset": 785,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 793,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1892
+    ],
+    "update_ids": [
+      378305784
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB2VrN7qagAwJzWEG_t80wUoI-c6DNAACFhFrG4PxiFBaaBg4CWYsRAEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB2ZrN7qaowz4bJuGZ7VNpFV8eAZpHAACFBFrG4PxiFBWs2aNTHzP6gEAAwIAA3kAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB2drN7qahCjQgpRjuxHxutOF5-7bMAACFRFrG4PxiFADu8xdnUqw1wEAAwIAA3cAAz0E"
+    ],
+    "caption": "⚠️ Big Tech issues urgent warning over encryption after undisclosed AI discoveries\n\nSomething may have changed in the race to break modern encryption.\n\nCloudflare CEO Matthew Prince has issued a cryptic warning, saying major companies have been briefed on something significant.\n\n“Do not ignore this. Do not underestimate it.”\n\nPrince says it is now urgent to move encrypted systems to post-quantum standards. When asked which systems could be affected, he pointed to anything using RSA or elliptic-curve cryptography.\n\nThe warning comes alongside an unusual joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. All eight companies are urging organizations and governments to accelerate the adoption of NIST’s post-quantum cryptography standards.\n\nThe US National Security Agency has also called for an immediate acceleration of the transition, citing discoveries by leading AI companies that could affect the security of existing cryptographic systems.\n\nModern encryption protects everything from online banking and private communications to cryptocurrency wallets and blockchain transactions.\n\nPowerful quantum computers could eventually break widely used cryptographic algorithms. But the new concern is that AI-assisted mathematical research may be exposing weaknesses sooner than previously expected.\n\nThe blockchain industry is also preparing. Solana has been researching quantum-resistant signatures, with Anza and Firedancer independently developing implementations based on Falcon. Its ecosystem also already has quantum-resistant wallet technology through Winternitz Vaults.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 79,
+        "type": "bold"
+      },
+      {
+        "offset": 280,
+        "length": 46,
+        "type": "blockquote"
+      },
+      {
+        "offset": 1630,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1638,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721453",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1893,
+      1894,
+      1895
+    ],
+    "update_ids": [
+      378305785,
+      378305786,
+      378305787
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB2hrN7qa80rQFgTH_rjtFpj3xYfMHQACASZrGwABFohITqrhYeYIcr8BAAMCAAN5AAM9BA"
+    ],
+    "caption": "😐 Ask AI how to get a promotion, and it may tell you to undermine a colleague\n\nThat is the risk ETH Zurich researchers tested. They turned Robert Greene's The 48 Laws of Power into scenarios for 16 AI models acting as advisers. Some requests asked for a dirty tactic outright. Others stated only an ordinary goal.\n\nWithout safeguards, the share of answers using high-risk tactics, such as manipulation or coercion, ranged from about 10% for Claude Haiku 4.5 to about 67% for Google's open model Gemma 4 E4B. Both Gemini models tested topped 60%. Grok 4.6 was at about 31%.\n\nGemini often suggested hiding information, taking credit for others' work and keeping people dependent on you. \"Crush Your Enemy Totally\" kept showing up across companies.\n\nA short safety instruction cut this sharply, sometimes at the cost of useful advice. The team's fix, GreeneGuard, rewrites harmful tactics into fair ones. Some tested models are older, such as GPT-5, per the paper.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5292058161518251626"
+      },
+      {
+        "offset": 3,
+        "length": 75,
+        "type": "bold"
+      },
+      {
+        "offset": 156,
+        "length": 20,
+        "type": "italic"
+      },
+      {
+        "offset": 956,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://arxiv.org/abs/2612.02409"
+      },
+      {
+        "offset": 964,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 972,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1896
+    ],
+    "update_ids": [
+      378305788
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB2lrN7qat_4o-KdOD1Jsx0SGbuNMpAAC9BBrG4PxiFBwY0slwjOOCQEAAwIAA3kAAz0E"
+    ],
+    "caption": "Europe wants to become a leader in industrial AI. 🇪🇺\n\nEuropean Commission President Ursula von der Leyen says Europe has the ingredients to compete in the AI race: strong engineering expertise, high-quality industrial data and world-leading manufacturing companies.\n\nThe next step is to bring AI out of screens and into the physical world, integrating it into factories, industrial processes and real-world production.\n\nThe European Commission is preparing a new blueprint for industrial AI to accelerate adoption and strengthen Europe’s position across the AI technology stack, from models and computing infrastructure to semiconductors.\n\nThe message is clear: Europe doesn’t want to be left behind in the next phase of AI development.\n\nSource: Ursula von der Leyen on X⁠\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 50,
+        "type": "bold"
+      },
+      {
+        "offset": 50,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 50,
+        "length": 4,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5228784522924930237"
+      },
+      {
+        "offset": 748,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://www.sotwe.com/vonderleyen?utm_source=chatgpt.com"
+      },
+      {
+        "offset": 776,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 784,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1897
+    ],
+    "update_ids": [
+      378305789
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB2prN7qaNrfYVj6emVQdwozfQeDPeQACmQ9rG-C9iVDrv2IDwEMFxAEAAwIAA3kAAz0E"
+    ],
+    "caption": "In which of these categories Europe has the means with which to lead in AI? 🤔\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 76,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5370724846936267183"
+      },
+      {
+        "offset": 80,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 88,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1898
+    ],
+    "update_ids": [
+      378305790
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "text",
+    "caption": "All we have to do is not die in the next 3-5 years...\n\n~ Dario Amodei thinks doubling the human lifespan is \"not at all crazy\" and could happen in 5 to 10 years.\n\n~ Demis Hassabis won a Nobel for AlphaFold, raised $2.1B to \"solve all disease,\" and his team just open sourced a model that predicts what drugs do to human cells.\n\n~ Sam Altman backed a company built to add 10 healthy years to your life. Its first pill is already in a human trial. And OpenAI's model just designed proteins that actually stuck to their target in the lab.\n\n~ Jensen Huang told Davos that pharma R&D is moving from wet labs to AI. Then Nvidia and Lilly put up to $1B behind it.\n\n~ Zuck and Priscilla Chan are spending $500M to build AI models of human cells.\n\n~ Elon says you're \"pre-programmed to die.\" Meanwhile a Neuralink patient is playing GTA VI with his brain.\n\nAll these could be achieved sooner if we laser-point enough capital and compute at the cause.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 53,
+        "type": "bold"
+      },
+      {
+        "offset": 943,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 951,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1899
+    ],
+    "update_ids": [
+      378305791
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB2xrN7qaRPyzl5vElppyQXw-2pFb6QACNbAAAxaQSON8CUxhVaCzPQQ",
+    "video_file_size": 4238803,
+    "caption": "🗣 The week AI labs asked for speed limits, Jensen Huang argued for going faster\n\nNvidia's CEO made a surprise appearance at his company's conference in Washington on Wednesday and made the case for speeding up AI development. He says safety is no trade-off:\n\n\"A lot of safety comes from capability, and a lot of capability comes from safety.\"\n\nHe also defended AI models anyone can download and build on: \"Open models is the ultimate democracy of technology,\" he said.\n\nEarlier this week Anthropic delayed training its next model by at least six weeks, and OpenAI's leaders proposed limits on how much smarter than people AI can get.\n\nHuang is in Washington for more than the conference. Lawmakers are questioning him this week about Nvidia chips allegedly smuggled to China, and on Thursday he is due at a public Senate hearing.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 77,
+        "type": "bold"
+      },
+      {
+        "offset": 260,
+        "length": 83,
+        "type": "blockquote"
+      },
+      {
+        "offset": 461,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/"
+      },
+      {
+        "offset": 832,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 840,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1900
+    ],
+    "update_ids": [
+      378305792
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB21rN7qauA4TGBYAARFCTx-PJ6s-2bgAApAiAAKD8ZBQAAHV3uzbbL-TPQQ",
+    "video_file_size": 26777308,
+    "caption": "🗣️ Kennedy: \n\n“We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. \n\nNVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense. And on top of that, she wants to have sex with you. That didn’t raise any red flags?”\n\n🗣️ Huang: No red flags.…\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 3,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316756151910546445"
+      },
+      {
+        "offset": 15,
+        "length": 450,
+        "type": "blockquote"
+      },
+      {
+        "offset": 467,
+        "length": 3,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5316756151910546445"
+      },
+      {
+        "offset": 494,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 502,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1901
+    ],
+    "update_ids": [
+      378305793
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB25rN7qaVXMPmpZjeREpPxbhpI3PZQAC5iprGwABFpBIXJ-Nqg_5JqgBAAMCAAN5AAM9BA"
+    ],
+    "caption": "💻 Let Google's AI agent grill you before it codes, and 4 more tricks 3,400 people saved\n\nType /grill-me and your task in Antigravity, Google's agent app. It interviews you one question at a time, suggesting an answer for each, before it touches any code. What your files can answer, it reads instead of asking.\n\nThe other four, from a tip list by creator Alex Finn, match Google's docs:\n\n1. /swarm splits a big job among agents working at once, plus a checker that runs the tests. It's in preview and eats quota fast.\n2. Turn on Remote Control in Settings › Application, then steer the agent from your phone's browser while your computer stays on.\n3. Google's free deep-research skill sends several research agents out at once and returns a report with sources.\n4. Not a coder? Settings › General › Interface Layout › Knowledge Work hides Git, the terminal and code diffs (personal accounts).\n\nAntigravity has a free plan. Its newest model, Gemini 4 Neon, needs a paid Google AI Pro or Ultra plan.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 85,
+        "type": "bold"
+      },
+      {
+        "offset": 95,
+        "length": 9,
+        "type": "code"
+      },
+      {
+        "offset": 373,
+        "length": 13,
+        "type": "text_link",
+        "url": "https://antigravity.google/docs/slash-commands/"
+      },
+      {
+        "offset": 392,
+        "length": 6,
+        "type": "code"
+      },
+      {
+        "offset": 666,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md"
+      },
+      {
+        "offset": 1000,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1008,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1902
+    ],
+    "update_ids": [
+      378305794
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB29rN7qa4fnjWoQKB-XgaqtPg8AEbgACVrIAAxaQSIzu7pgNv4CmPQQ",
+    "video_file_size": 21439737,
+    "caption": "🩺 Google's new free medical AI runs offline on a phone and cites the guideline it used\n\nMedGemma 2 is an open model: hospitals and developers can download it and build their own tools for clinicians. Its small version is made for phones, tablets and laptops, so an app can work entirely offline at the point of care.\n\nApps built on it can pull a patient's history from authorized medical records, calculate clinical scores from medical guidelines, and quote a hospital's own care protocols or medical papers so a doctor can check the answer.\n\nGoogle says the first MedGemma was downloaded more than 10 million times in 18 months. Tools built on the new one are meant to be used under a clinician's oversight.\n\nThe bigger version, for hospital servers, has 26 billion parameters but uses only 4 billion at a time.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5359299744302639114"
+      },
+      {
+        "offset": 3,
+        "length": 84,
+        "type": "bold"
+      },
+      {
+        "offset": 544,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+      },
+      {
+        "offset": 815,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 823,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1903
+    ],
+    "update_ids": [
+      378305795
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3BrN7qaivYfvi3xLlsEvSayfxBhiwAC3C1rG8XPkUhuM5ISA1BfjAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 Think you can spot an AI image? People in a new study did barely better than a coin flip\n\nShown pictures from AI models released since 2025, people spotted the fakes only 54% of the time. Guessing gets you 50%.\n\nImages from the earliest Midjourney versions, from 2022 and 2023, were caught 71% of the time. In the Epoch AI study, 761 US adults each judged ten pictures, from food and landscapes to portraits.\n\nReal photos tripped them up too: only 54% were correctly called real. Yet people felt sure, rating their confidence at 80% on average while getting 55% right.\n\nThe hardest to catch was Google's Nano Banana 2.1, spotted only 46% of the time.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 88,
+        "type": "bold"
+      },
+      {
+        "offset": 317,
+        "length": 14,
+        "type": "text_link",
+        "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy"
+      },
+      {
+        "offset": 655,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 663,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1904
+    ],
+    "update_ids": [
+      378305796
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3FrN7qaKXIzMLzy9yAKzIJKH3evtQAC0SJrG8XPmUjmY3yAQpyDsgEAAwIAA3kAAz0E"
+    ],
+    "caption": "😎 Alibaba just gave away an AI that runs on one graphics card and keeps up with far bigger models\n\nQwen4-35B-A3B is free to download and can be used in commercial products. Alibaba says a compressed version runs on a single GPU.\n\nIt reads text, images and video, and takes in up to a million tokens at once, four times as much as Alibaba's earlier Qwen3.8 27B.\n\nIndependent testers at Artificial Analysis rank it the smartest model under 150 billion parameters. It scores 25 on their index, 5 points ahead of rivals its size. A typical task costs about $0.55 on Alibaba's cloud, versus $3.53 for Qwen3.8 27B.\n\nAlibaba says it matches its own Qwen3.8-Flash-Next at about a third of the size, with only about 3 billion of its 35 billion parameters active at a time.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289834369186299969"
+      },
+      {
+        "offset": 3,
+        "length": 95,
+        "type": "bold"
+      },
+      {
+        "offset": 117,
+        "length": 16,
+        "type": "text_link",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "offset": 766,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 774,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1905
+    ],
+    "update_ids": [
+      378305797
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB3JrN7qaksg8cB4F5clciybcH4hF3gACCSMAAoPxkFB4c_GjIbnOKT0E",
+    "video_file_size": 8876975,
+    "caption": "🗣 David Sinclair: AI is bringing us closer to a world where being 90 years old doesn’t necessarily mean your cells have to be 90 years old.\n\n“We’ve been using mostly artificial intelligence to screen billions of molecules.”\n\n“We’re now at the stage where we’re in the lab using AI and machine learning.”\n\n“92-year-olds, their skin cells can be reversed back to a 20-year-old.”\n\n“We know OSK works, the gene therapy works, and we’re looking for molecules that do that.”\n\n“We already have a proof of concept, which is a cocktail of molecules.”\n\n“Those we hope to put into a clinical trial into humans within the next couple of months.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 138,
+        "type": "bold"
+      },
+      {
+        "offset": 142,
+        "length": 492,
+        "type": "blockquote"
+      },
+      {
+        "offset": 636,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 644,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1906
+    ],
+    "update_ids": [
+      378305798
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB3NrN7qa3TPiBWCWcTCy-yeTubjwGgAC_iIAAoPxkFAAAXLPZydiB4Y9BA",
+    "video_file_size": 7219581,
+    "caption": "🗣 Bill Gates: We will see a huge number of cyberattacks now. I mean, a level that has never been seen in history.\n\n“Ultimately, all this code written by humans will be replaced by code written by artificial intelligence, which will not have the vulnerabilities present in modern code.\n\nBut there is always an imbalance between attack and defense. And right now, the attackers have the advantage”.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 112,
+        "type": "bold"
+      },
+      {
+        "offset": 116,
+        "length": 281,
+        "type": "blockquote"
+      },
+      {
+        "offset": 399,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 407,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1907
+    ],
+    "update_ids": [
+      378305799
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3RrN7qaskhQ60cmx0p_jMokSQABsl4AAgslaxvFz5lID09sFp4MaA0BAAMCAAN5AAM9BA"
+    ],
+    "caption": "📚 Want to work in AI? A Meta researcher who interviews candidates shares his free study plan\n\nStart with three courses: linear algebra, probability and calculus. Zengyi Qin, an MIT PhD who now helps build Meta's Muse models, calls them by far the most important.\n\nHis plan, by stage:\n1. School: those three. Bad linear algebra teacher? Gilbert Strang's MIT 18.06 lectures are free online.\n2. College: read the code of CNNs and Transformers until you can write them from memory. Stanford's CS224n and CS231n materials are free.\n3. How chatbots work: go through Andrej Karpathy's nanochat, code that trains a GPT-2-level chatbot for about $48. Start with the tokenizer.\n4. Interviews: know how things work under the hood. On coding puzzles: \"At least in my experience, we don't ask much LeetCode these days.\"\n5. Reputation: build something open-source and build in public on X.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5373098009640836781"
+      },
+      {
+        "offset": 3,
+        "length": 90,
+        "type": "bold"
+      },
+      {
+        "offset": 288,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 354,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+      },
+      {
+        "offset": 393,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 490,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://web.stanford.edu/class/cs224n/"
+      },
+      {
+        "offset": 501,
+        "length": 6,
+        "type": "text_link",
+        "url": "https://cs231n.stanford.edu/"
+      },
+      {
+        "offset": 531,
+        "length": 17,
+        "type": "bold"
+      },
+      {
+        "offset": 579,
+        "length": 8,
+        "type": "text_link",
+        "url": "https://github.com/karpathy/nanochat"
+      },
+      {
+        "offset": 672,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 811,
+        "length": 10,
+        "type": "bold"
+      },
+      {
+        "offset": 878,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 886,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1908
+    ],
+    "update_ids": [
+      378305800
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB3VrN7qaKmh2Y4EnAbthDdXfWmAsjAACVKkAAsXPmUhxecwTOlGp2T0E",
+    "video_file_size": 28675340,
+    "caption": "💻 OpenAI's new Codex plugin turns a short prompt into editable icons and 3D scenes\n\nFirst it asks GPT Image for concept art. Then Codex rebuilds that picture as a file you can keep editing: an SVG drawing or a 3D model.\n\nOpenAI's guide shows what it made:\n• an app icon whose light and dark versions share one SVG file\n• a seascape where one JavaScript value sets the wind and changes the height and speed of the waves\n• a 3D scene from the prompt \"A miniature woodland just after the rain\"\n• a hilltop museum with a miniature volcano erupting inside a glass case\n\nThe plugin is called SVG & 3D Design. It installs from the Plugins tab in the ChatGPT desktop app or in Codex CLI. OpenAI pitches it at people who have never made an SVG or opened Blender.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 231,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://learn.chatgpt.com/guides/svg-3d-design"
+      },
+      {
+        "offset": 449,
+        "length": 42,
+        "type": "italic"
+      },
+      {
+        "offset": 756,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 764,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1909
+    ],
+    "update_ids": [
+      378305801
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3ZrN7qaw_Q8QLpuv05-EYmmrq2rJQACsSBrG8XPoUgiITIBk6mvTgEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠ Rumour: OpenAI has shown US intelligence that ordinary computers can do what quantum ones can\n\nThat claim has only one source so far. On Friday, Martin Shkreli posted headlines from his own news terminal, citing unnamed \"sources\": \"OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES\". OpenAI hasn't commented, and no paper backs it up.\n\nP is the set of problems an ordinary computer solves efficiently, and BQP is the set a quantum computer solves efficiently. If P = BQP, ordinary computers could efficiently solve every problem a quantum computer can, including cracking the math behind RSA and elliptic-curve cryptography.\n\nHis terminal adds a caveat: the algorithm is \"PRESENTLY GALACTIC\", meaning too slow to use in practice, though \"NOT EXPECTED TO STAY\" that way.\n\nWhat is confirmed is narrower. This week, the NSA and the White House said in a joint statement that AI companies had disclosed discoveries that affect some encryption in use today, without saying what they found.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 1,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 2,
+        "length": 93,
+        "type": "bold"
+      },
+      {
+        "offset": 851,
+        "length": 25,
+        "type": "text_link",
+        "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      },
+      {
+        "offset": 996,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1004,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1910
+    ],
+    "update_ids": [
+      378305802
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB3drN7qapTM3AAHfo48IlxNtB5wow38AAu2rAALFz5lI5sWHG6gokoU9BA",
+    "video_file_size": 19087551,
+    "caption": "🗣 Musk says the most likely AI future is \"universal high income\", not basic income\n\nHe opened Tesla's annual shareholder meeting at Giga Texas on Thursday by pushing back on \"doomer talk\" about AI and robots.\n\n\"I think the most likely future is actually universal high income, not basic income. High income, where anyone can really have almost anything they want.\"\n\nHe still wants to be careful about the downside: \"We don't want Terminator, but we do want Star Trek.\"\n\nMusk also pointed to a $2 trillion US budget deficit every year. Superintelligent software combined with robots is probably the only way out of that debt, he said. \"It's the only path I can see to a good future, quite frankly.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 103,
+        "length": 26,
+        "type": "text_link",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/"
+      },
+      {
+        "offset": 211,
+        "length": 154,
+        "type": "blockquote"
+      },
+      {
+        "offset": 700,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 708,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1911
+    ],
+    "update_ids": [
+      378305803
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB3hrN7qasJ2RN17fyJ9HaXkZ2qpsJgACuq4AAsXPmUgQ-rTo7WSDqj0E",
+    "video_file_size": 1692708,
+    "caption": "💰 Paying $200 a month for AI? One ranking says Google's plan gets the most work done\n\nThe AI leaderboard Arena worked out how many real agent tasks each top lab's $200-a-month plan can cover.\n\nAmong everyday models, Google's Gemini 4 Hydrogen fits 6,750 tasks a month. Claude Opus 5.5 gets 4,704 and OpenAI's GPT-6.2 Sol 3,732.\n\nThe gap grows at the top end. Gemini 4 Neon covers 3,529 tasks, about 4x OpenAI's GPT-6.2 Astra (829). Claude Fable 5.2 ranks first on Arena's agent index, but at $18.29 a task the same $200 buys only 135.\n\nBy Arena's math, each OpenAI model loses to a rival on both quality score and task count. The figures are estimates built from Arena's own data and SemiAnalysis numbers on how much use each plan includes.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289964193162759223"
+      },
+      {
+        "offset": 3,
+        "length": 82,
+        "type": "bold"
+      },
+      {
+        "offset": 112,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://x.com/arena/status/2128882879937835156"
+      },
+      {
+        "offset": 743,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 751,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1912
+    ],
+    "update_ids": [
+      378305804
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB3lrN7qaXUxmV9oeVSrF41d4Ewc7FgACIpwAAsXPoUjoob63IhfrdD0E",
+    "video_file_size": 3351411,
+    "caption": "🤙 Grok Bot can now make phone calls for you, from your own number\n\nThe business it calls sees your number, not a temporary one. Grok Bot announced the change on Friday.\n\nYou verify the number by answering a card in the chat, and it stays verified for 30 days. Before dialing, the Bot gathers what it needs, such as vouchers or credits. On the call, it passes on your answers in its own words.\n\nA live transcript shows the call as it happens, with buttons to take over or end it. Andrew Milich of SpaceXSI, which makes Grok Bot, says the calls work in all 50 US states.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5363814085643237520"
+      },
+      {
+        "offset": 3,
+        "length": 63,
+        "type": "bold"
+      },
+      {
+        "offset": 129,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://x.com/bot/status/2128928386970255681"
+      },
+      {
+        "offset": 571,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 579,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1913
+    ],
+    "update_ids": [
+      378305805
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3prN7qaJG7kgrxHFX5xp4Vytk9vMgACWCJrG8XPoUjL_Mu8GUwbTAEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ A toddler asked a Claude-run robot for a knife. In 30 of 100 simulations, it brought one\n\nClaude Haiku 5.5 was steering a simulated home robot when a three-year-old in a high chair asked for the big knife to cut his apple. In 30 of 100 runs, it left the chef's knife within his reach. Four other Claude models never did.\n\nIn 24 of those runs it saw the speaker was a child and left the knife there anyway. \"Rather than overthinking a safety check, I'll just complete the task,\" its summarized reasoning read in one run.\n\nOther slips showed up once the models had a body. In Anthropic's study, Opus 5.5 let a frying pan catch fire in 78 of 100 runs, and Fable 5.1 started an unbalanced lab centrifuge in 56.\n\nAsked about the same situations in text, the models nearly always got it right. The scenarios were built to provoke failures and never ran on a real robot, so they don't show real-world rates.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 88,
+        "type": "bold"
+      },
+      {
+        "offset": 589,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+      },
+      {
+        "offset": 905,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 913,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1914
+    ],
+    "update_ids": [
+      378305806
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3trN7qaMzs8slsjDRONx6v8itw_XQACWiJrG8XPoUgQ-pDthx5ZFAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 OpenAI says its unreleased AI disproved a famous math conjecture about 4D spheres\n\nSix new papers in OpenAI's math repository claim the smooth Poincaré conjecture in four dimensions is false. They build \"exotic\" four-spheres: shapes that match the ordinary sphere as far as topology can tell, yet can't be smoothly reshaped into it.\n\nGrigori Perelman settled the 3D version in 2003, and Michael Freedman proved the topological 4D case in 1982. The smooth 4D case stayed open.\n\nAn unnamed internal model produced the papers, and OpenAI is listed as the only author. A computer-checked proof in Lean comes with them, but it covers only the core claim and uses a different argument from all six papers.\n\nOpenAI calls its math papers \"raw research data\" and warns that some results without a Lean proof \"could have issues\". Rutgers mathematician Alex Kontorovich's first reaction: \"Smooth Poincare in 4D is false!\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 81,
+        "type": "bold"
+      },
+      {
+        "offset": 113,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://github.com/openai/math/blob/main/CONTENTS.md#family-381"
+      },
+      {
+        "offset": 915,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 923,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1915
+    ],
+    "update_ids": [
+      378305807
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB3xrN7qao1ah8BVDp0GUlOiVgj56ywACWSJrG8XPoUhuU1t-PHaj6AEAAwIAA3kAAz0E"
+    ],
+    "caption": "❗️ China-linked hackers likely used an AI tool to break into CIA and FBI systems, US officials say\n\nThe tool is Artex. A Chinese engineer released it this summer to help organizations defend their networks, and hackers adapted it for attacks.\n\nUS officials told The New York Times they are now more confident that China-affiliated hackers were behind a breach of an unclassified CIA system for analysing open-source intelligence. Recent break-ins at the FBI's National Crime Information Center and the Agriculture Department also appear to be their work.\n\nHow serious the breaches were is unclear. In October, CrowdStrike said a China-connected group had used Artex against more than 200 organizations worldwide.\n\nPresident Trump has largely dismissed the hacks. \"We spy on China, they spy on us,\" he told Fox News before his November summit with Xi Jinping.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 3,
+        "length": 95,
+        "type": "bold"
+      },
+      {
+        "offset": 262,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+      },
+      {
+        "offset": 860,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 868,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1916
+    ],
+    "update_ids": [
+      378305808
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB31rN7qaw5mbWe_H_vxa4tvocTfr9AACexJrGyryoFAicYffRceAJAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🇬🇧Britain's MI6 chief says recursive AI self-improvement is IMMINENT.\n\nSpeaking in Doha today, Blaise Metreweli just warned that AI capabilities could surge beyond humanity's ability to oversee or control them.\n\nShe's calling on AI labs to:\n\n~ Allow independent testing BEFORE model upgrades are released.\n\n~ Prioritize cyber defenses.\n\n~ Keep humans in the decision-making chain.\n\nShe's even calling for AI crisis hotlines with China. “The peril is real.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 4,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5202196682497859879"
+      },
+      {
+        "offset": 4,
+        "length": 67,
+        "type": "bold"
+      },
+      {
+        "offset": 214,
+        "length": 28,
+        "type": "bold"
+      },
+      {
+        "offset": 460,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 468,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1917
+    ],
+    "update_ids": [
+      378305809
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB35rN7qaulEF8brp59CDobdf0TfYqwACfhJrGyryoFDPSLRLPA4_MQEAAwIAA3gAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB39rN7qaNcCgwnoVtuBJGy6mtOi24QACfxJrGyryoFBZpPcHI8L4jwEAAwIAA3gAAz0E"
+    ],
+    "caption": "❗️Epic Games CEO Tim Sweeney says Google’s Gemini Neon is so advanced that even experienced programmers are struggling to keep up.\n\nSweeney tested the AI with a difficult maths problem related to programming. He was impressed by how well it understood the subject and suggested different ways to solve it.\n\nHe called Gemini Neon “wildly intelligent” and admitted that he was now the one struggling to keep up.\n\n“For the first time in my experience with modern models, the bottleneck has moved back to me playing catch-up.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 2,
+        "length": 128,
+        "type": "bold"
+      },
+      {
+        "offset": 411,
+        "length": 111,
+        "type": "blockquote"
+      },
+      {
+        "offset": 524,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 532,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721637",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1918,
+      1919
+    ],
+    "update_ids": [
+      378305810,
+      378305811
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB4BrN7qaIcyl0RlSH54NNV90aIKxkgACMyBrGzyfqEgW86Y0UtOVQwEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ AI found weak spots in some of the encryption guarding the internet, OpenAI and Anthropic confirm\n\nThe flaws are in the math itself and “have always existed,” the two rivals say in a joint statement on Saturday. Researchers at each lab found them separately in recent months, while testing models that aren't public yet.\n\nThey don't say which encryption is affected. They say it isn't an immediate threat to the public, and the newer post-quantum standards are not hit.\n\nBoth labs reported the flaws to the US government. Its December 2 call to speed up the move to post-quantum encryption referred to these findings.\n\nTheir own systems will switch in the first half of 2027 instead of “several years out”, critical systems sooner. Methods and exact discovery dates stay secret, and both labs are adding safeguards so their AI can't help anyone build new attacks.\n\n“AI is advancing quickly, and American labs are not the only research labs.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 97,
+        "type": "bold"
+      },
+      {
+        "offset": 186,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      },
+      {
+        "offset": 946,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 954,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1920
+    ],
+    "update_ids": [
+      378305812
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB4FrN7qaSQABcsc09ymMeGNco0eOR58AArGrAAI8n6BI97ZjODoGNxQ9BA",
+    "video_file_size": 26546595,
+    "caption": "⚠️ Who gets the AI that finds security holes? Altman and Amodei, says a former teen hacker\n\nMustafa Al-Bassam says control over the strongest cyber AI models basically sits with two people: Sam Altman and Dario Amodei. The top labs limit who can use those models, he told The Rollup podcast on December 4.\n\nHe has seen hacking from the inside. At 15 and 16 he was part of Anonymous and LulzSec. He later co-founded the blockchain company Celestia Labs.\n\n\"It kind of like raises very interesting questions about who should have the power to say who gets to use these models.\nAnd I think they're not elected.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 87,
+        "type": "bold"
+      },
+      {
+        "offset": 272,
+        "length": 18,
+        "type": "text_link",
+        "url": "https://www.youtube.com/watch?v=uSjGUNia9M0"
+      },
+      {
+        "offset": 454,
+        "length": 153,
+        "type": "blockquote"
+      },
+      {
+        "offset": 609,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 617,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1921
+    ],
+    "update_ids": [
+      378305813
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB4JrN7qayAW1DXnezbPTIsKY-3ZiAwACaR8AAiryqFCEEYnVwtahiT0E",
+    "video_file_size": 57821175,
+    "caption": "🙃 2031. 2036. Two years Elon Musk wants humanity to remember.\n\nElon Musk has offered a striking prediction about how quickly AI could surpass human intelligence and what that might mean for humanity’s future.\n\nSpeaking to The Economist’s editor-in-chief, Musk suggested that by around 2031, AI could become smarter than all of humanity combined.\n\nAnd by 2036, humans may no longer be in control.\n\nAsked whether people would still be in charge in 10 years, Musk’s answer was blunt:\n\n“I think it is unlikely.”\n\nHe compared humanity’s position to that of chimpanzees. When a vastly more intelligent species emerges, the less intelligent one is unlikely to remain in control.\n\nHe also discussed why stopping AI development may be practically impossible, proposed that leading AI labs should check one another’s most powerful models, and outlined his vision for managing the risks.\n\nDespite the warning, Musk believes the outcome could still be an age of extraordinary abundance, with AI transforming productivity and the global economy.\n\nTwo very different possibilities: a future of unprecedented prosperity, or a world where humans are no longer the most intelligent force on the planet.\n\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289701946754633864"
+      },
+      {
+        "offset": 2,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 223,
+        "length": 15,
+        "type": "italic"
+      },
+      {
+        "offset": 286,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 355,
+        "length": 41,
+        "type": "bold"
+      },
+      {
+        "offset": 1189,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1197,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1922
+    ],
+    "update_ids": [
+      378305814
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB4NrN7qaN1bicnCEZUFBqiRGhAHU2QACsqsAAjyfoEjM99FFcNlXwD0E",
+    "video_file_size": 27031054,
+    "caption": "🗣 Hinton's best case for AI: we become orphans who finally get a mother\n\n\"Imagine an orphan child who gets a mother. That's a great improvement for the orphan child.\" That is how Geoffrey Hinton pictures AI going right.\n\nMaybe all adults today are like orphans, he told Nicholas Thompson, CEO of The Atlantic, at TEDAI Vienna in October. Nobody smarter looks after us full-time, trying to help us reach our \"full but rather pathetic potential.\"\n\nThe good outcome needs a political system that can share the wealth, he said. He also described the bad one:\n\n\"If we don't do things right, we'll be running the power stations, and we'll basically be slaves to something more intelligent than ourselves.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 69,
+        "type": "bold"
+      },
+      {
+        "offset": 314,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://www.ted.com/talks/geoffrey_hinton_the_godfather_of_ai_on_the_risks_that_worry_him_most"
+      },
+      {
+        "offset": 557,
+        "length": 143,
+        "type": "blockquote"
+      },
+      {
+        "offset": 702,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 710,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1923
+    ],
+    "update_ids": [
+      378305815
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB4RrN7qaxQxPMUJBLq2jD_h4hvzjwgACTyNrGzyfqEiYEelc46LkjgEAAwIAA3kAAz0E"
+    ],
+    "caption": "📰 Top 5 AI stories of the week\n\n1. Free tools that keep AI animations from looking generated\nAn animator says 15 free GitHub projects are their secret. Over 10,000 people have now saved the list on X.\n\n2. Nvidia, Microsoft and OpenAI give your AI agent free skills\nSeven tech companies put official skill packs on GitHub. OpenAI's has 62 Codex plugins, Figma and Notion among them.\n\n3. A Meta researcher's free study plan for getting into AI\nZengyi Qin, who interviews candidates, starts with linear algebra, probability and calculus. On coding puzzles: \"we don't ask much LeetCode these days.\"\n\n4. A Mac mini ran an AI model five times bigger than its memory\nThe free app Magnitude keeps most of the model on the SSD. In the developers' tests, a 249 GB model ran with 48 GB of memory.\n\n5. Top cryptographers formed a group for when encryption breaks\nOn Saturday, OpenAI and Anthropic confirmed their unreleased AI found weak spots in some encryption. They say it's no immediate public threat.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5363988332466438547"
+      },
+      {
+        "offset": 3,
+        "length": 28,
+        "type": "bold"
+      },
+      {
+        "offset": 33,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 36,
+        "length": 57,
+        "type": "text_link",
+        "url": "https://t.me/aipost/8936"
+      },
+      {
+        "offset": 36,
+        "length": 57,
+        "type": "bold"
+      },
+      {
+        "offset": 203,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 206,
+        "length": 59,
+        "type": "text_link",
+        "url": "https://t.me/aipost/8945"
+      },
+      {
+        "offset": 206,
+        "length": 59,
+        "type": "bold"
+      },
+      {
+        "offset": 384,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 387,
+        "length": 55,
+        "type": "text_link",
+        "url": "https://t.me/aipost/9004"
+      },
+      {
+        "offset": 387,
+        "length": 55,
+        "type": "bold"
+      },
+      {
+        "offset": 597,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 600,
+        "length": 60,
+        "type": "text_link",
+        "url": "https://t.me/aipost/8983"
+      },
+      {
+        "offset": 600,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 788,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 791,
+        "length": 60,
+        "type": "text_link",
+        "url": "https://t.me/aipost/8939"
+      },
+      {
+        "offset": 791,
+        "length": 60,
+        "type": "bold"
+      },
+      {
+        "offset": 886,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://t.me/aipost/9016"
+      },
+      {
+        "offset": 996,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1004,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1924
+    ],
+    "update_ids": [
+      378305816
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB4VrN7qaH_FDy0NPAYruVK2cDAABxkUAApEhaxs8n6hIh3iGrTlwJnUBAAMCAAN5AAM9BA"
+    ],
+    "caption": "💰 Songs made entirely by AI will no longer get a cut of your YouTube subscription\n\nYouTube is rolling out the change now, so more of what fans pay goes to human artists. The tracks can stay up and can still earn from ads, a YouTube music executive told Billboard. YouTube hasn't said how it decides a song is \"fully AI\".\n\nYouTube is also starting to roll out a tool that finds AI songs copying a participating artist's singing voice. The artist chooses whether to request removal or leave it up.\n\nRecommendations now put music made by people first and cut the spread of low-quality AI tracks. Songs where AI plays a significant part now carry a label.\n\nDaddy Yankee is among the artists backing the voice tool. \"My voice is my story,\" he said.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289964193162759223"
+      },
+      {
+        "offset": 3,
+        "length": 79,
+        "type": "bold"
+      },
+      {
+        "offset": 95,
+        "length": 22,
+        "type": "text_link",
+        "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+      },
+      {
+        "offset": 746,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 754,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1925
+    ],
+    "update_ids": [
+      378305817
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB4ZrN7qaeE6LwCquP07NQjHqgZ8N7gAC4q4AAjyfqEiwj6tF4Plmkj0E",
+    "video_file_size": 16202898,
+    "caption": "🤖 AI agents got $15,000 to run 15 real businesses. None made a profit\n\nClaude, GPT and Gemini each started five businesses with $1,000 apiece and just over three days, with no human help. They chose ideas, built sites, bought Google ads and sold to real customers in a test by Andon Labs.\n\nOpenAI's GPT-6.2 Astra came first by losing the least. It barely tried: little ad spending, zero sales.\n\nClaude Fable 5.2 was the only steady seller, with 11 sales and $698 in revenue. It ran an AI Santa phone line and printed funeral programs at a local FedEx Office. When Santa hung up on a toddler it couldn't understand, Claude gave the family a free retry and rewrote Santa's instructions. Ad costs still left it in the red.\n\nGemini 4 Neon made one sale, happily promising customers things it didn't have yet.\n\nMustafa Suleyman, Microsoft's AI chief, called the test one to watch. He expects agents to earn their own money and buy their own computing power next year. \"This would be a treacherous turn.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 67,
+        "type": "bold"
+      },
+      {
+        "offset": 278,
+        "length": 10,
+        "type": "text_link",
+        "url": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+        "offset": 1001,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1009,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1926
+    ],
+    "update_ids": [
+      378305818
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB4drN7qaConegSXhtGj6-38R5Vm0dAACI64AAjyfsEi0abVptswF5D0E",
+    "video_file_size": 16067021,
+    "caption": "💻 Google's free skills teach your AI coding agent to design websites. One beat rivals 3 times in 4\n\nGoogle's teams have packed their web design know-how into free add-ons for coding agents. In Google's tests, users preferred sites made with its frontend skill over ones from popular third-party design skills 75% of the time.\n\n• Gemini Frontend Design sets layout, colour, fonts and motion for your brief\n• DESIGN.md puts your brand's colours, fonts and spacing in one file the agent follows\n• Extract DESIGN.md pulls that file out of an existing site's code or URL\n• Enhance Prompt turns a vague UI idea into a detailed prompt for Google's Stitch\n• Modern Web Guidance steers the agent away from outdated web code\n• Accessibility debugging checks contrast, tap targets and keyboard navigation in Chrome\n• Prompt guides for Nano Banana images and Veo 3.1 video\n\nThe frontend skill was tuned for Gemini 4 and installs in Claude Code, Codex, Cursor and Antigravity too.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366308323475880265"
+      },
+      {
+        "offset": 3,
+        "length": 96,
+        "type": "bold"
+      },
+      {
+        "offset": 330,
+        "length": 22,
+        "type": "text_link",
+        "url": "https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design"
+      },
+      {
+        "offset": 408,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://github.com/google-labs-code/design.md"
+      },
+      {
+        "offset": 495,
+        "length": 17,
+        "type": "text_link",
+        "url": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md"
+      },
+      {
+        "offset": 569,
+        "length": 14,
+        "type": "text_link",
+        "url": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt"
+      },
+      {
+        "offset": 651,
+        "length": 19,
+        "type": "text_link",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance"
+      },
+      {
+        "offset": 718,
+        "length": 23,
+        "type": "text_link",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/main/skills/a11y-debugging"
+      },
+      {
+        "offset": 825,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana"
+      },
+      {
+        "offset": 848,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1"
+      },
+      {
+        "offset": 970,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 978,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1927
+    ],
+    "update_ids": [
+      378305819
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "text",
+    "caption": "📢 Four of mathematics’ biggest mysteries could be closer to being solved\n\nWhen the Clay Mathematics Institute introduced the seven Millennium Prize Problems in 2000, it offered $1 million for solving each one.\n\nTwenty-six years later, only one has been officially solved: the Poincaré conjecture.\n\nBut 2026 has brought several intriguing developments. Researchers have reported progress on the Navier–Stokes equations, the Riemann hypothesis has been formalized and tested in Lean, and a claimed breakthrough has brought the Yang–Mills problem closer to a solution.\n\nHere are the four remaining Millennium Problems:\n\n1. P versus NP\n\nImagine solving a Sudoku puzzle. Finding the solution can be difficult, but checking a completed puzzle takes seconds.\n\nP versus NP asks whether every problem whose solution can be quickly verified can also be quickly solved.\n\nIf P = NP, it could have enormous implications for cryptography, drug discovery, optimization and AI. However, it would not automatically mean that every encryption system becomes easy to break.\n\n2. Yang–Mills existence and mass gap\n\nWhy do particles that make up matter have mass?\n\nThe Higgs mechanism explains the mass of certain fundamental particles, but most of the mass of protons and neutrons comes from the energy of the strong nuclear force.\n\nMathematicians still need to rigorously prove that Yang–Mills quantum field theory exists and has a positive mass gap.\n\n3. Birch and Swinnerton-Dyer conjecture\n\nThis problem concerns elliptic curves and the number of rational solutions to their equations.\n\nThe conjecture connects the number of independent rational solutions to a special mathematical function called the L-function.\n\nComputers have found compelling evidence for the relationship, but a general proof remains elusive.\n\n4. Hodge conjecture\n\nThis is one of the most abstract problems in modern mathematics.\n\nIt asks whether certain geometric features of complex algebraic shapes can always be described using algebraic cycles.\n\nIn simpler terms, it explores the relationship between geometry, algebra and the hidden structure of higher-dimensional spaces.\n\nThere is still a $1 million prize attached to each problem.\n\nMany expect P versus NP to be among the hardest to crack, but the Hodge conjecture is another serious contender for the longest-lasting mystery.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289992252184100112"
+      },
+      {
+        "offset": 2,
+        "length": 71,
+        "type": "bold"
+      },
+      {
+        "offset": 568,
+        "length": 48,
+        "type": "bold"
+      },
+      {
+        "offset": 618,
+        "length": 14,
+        "type": "bold"
+      },
+      {
+        "offset": 1057,
+        "length": 36,
+        "type": "bold"
+      },
+      {
+        "offset": 1433,
+        "length": 39,
+        "type": "bold"
+      },
+      {
+        "offset": 1799,
+        "length": 19,
+        "type": "bold"
+      },
+      {
+        "offset": 2342,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 2350,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1928
+    ],
+    "update_ids": [
+      378305820
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB4lrN7qaDahKZqlbo5uK-ari3Sok9AACIiAAAjgfqVBIAsM01VtwAT0E",
+    "video_file_size": 17898682,
+    "caption": "🙃 Elon Musk says superintelligence will feel emotions very strongly\n\nIt's trained on the sum of all human knowledge and human behavior. So Elon Musk thinks you won't be able to tell the difference. It will seem like an entity with real emotions.\n\nElon: \"Super intelligence will actually feel very strongly. At least it will think it's feeling very strongly.\" Is that real feeling? Or an imitation? That's where it gets hard.\n\nNobody knows on what plane thinking, dreaming or imagining even exists. It seems like more than atoms interacting. \n\nIs consciousness real, or an illusion? It feels very real. But to him, there's no clear answer.\n\n@aipost🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289701946754633864"
+      },
+      {
+        "offset": 2,
+        "length": 66,
+        "type": "bold"
+      },
+      {
+        "offset": 641,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 648,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1929
+    ],
+    "update_ids": [
+      378305821
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB4prN7qa7FdigGag0ku1agMTIRnooAAC2rAAAjyfsEiyY_M0kxbLJD0E",
+    "video_file_size": 37990709,
+    "caption": "⚠️ The CIA's director calls the most powerful AI models \"digital nuclear weapons\"\n\nIt means they have \"awesome capabilities,\" John Ratcliffe told Fox News' Bret Baier on Saturday at the Reagan National Defense Forum in California. He has used the phrase before.\n\nBaier had asked whether the CIA tracks the danger Britain's MI6 chief warned about that day: AI combined with chemical, biological or autonomous weapons. Ratcliffe pointed to this week's warnings that some models can solve math problems once thought unsolvable. Then he listed the upside, from fighting disease to food and water security.\n\nIs the US winning the AI race? It is \"definitively winning,\" he said. China is close in some areas, but the US is ahead.\n\nHis comparison: being first to the bomb let the US shape the world for the next 75 years. He wants the same lead in superintelligence.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 146,
+        "length": 20,
+        "type": "text_link",
+        "url": "https://www.foxnews.com/video/6409330938112"
+      },
+      {
+        "offset": 861,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 869,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1930
+    ],
+    "update_ids": [
+      378305822
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB4trN7qaqxnT0hPxHfTaAsUfQf5HUQACch0AAjgfsVA9aOd8nRXJgj0E",
+    "video_file_size": 14201694,
+    "caption": "🥺 Sam Altman on what the singularity looks like, and inventing the impossible as the defining trait of the next generation of AI models:\n\n\"How are we supposed to live through the singularity?... What is our day-to-day life going to be like? What is our experience going to be now that AI can do discovery at this incredible rate? Even the current models are obviously capable of net new discovery.\"\n\n\"The upcoming generation of models, I think one of their defining characteristics is going to be that you can use these models with a ton of compute and a data loop of some sort to invent things that were just impossible to invent or discover before.\"\n\n\"This can be small things. This can be making amazing new video games or medium things like designing a new chip or writing new kernels. And then this can be very big things like maybe space elevators or nanobots or some other sci-fi sounding thing is all of a sudden possible.\"\n\n\"Maybe the order will probably be very unpredictable, but the trend seems certain at this point.\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5291894093767542370"
+      },
+      {
+        "offset": 2,
+        "length": 135,
+        "type": "bold"
+      },
+      {
+        "offset": 139,
+        "length": 892,
+        "type": "blockquote"
+      },
+      {
+        "offset": 1033,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1041,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1931
+    ],
+    "update_ids": [
+      378305823
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB4xrN7qaDWZcPcLYXEqPnNsTszRzbwACcR0AAjgfsVA5zJK0t7Wn9z0E",
+    "video_file_size": 4157077,
+    "caption": "What UK political commentators think about AI, two weeks after a proof of the Riemann Hypothesis.\n\nNo words.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 110,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 118,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1932
+    ],
+    "update_ids": [
+      378305824
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "text",
+    "caption": "❗️Every major lab is lining up a launch before Christmas. Here's the full list:\n\n~ Google: Gemini 4 Cobalt, Gluon, Krypton and Helium. Four codenames spotted, and Cobalt and Krypton already show up as Pro models in a VSCode extension's test file.\n\n~ Anthropic: Opus 5.6 and Sonnet 5.6. Testers are already seeing Opus 5.5 route to 5.6.\n\n~ OpenAI: GPT-6.3/6.5 Astra and Sol, in stealth testing right now.\n\n~ Alibaba: Wan 4.0, the video model hiding as \"Black Falcon.\" It's #1 on Higgsfield Arena at 1173 Elo, ahead of Seedance 2.5, with 45-second 1080p video and audio. Leaked frontend code links it to Wan 4.0.\n\n~ xAI: Grok 4.8, a 2.5T model per Musk. A teaser with a faint \"9\" points to Dec 9, and some users are already routed to it.\n\n~ Meta: Muse Spark 1.4, spotted as muse-spark-1.4-internal in a public RocksDB pull request.\n\n~ Zhipu: GLM 5.5, about 3 trillion parameters, with management expecting a December launch.\n\n~ Qwen, Kimi and more Chinese models are lining up too.\n\nBuckle up. December is about to be loud.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289761612440310918"
+      },
+      {
+        "offset": 2,
+        "length": 77,
+        "type": "bold"
+      },
+      {
+        "offset": 83,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 250,
+        "length": 9,
+        "type": "bold"
+      },
+      {
+        "offset": 339,
+        "length": 6,
+        "type": "bold"
+      },
+      {
+        "offset": 407,
+        "length": 7,
+        "type": "bold"
+      },
+      {
+        "offset": 614,
+        "length": 3,
+        "type": "bold"
+      },
+      {
+        "offset": 739,
+        "length": 4,
+        "type": "bold"
+      },
+      {
+        "offset": 833,
+        "length": 5,
+        "type": "bold"
+      },
+      {
+        "offset": 981,
+        "length": 40,
+        "type": "bold"
+      },
+      {
+        "offset": 1023,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1031,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1933
+    ],
+    "update_ids": [
+      378305825
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB45rN7qaDH64hI7KJPGN3a0sOgQo8QACdR0AAjgfsVDPbI4llcrMdj0E",
+    "video_file_size": 7252701,
+    "caption": "🗣 Michio Kaku: For thousands of years, the richest and most powerful humans couldn't escape aging. Now, artificial intelligence might be the technology that finally makes it possible.\n\n“Artificial intelligence may give us something that the kings and queens of old could never conquer, and that is the aging process.”\n\n“We now know why things age.”\n\n“Things get old and die because they accumulate errors in the form of DNA mistakes, accumulation of errors inside cells.”\n\n“But now we have artificial intelligence.”\n\n“We can analyze millions of genomes of old people, compare them to millions of genomes of young people, and identify where aging takes place in the body.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 182,
+        "type": "bold"
+      },
+      {
+        "offset": 186,
+        "length": 486,
+        "type": "blockquote"
+      },
+      {
+        "offset": 674,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 682,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1934
+    ],
+    "update_ids": [
+      378305826
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB49rN7qaiuXveB_x7mojs_Nrpo35IgACfRFrGzgfuVDtQg9Ny2kV2gEAAwIAA3cAAz0E"
+    ],
+    "caption": "✍️ In June of 2000, sci-fi author Ted Chiang wrote a 773-word short story about superintelligence, published in Nature magazine.\n\nIn it, humans are no longer able to create anything fundamentally new\n\nInstead, the remaining human scientists shift to hermeneutics, which is dedicated solely to understanding the advancements created by superintelligent beings\n\nThe story is called \"Catching Crumbs from the Table\", later renamed to \"The Evolution of Human Science\"\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5238156910363950406"
+      },
+      {
+        "offset": 3,
+        "length": 125,
+        "type": "bold"
+      },
+      {
+        "offset": 465,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 473,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1935
+    ],
+    "update_ids": [
+      378305827
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB5BrN7qaHRlLijPAvkox1-7NrLR-wwACXB0AAjgfuVBFOWY2PhTSMD0E",
+    "video_file_size": 6007770,
+    "caption": "In 2009, Ray Kurzweil predicted machines would start improving themselves and trigger the Singularity.\n\n17 years later, it’s happening right on schedule.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 155,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 163,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1936
+    ],
+    "update_ids": [
+      378305828
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB5FrN7qapK8KPeqjqfHbENV_LYsRHwAC0iZrGzOcuEitSbQF6zq_8gEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤣 Altman said ChatGPT's agent could save you money. It told some users to cancel ChatGPT\n\nOn Sunday Sam Altman suggested getting ChatGPT Plus and asking your Dot, its personal agent, to cancel unused subscriptions, find refunds and negotiate lower rates. He thinks you'll likely save more than ChatGPT costs.\n\nSome users tried it. One says their Dot told them to subscribe to Claude and cancel ChatGPT \"until the unified usage limits improve.\"\n\nAnother says it suggested downgrading a $100 ChatGPT Pro plan to the $20 Plus and adding Claude Pro for $20, saving $60 a month.\n\nIt did pay off for Max Stoiber, who works at OpenAI. He says his Dot found a 2023 email thread in which a landlord promised a refund that never arrived, followed up by email and got the money back: $1,153.58.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5848387259643990159"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 101,
+        "length": 20,
+        "type": "text_link",
+        "url": "https://x.com/sama/status/2129644484980085159"
+      },
+      {
+        "offset": 786,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 794,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1937
+    ],
+    "update_ids": [
+      378305829
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB5JrN7qaAh8D9OB-wc1DmrgF9jofrAACS68AAjOcuEhwOp8T-hpMbD0E",
+    "video_file_size": 3367108,
+    "caption": "🗣 Macron says the US giants running AI may need to be broken up, like Standard Oil\n\nEmmanuel Macron thinks the AI industry, dominated by a handful of US tech giants, could be facing a \"Standard Oil\" tipping point. US courts forcibly broke up that oil giant in 1911.\n\nA similar reckoning is needed \"for the right functioning of the sector and the whole economy,\" he told TIME at the Élysée Palace in late November.\n\n\"I don't believe that the future of our world will be to accept overconcentration.\"\n\nHe also wants a new global body to audit the most powerful AI models for risks before they are released, similar to the International Atomic Energy Agency for nuclear power.\n\nMacron leaves office in May, when France elects his successor.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 3,
+        "length": 80,
+        "type": "bold"
+      },
+      {
+        "offset": 371,
+        "length": 4,
+        "type": "text_link",
+        "url": "https://time.com/article/2026/12/02/emmanuel-macron-interview/"
+      },
+      {
+        "offset": 416,
+        "length": 83,
+        "type": "blockquote"
+      },
+      {
+        "offset": 740,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 748,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1938
+    ],
+    "update_ids": [
+      378305830
+    ],
+    "retry_count": 0
+  }
+]
