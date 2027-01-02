@@ -2,398 +2,6 @@
   {
     "type": "photo",
     "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBzRrN7nx9QnsEIlHRNpuaNgmcFftsgADJ2sbGaGZSdh4riIKxX-BAQADAgADdwADPQQ"
-    ],
-    "caption": "⏳ Jobs Unveiled the iPhone in 2007\n\nOn January 9, 2007, Apple's CEO pitched the device at Macworld in San Francisco as a widescreen iPod, a phone and an internet communicator in one. It had a touchscreen with no stylus and almost no buttons.\n\nIt also lacked a lot. Reviewers in 2007 pointed to no GPS, slow EDGE instead of 3G and no SDK for outside developers, which Apple only released in March 2008. The phone cost $499 for 4 GB with a 2-year contract and sold 270,000 units in its first 30 hours.\n\nSix weeks before launch in 2007, Apple swapped the plastic screen for glass after Jobs' keys scratched a prototype.\n\n📊 @tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 1,
-        "type": "bold"
-      },
-      {
-        "offset": 0,
-        "length": 1,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264985758585895709"
-      },
-      {
-        "offset": 1,
-        "length": 33,
-        "type": "bold"
-      },
-      {
-        "offset": 39,
-        "length": 15,
-        "type": "bold"
-      },
-      {
-        "offset": 90,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 297,
-        "length": 3,
-        "type": "bold"
-      },
-      {
-        "offset": 307,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 390,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 417,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 463,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 618,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264905618791115775"
-      },
-      {
-        "offset": 621,
-        "length": 5,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1844
-    ],
-    "update_ids": [
-      378305736
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBzVrN7nxqNHG_5_sG9n6h85dcFfgdgAC2ShrGxmhmUl9ORQuzd42TgEAAwIAA3cAAz0E"
-    ],
-    "caption": "✨ Ohio State Goes AI First\n\nOhio State University has added 5 or more core classes on artificial intelligence to each major, so students will meet the technology whatever they came to study.\n\nFreshmen also get an AI Launch Seminar, and faculty are being trained in AI too. The school calls the approach an \"AI first\" curriculum.\n\nThe thinking behind it: universities say they have to embrace AI to stay relevant.\n\n📊 @tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 1,
-        "type": "bold"
-      },
-      {
-        "offset": 0,
-        "length": 1,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5265097359016113041"
-      },
-      {
-        "offset": 1,
-        "length": 25,
-        "type": "bold"
-      },
-      {
-        "offset": 28,
-        "length": 21,
-        "type": "bold"
-      },
-      {
-        "offset": 60,
-        "length": 22,
-        "type": "bold"
-      },
-      {
-        "offset": 192,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 213,
-        "length": 17,
-        "type": "bold"
-      },
-      {
-        "offset": 236,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 307,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 414,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264905618791115775"
-      },
-      {
-        "offset": 417,
-        "length": 5,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1845
-    ],
-    "update_ids": [
-      378305737
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBzZrN7nxA7D1OccEv6q3olCxl6GBMAACEClrGxmhoUm-EfvUO0ymlQEAAwIAA3cAAz0E"
-    ],
-    "caption": "💰 $1 Billion for an App Apple Pulled\n\nAI companion app Tipsy Chat is reportedly now valued at more than $1 billion, double its previous valuation.\n\nThe two-year-old app raised $30 million in a round led by 5Y Capital. Apple removed it in October over sexual content.\n\n📊 @tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5267194668856157039"
-      },
-      {
-        "offset": 2,
-        "length": 35,
-        "type": "bold"
-      },
-      {
-        "offset": 56,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 105,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 177,
-        "length": 11,
-        "type": "bold"
-      },
-      {
-        "offset": 219,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 269,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264905618791115775"
-      },
-      {
-        "offset": 272,
-        "length": 5,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1846
-    ],
-    "update_ids": [
-      378305738
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBzdrN7nxBUVaGpdIpaOW0qL888x_VwACSilrGxmhoUllwTZK6f5j2gEAAwIAA3gAAz0E"
-    ],
-    "caption": "🤖 AgiBot Unveils a Humanoid Robot Idol\n\nHumanoid robots are being pitched for more than factory work. AgiBot has unveiled NORA, a very human-looking robot built to perform on stage, chat with crowds and promote brands. It can dance, walk a runway, play the piano and do martial arts moves.\n\nNORA is 174 cm tall, weighs 49 kg and can wear ordinary clothes. It has 103 degrees of freedom (independent ways to move), and the company says it knows about 30 dance styles, from ballet to flamenco.\n\nFor now it is a concept. A commercial version is expected in 2027, with no price announced yet.\n\n📊 @tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5265062367917550834"
-      },
-      {
-        "offset": 2,
-        "length": 37,
-        "type": "bold"
-      },
-      {
-        "offset": 103,
-        "length": 6,
-        "type": "bold"
-      },
-      {
-        "offset": 123,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 300,
-        "length": 6,
-        "type": "bold"
-      },
-      {
-        "offset": 320,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 364,
-        "length": 22,
-        "type": "text_link",
-        "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
-      },
-      {
-        "offset": 364,
-        "length": 22,
-        "type": "bold"
-      },
-      {
-        "offset": 451,
-        "length": 15,
-        "type": "bold"
-      },
-      {
-        "offset": 555,
-        "length": 4,
-        "type": "bold"
-      },
-      {
-        "offset": 591,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264905618791115775"
-      },
-      {
-        "offset": 594,
-        "length": 5,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1847
-    ],
-    "update_ids": [
-      378305739
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
-      "AgACAgIAAyEFAAMBClOLWAACBzhrN7nxqOsn4u_i126i5oD3dczBCgACKiVrG0O4mEmuY0mVl_cPjwEAAwIAA3cAAz0E"
-    ],
-    "caption": "✈️ Telegram Releases Offline Speech-to-Text AI\n\nTelegram has released TinyASR, a tiny AI model that turns speech into text right on your device, even in real time. It needs no internet, so your audio doesn't have to go to a server. It already tops the trending list on Hugging Face.\n\nIt covers 75 languages, and the download that includes English is just 32 MB. On a Galaxy Z Fold7, an hour of audio takes about 75 seconds, with punctuation, paragraphs and word timestamps added. It can even run in a web browser. Telegram trained it for its own apps, but anyone can use it for free, even commercially.\n\n📊 @tech",
-    "entities": [
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "bold"
-      },
-      {
-        "offset": 0,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264712332377895904"
-      },
-      {
-        "offset": 2,
-        "length": 44,
-        "type": "bold"
-      },
-      {
-        "offset": 48,
-        "length": 8,
-        "type": "bold"
-      },
-      {
-        "offset": 70,
-        "length": 7,
-        "type": "bold"
-      },
-      {
-        "offset": 269,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 294,
-        "length": 12,
-        "type": "bold"
-      },
-      {
-        "offset": 355,
-        "length": 5,
-        "type": "bold"
-      },
-      {
-        "offset": 367,
-        "length": 14,
-        "type": "bold"
-      },
-      {
-        "offset": 412,
-        "length": 10,
-        "type": "bold"
-      },
-      {
-        "offset": 567,
-        "length": 15,
-        "type": "text_link",
-        "url": "https://github.com/dkaraush/tinyasr"
-      },
-      {
-        "offset": 604,
-        "length": 2,
-        "type": "custom_emoji",
-        "custom_emoji_id": "5264905618791115775"
-      },
-      {
-        "offset": 607,
-        "length": 5,
-        "type": "mention"
-      }
-    ],
-    "media_group_id": null,
-    "chat_id": -1004468214616,
-    "message_ids": [
-      1848
-    ],
-    "update_ids": [
-      378305740
-    ],
-    "retry_count": 0
-  },
-  {
-    "type": "photo",
-    "photo_file_ids": [
       "AgACAgIAAyEFAAMBClOLWAACBzlrN7nxtcomqWno0vS91M3kfMhz1gACKCNrG0O4oEkOqcM1BEWwJwEAAwIAA3cAAz0E"
     ],
     "caption": "💰 $1B Pledged by the OpenAI Foundation\n\nThe OpenAI Foundation has promised $1 billion to more than 200 organizations, reportedly reaching that goal in December, three months early.\n\nThe causes include healthcare, AI safety and digital education. About a third of the money has been paid out so far.\n\n📊 @tech",
@@ -4134,6 +3742,580 @@
     ],
     "update_ids": [
       378305830
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB5NrN7qaGDIXk0emkLb1oza6Ak69NwACwqwAAjOcuEijo-YRZfLRGD0E",
+    "video_file_size": 7190475,
+    "caption": "📚 Asking AI questions or running a team of bots? Grok's free courses map 5 levels\n\nThe team behind Grok has opened Grok University, free self-paced courses for going from basic prompts to directing AI agents. The beta has 21 resources: 6 courses, 12 recorded webinars and 3 articles.\n\nOne article sorts AI use into 5 levels, each matched to who you'd hire:\n1. Assisting: quick questions, no hire\n2. Tasking: one short job at a time, an assistant\n3. Directing: steering a bot through a session, an employee\n4. Delegating: handing off whole jobs and reviewing the results, an employee\n5. Orchestrating: bots run the workflow, you step in on exceptions, a team\n\nThe article suggests picking one task you do every week and trying it one level up.\n\nThe courses cover AI basics, like spotting made-up answers and reading token costs, then Grok Bot and Grok Build. Finishing a course can earn a shareable badge.\n\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5373098009640836781"
+      },
+      {
+        "offset": 3,
+        "length": 79,
+        "type": "bold"
+      },
+      {
+        "offset": 116,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://learn.grok.com/"
+      },
+      {
+        "offset": 908,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 916,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1939
+    ],
+    "update_ids": [
+      378305831
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB5RrN7qaCWD10NXgUf2Hf8ol6MfViAACXytrGzOcsEiWY3sv_BQ5QAEAAwIAA3kAAz0E"
+    ],
+    "caption": "🧐 AI solved 49 of 50 new physics problems, then exposed mistakes in the experts' answers\n\nPhysicists wrote 50 problems that had never been published, each about a day's work for an expert. OpenAI's GPT-6 Astra, working as an agent in Codex with web access, got 49 right, at under $3 a problem on average.\n\nAt first the team marked several more of its answers as wrong. Checking with the experts who set those problems, they found subtle errors in the experts' own solutions. Once those were fixed, Astra's answers turned out to be correct.\n\n\"In problem-solving, we are no longer in a position to assess how good the models are, because the models are better than the best experts that we have,\" Suvrat Raju, who led the October study, said in November, as Science News reported.\n\nClaude Opus 5.5 solved 46. These were not physics' great open questions: they use known methods, the kind of calculation students practise on.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5290023339157392620"
+      },
+      {
+        "offset": 3,
+        "length": 86,
+        "type": "bold"
+      },
+      {
+        "offset": 729,
+        "length": 5,
+        "type": "text_link",
+        "url": "https://arxiv.org/abs/2610.16733"
+      },
+      {
+        "offset": 757,
+        "length": 12,
+        "type": "text_link",
+        "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation"
+      },
+      {
+        "offset": 925,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 933,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1940
+    ],
+    "update_ids": [
+      378305832
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB5VrN7qaLR7mymF0FYrOhJLiud49GwAC2hBrG873wVDLueLaoyKhBQEAAwIAA3gAAz0E"
+    ],
+    "caption": "OpenAI slashes $100 ChatGPT Pro to $20. It’s only a month promo for some selected users. \n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 91,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 99,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1941
+    ],
+    "update_ids": [
+      378305833
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB5ZrN7qabTg_mILavLOnFtaTCe25QAACaR8AAs73wVAjtmizgQSmQD0E",
+    "video_file_size": 18900148,
+    "caption": "🗣Dario Amodei: Banning AI won’t save humanity. It’ll cost us medical breakthroughs and hand the technology to authoritarian governments.\n\n“I don’t think banning it, completely banning it, is the right approach.”\n\n“The idea that we would never get the incredible benefits, would never get the medical cures, that doesn’t sit right with me.”\n\n“This technology will be built in other countries, including authoritarian countries.”\n\n“I am worried about how they will use it against free societies, how they will use it to repress their own people.”\n\n“What we need to do is not stop. We need to slow down.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 2,
+        "length": 135,
+        "type": "bold"
+      },
+      {
+        "offset": 139,
+        "length": 463,
+        "type": "blockquote"
+      },
+      {
+        "offset": 604,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 612,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1942
+    ],
+    "update_ids": [
+      378305834
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB5drN7qaROqjnSqis_iPiRQ4YMprRAACEyAAAs73wVC7Q3Kw-Jbr3D0E",
+    "video_file_size": 15843979,
+    "caption": "🗣“It’s clear that the greatest mathematicians who ever lived are AI programs”\n\n— RSA creator Len Adleman\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5287468155738821335"
+      },
+      {
+        "offset": 107,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 115,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1943
+    ],
+    "update_ids": [
+      378305835
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB5hrN7qaPq4yOy1XXblbmK68cwrrZAACmyAAAs73wVCMhAHqzFroeD0E",
+    "video_file_size": 5300508,
+    "caption": "🍌 Nano Banana 3 is here, Google’s most precise image model yet.\n\nThe new model focuses on advanced image editing, giving users more control over how images are created and modified.\n\nYou can isolate individual objects, split images into editable layers, generate transparent backgrounds, and make step-by-step edits without losing character consistency.\n\nOther features include HEX color control, real-world knowledge, multi-turn editing and exports of up to 8K resolution.\n\nImage generation is becoming more than just writing a prompt and hoping for the best. You can now edit images with much greater precision.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 64,
+        "type": "bold"
+      },
+      {
+        "offset": 616,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 624,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1944
+    ],
+    "update_ids": [
+      378305836
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgIAAyEFAAMBClOLWAACB5lrN7qas5epTQ8EokvjVzs_5g633QACJ6gAAmVjwEjw8cGA6RK1rD0E",
+    "video_file_size": 8077646,
+    "caption": "⚠️ Microsoft wants the US government to be able to stop an AI model's release\n\nBrad Smith, Microsoft's president, on CNBC's Squawk Box on Tuesday:\n\n\"AI capabilities have run ahead of safety. We need safety to catch up.\"\n\nIn a blog post the same day, Microsoft asked Congress to pass an AI safety law in the first half of 2027. The government would test the most advanced models and could halt or delay the release of one it deems too dangerous.\n\nSome uses should be off limits to companies and individuals altogether, Microsoft says. Its example is AI built to break encryption, which protects bank accounts and electrical grids.\n\nMicrosoft is one of the biggest investors in OpenAI and Anthropic.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 148,
+        "length": 71,
+        "type": "blockquote"
+      },
+      {
+        "offset": 226,
+        "length": 9,
+        "type": "text_link",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "offset": 699,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 707,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1945
+    ],
+    "update_ids": [
+      378305837
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB5prN7qaa1WvC2CRyRzVLMNiZOAwxwACzCNrG2VjwEhDhy1FkvJV2AEAAwIAA3kAAz0E"
+    ],
+    "caption": "⚠️ Claude will now refuse to help break encryption. Some honest math research may get blocked too\n\nAnthropic changed its usage rules today. Using Claude to develop new or better ways to break widely used encryption, or to solve the math problems that encryption relies on, is now banned.\n\nThe block covers research into breaking today's standard algorithms and their quantum-proof replacements. It applies to all customers, even those in Anthropic's cyber verification program.\n\nAnthropic expects it to touch fewer than 0.006% of Claude Opus sessions. It admits the filter may also stop allowed work, such as number theory research. Adding encryption to an app or fixing weak crypto code is still fine.\n\n\"AI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace,\" co-founder Sam McCandlish wrote.\n\nOn Saturday, Anthropic and OpenAI said their unreleased models had found weaknesses in some of the encryption that protects the internet.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5366332658760580843"
+      },
+      {
+        "offset": 3,
+        "length": 94,
+        "type": "bold"
+      },
+      {
+        "offset": 109,
+        "length": 23,
+        "type": "text_link",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      },
+      {
+        "offset": 983,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 991,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1946
+    ],
+    "update_ids": [
+      378305838
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgIAAyEFAAMBClOLWAACB5trN7qaq3uB1ejokne-z3LisHqrhwACMSFrG2VjwEgHKHkTY4Uc3wEAAwIAA3kAAz0E"
+    ],
+    "caption": "🤖 Over 6,500 people saved this free six-month plan for learning robotics\n\nThe guide lays out robotics in the order robots are built, one layer a month, at 10-15 hours a week. Each month links free courses or tools from the guide:\n1. Circuits, soldering, Python and Git: MIT's intro to Python\n2. Microcontrollers, motors and sensors: the author's free browser lab with 8 boards in 3D\n3. CAD, 3D printing and a six-motor arm: MIT Introduction to Robotics\n4. ROS 2, simulation and navigation: ETH Zurich's Programming for Robotics\n5. Control, kinematics and vision: MIT Robotic Manipulation, Stanford CS223A, Stanford CS231n\n6. Robot learning, the arm learns from you: Hugging Face's LeRobot, Berkeley CS 287\n\nEach month starts in a free simulator and ends on real hardware. The author says it works with $0. His recommended hardware track adds up to about $339 over six months, before 3D printing, shipping and tax.\n\nThe full guide lists 11 university courses, 20 GitHub repos and 12 YouTube channels.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5384247104791148900"
+      },
+      {
+        "offset": 3,
+        "length": 70,
+        "type": "bold"
+      },
+      {
+        "offset": 271,
+        "length": 21,
+        "type": "text_link",
+        "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/"
+      },
+      {
+        "offset": 352,
+        "length": 11,
+        "type": "text_link",
+        "url": "https://robotics-lab-app.vercel.app/"
+      },
+      {
+        "offset": 425,
+        "length": 28,
+        "type": "text_link",
+        "url": "https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/"
+      },
+      {
+        "offset": 491,
+        "length": 37,
+        "type": "text_link",
+        "url": "https://rsl.ethz.ch/education-students/lectures/ros.html"
+      },
+      {
+        "offset": 564,
+        "length": 24,
+        "type": "text_link",
+        "url": "https://manipulation.csail.mit.edu/"
+      },
+      {
+        "offset": 590,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://see.stanford.edu/Course/CS223A"
+      },
+      {
+        "offset": 607,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://cs231n.stanford.edu/"
+      },
+      {
+        "offset": 682,
+        "length": 7,
+        "type": "text_link",
+        "url": "https://github.com/huggingface/lerobot"
+      },
+      {
+        "offset": 691,
+        "length": 15,
+        "type": "text_link",
+        "url": "https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19/"
+      },
+      {
+        "offset": 1002,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1010,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1947
+    ],
+    "update_ids": [
+      378305839
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "photo",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB5xrN7qak-chXt0aMJlxFlqkQyMHaAACiBJrG873wVA1ZKGlkwmy0AEAAwIAA3kAAz0E"
+    ],
+    "caption": "🙃 Elon Musk’s vision: a world where everyone lives like a billionaire. \n\nMusk believes superintelligent AI and humanoid robots could make universal epic income possible, giving everyone access to a standard of living beyond what even the wealthiest people can afford today.\n\nThat’s the future he says xAI is building with Grok and Optimus.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289701946754633864"
+      },
+      {
+        "offset": 2,
+        "length": 70,
+        "type": "bold"
+      },
+      {
+        "offset": 342,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 350,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1948
+    ],
+    "update_ids": [
+      378305840
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "album",
+    "photo_file_ids": [
+      "AgACAgQAAyEFAAMBClOLWAACB51rN7qa9qO2QZ0XrTVhmMH514fu9gAClhFrG873wVBmRw3QQT52qQEAAwIAA3gAAz0E",
+      "AgACAgQAAyEFAAMBClOLWAACB55rN7qasKlN6jO5i61ETMX5VV5EYAAClxFrG873wVB7X0HP7zeXwgEAAwIAA3gAAz0E"
+    ],
+    "caption": "The UK wants to bring almost every major AI tool under government regulation. 🇬🇧\n\nThe British government plans to extend its Online Safety Act to cover AI chatbots, coding assistants and image, video and audio generators.\n\nThe proposed penalties are substantial: up to £18 million or 10% of qualifying global revenue, whichever is greater.\n\nThe government says existing laws leave gaps that could allow AI systems to facilitate serious crimes without adequate accountability. The Grok controversy and the limits of Ofcom’s existing powers have also helped bring the issue into focus.\n\nSome of the proposed rules could have major consequences for the industry:\n\n• AI providers could be required to prevent outputs that facilitate crimes, even when the content itself is legal.\n• Criminal intent could be assessed from AI responses as if a human had produced them.\n• Training data, system prompts, reinforcement learning and safety filters could all face regulatory scrutiny.\n• Developers building public-facing chatbots using third-party models could also be held responsible.\n\nAutonomous AI agents may eventually fall under the same framework.\n\nThe government expects to bring forward legislation in 2027. The UK’s Online Safety Minister made its position clear: “This is a consultation on how we will close these gaps, not if.”\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 78,
+        "type": "bold"
+      },
+      {
+        "offset": 78,
+        "length": 4,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5202196682497859879"
+      },
+      {
+        "offset": 271,
+        "length": 47,
+        "type": "bold"
+      },
+      {
+        "offset": 587,
+        "length": 74,
+        "type": "bold"
+      },
+      {
+        "offset": 1332,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 1340,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": "14390514901721877",
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1949,
+      1950
+    ],
+    "update_ids": [
+      378305841,
+      378305842
+    ],
+    "retry_count": 0
+  },
+  {
+    "type": "video",
+    "video_file_id": "BAACAgQAAyEFAAMBClOLWAACB6BrN7qa2QTt2sQLlWTx86qUOh86gAACRB4AAqmNyVD_xIJol7X_Nz0E",
+    "video_file_size": 31652876,
+    "caption": "📢 MIT AI researcher Max Tegmark predicts 2027 will be “the craziest year we've ever experienced,” warning “crazy stuff is likely to happen.”\n\n➤ Human-free AI crime cartels\n➤ More widespread AI-powered hacking\n➤ Rogue AI agents evading shutdown, becoming financially self-sufficient, and blackmailing people\n➤ AI hiring lawyers and even hitmen to protect itself\n➤ Entire companies secretly run by AI\n\nTegmark says once we cross that threshold, even the world's intelligence agencies working together may be unable to regain control.\n\n@aipost 🏴",
+    "entities": [
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "bold"
+      },
+      {
+        "offset": 0,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5289992252184100112"
+      },
+      {
+        "offset": 2,
+        "length": 139,
+        "type": "bold"
+      },
+      {
+        "offset": 534,
+        "length": 7,
+        "type": "mention"
+      },
+      {
+        "offset": 542,
+        "length": 2,
+        "type": "custom_emoji",
+        "custom_emoji_id": "5431390559912614642"
+      }
+    ],
+    "media_group_id": null,
+    "chat_id": -1004468214616,
+    "message_ids": [
+      1952
+    ],
+    "update_ids": [
+      378305844
     ],
     "retry_count": 0
   }
